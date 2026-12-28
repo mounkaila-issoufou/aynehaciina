@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corpus et données — ay ne hã ciina Digital</title>
+  <meta name="description" content="Lexique zarma-français et phrases d'exemple en cours de constitution : état, format, limites et téléchargement." />
+  <meta name="theme-color" content="#2C1A0E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages/sous-pages.css" />
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ════════════════════════════ -->
+  <nav class="nav" role="navigation" aria-label="Navigation principale">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <div class="nav__logo-mark">
+          <img src="assets/img/icons/glyph_zarma_bold.svg" alt="Logo ay ne hã ciina" width="40" height="40"/>
+        </div>
+        <div class="nav__logo-text">
+          <span class="nav__logo-name">ay ne hã ciina</span>
+          <span class="nav__logo-sub">Digital</span>
+        </div>
+      </a>
+      <div class="nav__links"><a href="langue.html" class="nav__link">La langue</a><a href="apprendre.html" class="nav__link">Apprendre</a><a href="ressources.html" class="nav__link">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link active">Corpus NLP</a></div>
+      <div class="nav__actions">
+        <a href="contact.html" class="btn btn--primary btn--sm">Contribuer</a>
+      </div>
+      <button class="nav__burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile"><a href="langue.html" class="nav__link">La langue</a><a href="apprendre.html" class="nav__link">Apprendre</a><a href="ressources.html" class="nav__link">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link active">Corpus NLP</a><a href="contact.html" class="nav__link">Contribuer</a></div>
+
+  <header class="pg-header">
+    <div class="pg-header__orb"></div>
+    <div class="container">
+      <div class="pg-header__inner">
+        <div class="breadcrumb">
+          <a href="index.html">Accueil</a>
+          <span class="breadcrumb__sep">›</span>
+          <span>Corpus NLP</span>
+        </div>
+        <div class="pg-header__label">Données · Traitement automatique des langues</div>
+        <h1 class="pg-header__title">Corpus et données</h1>
+        <p class="pg-header__desc">Un lexique zarma-français et ses phrases d’exemple, en cours de constitution, pour la recherche et le traitement automatique de la langue.</p>
+        <div class="pg-metrics">
+          <div><div class="pg-metric__num">2 334</div><div class="pg-metric__lbl">entrées lexicales</div></div>
+          <div><div class="pg-metric__num">2 880</div><div class="pg-metric__lbl">sens</div></div>
+          <div><div class="pg-metric__num">1 586</div><div class="pg-metric__lbl">phrases zarma – français</div></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="pg-section" id="etat" aria-labelledby="t-etat">
+      <div class="container">
+        <div class="pg-head"><span class="section-label">État</span><h2 class="section-title" id="t-etat">Où en est le corpus</h2>
+          <p class="pg-lead">Le corpus actuel est le lexique du dictionnaire : des entrées avec définitions en français et des phrases d’exemple traduites. Il a été importé en masse et n’a pas encore été relu par des locuteurs. Il n’existe pas encore de corpus annoté (étiquetage grammatical, entités nommées) ni de corpus audio.</p></div>
+        <div class="tbl-wrap"><table class="tbl">
+          <thead><tr><th>Élément</th><th>Quantité</th><th>Statut</th></tr></thead>
+          <tbody>
+            <tr><td>Entrées lexicales</td><td>2 334</td><td><span class="status status--doing">Importé, à relire</span></td></tr>
+            <tr><td>Sens (définitions en français)</td><td>2 880</td><td><span class="status status--doing">Importé, à relire</span></td></tr>
+            <tr><td>Phrases d’exemple alignées zarma – français</td><td>1 586</td><td><span class="status status--doing">Importé, à relire</span></td></tr>
+            <tr><td>Définitions écrites en zarma</td><td>28</td><td><span class="status status--todo">Très partiel</span></td></tr>
+            <tr><td>Classe grammaticale renseignée</td><td>4 sens sur 2 880</td><td><span class="status status--todo">Quasi absente</span></td></tr>
+            <tr><td>Annotation morphosyntaxique, entités nommées</td><td>0</td><td><span class="status status--todo">Prévu</span></td></tr>
+            <tr><td>Enregistrements audio</td><td>0</td><td><span class="status status--todo">Collecte à venir</span></td></tr>
+          </tbody></table></div>
+      </div>
+    </section>
+
+    <section class="pg-section pg-section--alt" id="structure" aria-labelledby="t-str">
+      <div class="container">
+        <div class="pg-head"><span class="section-label">Structure</span><h2 class="section-title" id="t-str">Format des données</h2>
+          <p class="pg-lead">Chaque mot regroupe un ou plusieurs sens. Un sens porte une définition en français, éventuellement une définition en zarma, une classe grammaticale et un exemple avec sa traduction. Les formes variantes (« Abada / Habada ») sont listées à part.</p></div>
+        <div class="codebox"><div class="codebox__bar"><span class="codebox__lbl">Exemple réel · JSON</span><button type="button" class="codebox__copy" data-copy="sample">Copier</button></div><pre id="sample">{
+  &quot;mot&quot;: &quot;Fu&quot;,
+  &quot;variantes&quot;: [],
+  &quot;sens&quot;: [
+    {
+      &quot;classe&quot;: &quot;&quot;,
+      &quot;definition_fr&quot;: &quot;maison, bâtiment&quot;,
+      &quot;definition_zarma&quot;: &quot;&quot;,
+      &quot;exemple_zarma&quot;: &quot;Fu kan sinda bundu.&quot;,
+      &quot;exemple_fr&quot;: &quot;Une maison sans bois.&quot;
+    },
+    {
+      &quot;classe&quot;: &quot;&quot;,
+      &quot;definition_fr&quot;: &quot;péter&quot;,
+      &quot;definition_zarma&quot;: &quot;&quot;,
+      &quot;exemple_zarma&quot;: &quot;Alberi si fu zankey gamera.&quot;,
+      &quot;exemple_fr&quot;: &quot;Un adulte ne pête pasau milieu des enfants.&quot;
+    }
+  ]
+}</pre></div>
+        <p class="pg-lead" style="font-size:var(--text-sm)">La base d’origine est une base SQLite à trois tables : <code>mots</code>, <code>formes</code> et <code>sens</code>.</p>
+      </div>
+    </section>
+
+    <section class="pg-section" id="qualite" aria-labelledby="t-q">
+      <div class="container">
+        <div class="pg-head"><span class="section-label">Qualité</span><h2 class="section-title" id="t-q">Limites connues</h2>
+          <p class="pg-lead">À lire avant toute utilisation scientifique ou pour l’entraînement d’un modèle.</p></div>
+        <ul class="bullets" style="max-width:820px">
+          <li>Les données n’ont pas été validées par des locuteurs. Des erreurs de traduction ou d’orthographe subsistent (par exemple dans les exemples).</li>
+          <li>Environ 83 entrées contiennent un « ? » à la place d’un ɲ ou d’un ŋ : un défaut de l’import, à corriger.</li>
+          <li>L’orthographe n’est pas normalisée : une même variante peut apparaître sous plusieurs formes.</li>
+          <li>Les variétés (zarma, dendi, songhay de Gao…) ne sont pas distinguées dans les entrées.</li>
+          <li>Les exemples en double ou de qualité inégale n’ont pas été filtrés ; des modèles de la source, de type « Exemple (Zarma) : », ont déjà été retirés.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="pg-section pg-section--alt" id="telecharger" aria-labelledby="t-dl">
+      <div class="container">
+        <div class="pg-head"><span class="section-label">Accès</span><h2 class="section-title" id="t-dl">Télécharger</h2>
+          <p class="pg-lead"><strong>Licence : <a href="licence.html">CC BY-SA 4.0</a>.</strong> Vous pouvez réutiliser ces fichiers en citant le projet et en partageant vos versions sous la même licence. Ils contiennent des erreurs connues (voir « Limites connues »).</p></div>
+        <div class="pg-grid pg-grid--2">
+          <a class="tile" href="assets/data/dictionnaire.json" download><span class="tile__tag">JSON</span><h3 class="tile__title">Lexique complet</h3><p class="tile__desc">Mots, variantes, sens et exemples. Le format le plus simple pour un script.</p><span class="tile__go">Télécharger ↓</span></a>
+          <a class="tile" href="assets/data/dictionnaire.csv" download><span class="tile__tag">CSV</span><h3 class="tile__title">Lexique en tableau</h3><p class="tile__desc">Une ligne par sens : mot, classe, définitions, exemple zarma et français.</p><span class="tile__go">Télécharger ↓</span></a>
+          <a class="tile" href="assets/data/phrases_zarma_fr.csv" download><span class="tile__tag">CSV</span><h3 class="tile__title">Phrases zarma – français</h3><p class="tile__desc">1 586 paires de phrases extraites des exemples du lexique.</p><span class="tile__go">Télécharger ↓</span></a>
+          <a class="tile" href="assets/data/zarma.db" download><span class="tile__tag">SQLite</span><h3 class="tile__title">Base d’origine</h3><p class="tile__desc">La base telle qu’importée : tables <code>mots</code>, <code>formes</code>, <code>sens</code>.</p><span class="tile__go">Télécharger ↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="pg-section" id="feuille-de-route" aria-labelledby="t-fr">
+      <div class="container">
+        <div class="pg-head"><span class="section-label">Suite</span><h2 class="section-title" id="t-fr">Feuille de route</h2></div>
+        <div class="steps">
+          <div class="step"><div class="step__n">1</div><div><div class="step__t">Import du lexique et nettoyage de base</div><div class="step__d">Retrait des modèles vides, regroupement par mot et par sens.</div></div><span class="status status--done">Fait</span></div>
+          <div class="step"><div class="step__n">2</div><div><div class="step__t">Relecture par des locuteurs</div><div class="step__d">Correction des définitions, des exemples et des caractères ɲ et ŋ.</div></div><span class="status status--doing">À organiser</span></div>
+          <div class="step"><div class="step__n">3</div><div><div class="step__t">Normalisation de l’orthographe et distinction des variétés</div><div class="step__d">Appuyée sur les grammaires de référence (OIF, Hanafiou).</div></div><span class="status status--todo">Prévu</span></div>
+          <div class="step"><div class="step__n">4</div><div><div class="step__t">Collecte de voix</div><div class="step__d">Phrases lues par des locuteurs, via la page d’enregistrement.</div></div><span class="status status--doing">Ouvert</span></div>
+          <div class="step"><div class="step__n">5</div><div><div class="step__t">Annotation morphosyntaxique</div><div class="step__d">Après relecture, sur un sous-ensemble de phrases.</div></div><span class="status status--todo">Prévu</span></div>
+        </div>
+        <div class="btnrow" style="margin-top:var(--space-8)"><a class="btn btn--primary" href="contribuer-audio.html">Enregistrer sa voix</a><a class="btn btn--outline" href="contact.html">Proposer une collaboration</a></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══ FOOTER ══════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">
+            <div class="footer__brand-mark"><img src="assets/img/icons/glyph_zarma_bold.svg" alt="" width="28" height="28"/></div>
+            <span class="footer__brand-name">ay ne hã ciina Digital</span>
+          </div>
+          <p class="footer__brand-desc">Dictionnaire, cours de grammaire et références pour la langue songhay-zarma. Projet de documentation ouvert.</p>
+          <div class="footer__socials">
+            <a href="https://www.youtube.com/@aynehaciina" class="footer__social" aria-label="YouTube" target="_blank" rel="noopener">▶</a>
+            <a href="https://www.tiktok.com/@ayneha" class="footer__social" aria-label="TikTok" target="_blank" rel="noopener">♪</a>
+            <a href="https://www.facebook.com/profile.php?id=61551012583501" class="footer__social" aria-label="Facebook" target="_blank" rel="noopener">f</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">La langue</div>
+          <div class="footer__col-links">
+            <a href="langue.html" class="footer__col-link">Histoire &amp; géographie</a>
+            <a href="langue.html#dialectes" class="footer__col-link">Dialectes</a>
+            <a href="langue.html#phonologie" class="footer__col-link">Sons et tons</a>
+            <a href="ressources.html#dictionnaire" class="footer__col-link">Dictionnaire</a>
+            <a href="ressources.html#bibliotheque" class="footer__col-link">Bibliothèque</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Données</div>
+          <div class="footer__col-links">
+            <a href="corpus.html" class="footer__col-link">Corpus et données</a>
+            <a href="recherche.html" class="footer__col-link">Références</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Communauté</div>
+          <div class="footer__col-links">
+            <a href="apprendre.html" class="footer__col-link">Apprendre</a>
+            <a href="communaute.html" class="footer__col-link">Communauté</a>
+            <a href="contribuer-audio.html" class="footer__col-link">Enregistrer sa voix</a>
+            <a href="contact.html" class="footer__col-link">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copy">© 2026 ay ne hã ciina Digital</span>
+        <div class="footer__bottom-links">
+          <a href="mentions-legales.html" class="footer__bottom-link">Mentions légales</a>
+          <a href="licence.html" class="footer__bottom-link">Licence</a>
+        </div>
+      </div></div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/analytics.js"></script>
+  <script src="assets/js/pages/sous-pages.js"></script>
+</body>
+</html>

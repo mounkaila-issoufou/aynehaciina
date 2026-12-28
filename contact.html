@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — ay ne hã ciina Digital</title>
+  <meta name="description" content="Corriger le dictionnaire, proposer un document, collaborer : contactez l'équipe ay ne hã ciina Digital." />
+  <meta name="theme-color" content="#2C1A0E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages/sous-pages.css" />
+  <link rel="stylesheet" href="assets/css/pages/contact.css" />
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ════════════════════════════ -->
+  <nav class="nav" role="navigation" aria-label="Navigation principale">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <div class="nav__logo-mark">
+          <img src="assets/img/icons/glyph_zarma_bold.svg" alt="Logo ay ne hã ciina" width="40" height="40"/>
+        </div>
+        <div class="nav__logo-text">
+          <span class="nav__logo-name">ay ne hã ciina</span>
+          <span class="nav__logo-sub">Digital</span>
+        </div>
+      </a>
+      <div class="nav__links"><a href="langue.html" class="nav__link">La langue</a><a href="apprendre.html" class="nav__link">Apprendre</a><a href="ressources.html" class="nav__link">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link">Corpus NLP</a></div>
+      <div class="nav__actions">
+        <a href="contact.html" class="btn btn--primary btn--sm">Contribuer</a>
+      </div>
+      <button class="nav__burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile"><a href="langue.html" class="nav__link">La langue</a><a href="apprendre.html" class="nav__link">Apprendre</a><a href="ressources.html" class="nav__link">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link">Corpus NLP</a><a href="contact.html" class="nav__link active">Contribuer</a></div>
+
+  <header class="pg-header">
+    <div class="pg-header__orb"></div>
+    <div class="container">
+      <div class="pg-header__inner">
+        <div class="breadcrumb">
+          <a href="index.html">Accueil</a>
+          <span class="breadcrumb__sep">›</span>
+          <span>Contact</span>
+        </div>
+        <div class="pg-header__label">Contact · Contribution</div>
+        <h1 class="pg-header__title">Nous écrire</h1>
+        <p class="pg-header__desc">Une correction, un document, une collaboration : dites-nous comment vous souhaitez participer.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="pg-section">
+      <div class="container">
+        <div class="ct-layout">
+          <div class="ct-card">
+            <h2 class="ct-card__title">Envoyer un message</h2>
+            <p class="ct-card__sub">Votre message s’ouvre dans votre application de messagerie, prêt à être envoyé. Les champs marqués * sont obligatoires.</p>
+            <form id="contact-form" class="ct-form" data-to="zakubery@gmail.com" novalidate>
+              <div class="ct-row">
+                <div class="form-group"><label class="form-label" for="nom">Nom *</label><input class="form-input" id="nom" name="nom" type="text" autocomplete="name" required /></div>
+                <div class="form-group"><label class="form-label" for="email">Email *</label><input class="form-input" id="email" name="email" type="email" autocomplete="email" required /></div>
+              </div>
+              <div class="form-group"><label class="form-label" for="sujet">Sujet *</label><select class="form-input" id="sujet" name="sujet"><option value="dictionnaire">Corriger ou compléter le dictionnaire</option><option value="voix">Enregistrements audio</option><option value="ressource">Proposer un document pour la bibliothèque</option><option value="recherche">Collaboration, recherche</option><option value="presse">Presse et médias</option><option value="autre">Autre</option></select></div>
+              <div class="form-group"><label class="form-label" for="message">Message *</label><textarea class="form-textarea" id="message" name="message" rows="6" required placeholder="Pour une correction : indiquez le mot et ce qui est à changer."></textarea></div>
+              <p class="ct-err" id="ct-err" role="alert" hidden></p>
+              <div class="ct-actions"><button type="submit" class="btn btn--primary btn--lg">Préparer l’email</button></div>
+            </form>
+            <div class="ct-done" id="ct-done" hidden>
+              <h3>Votre messagerie s’est ouverte.</h3>
+              <p>Si rien ne s’affiche, écrivez directement à <a href="mailto:zakubery@gmail.com">zakubery@gmail.com</a> ou copiez votre message ci-dessous.</p>
+              <textarea class="form-textarea" id="ct-copy" rows="6" readonly></textarea>
+              <div class="btnrow"><button type="button" class="btn btn--outline" id="ct-copybtn">Copier le message</button><a href="index.html" class="btn btn--outline">Retour à l’accueil</a></div>
+            </div>
+          </div>
+
+          <aside class="ct-side">
+            <div class="tile"><span class="tile__tag">Email</span><p class="tile__desc"><a href="mailto:zakubery@gmail.com" style="color:var(--ocre-dark);font-weight:600">zakubery@gmail.com</a></p></div>
+            <a class="tile" href="contribuer-audio.html"><span class="tile__tag">Locuteurs</span><p class="tile__desc">Pas besoin d’écrire : enregistrez directement vos phrases en ligne.</p><span class="tile__go">Enregistrer →</span></a>
+            <div class="tile"><span class="tile__tag">Pièces jointes</span><p class="tile__desc">Pour envoyer un fichier (document, audio), joignez-le dans votre messagerie une fois le message ouvert.</p></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="pg-section pg-section--alt" aria-labelledby="t-faq">
+      <div class="container">
+        <div class="pg-head"><span class="section-label">FAQ</span><h2 class="section-title" id="t-faq">Questions fréquentes</h2></div>
+        <div class="faq">
+          <details><summary>Comment signaler une erreur dans le dictionnaire ?</summary><p>Choisissez « Corriger ou compléter le dictionnaire » et indiquez le mot, ce qui est faux et la forme correcte. Le lexique est un import en cours de relecture : les corrections de locuteurs sont les bienvenues.</p></details>
+          <details><summary>D’où viennent les contenus du site ?</summary><p>Les pages de grammaire et de présentation s’appuient sur des sources citées : la bi-grammaire de l’OIF (2009), la grammaire comparée de H. S. Hanafiou (2007) et le livre de Boubou Hama (1967). Le détail est sur la page <a href="recherche.html">Références</a>.</p></details>
+          <details><summary>Puis-je réutiliser les documents de la bibliothèque ?</summary><p>Les droits restent ceux des auteurs et des éditeurs. Les documents hébergés ici sont proposés pour la consultation ; pour tout autre usage, contactez les ayants droit.</p></details>
+          <details><summary>Comment prêter ma voix ?</summary><p>Rendez-vous sur la page <a href="contribuer-audio.html">Enregistrer sa voix</a>. Vous enregistrez, réécoutez, puis téléchargez le fichier à nous envoyer par email.</p></details>
+          <details><summary>Puis-je utiliser les données du dictionnaire dans un projet ?</summary><p>Elles sont consultables sur la page <a href="corpus.html">Corpus et données</a>. Elles sont sous licence <a href="licence.html">CC BY-SA 4.0</a> : citez le projet et partagez vos versions sous la même licence.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══ FOOTER ══════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">
+            <div class="footer__brand-mark"><img src="assets/img/icons/glyph_zarma_bold.svg" alt="" width="28" height="28"/></div>
+            <span class="footer__brand-name">ay ne hã ciina Digital</span>
+          </div>
+          <p class="footer__brand-desc">Dictionnaire, cours de grammaire et références pour la langue songhay-zarma. Projet de documentation ouvert.</p>
+          <div class="footer__socials">
+            <a href="https://www.youtube.com/@aynehaciina" class="footer__social" aria-label="YouTube" target="_blank" rel="noopener">▶</a>
+            <a href="https://www.tiktok.com/@ayneha" class="footer__social" aria-label="TikTok" target="_blank" rel="noopener">♪</a>
+            <a href="https://www.facebook.com/profile.php?id=61551012583501" class="footer__social" aria-label="Facebook" target="_blank" rel="noopener">f</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">La langue</div>
+          <div class="footer__col-links">
+            <a href="langue.html" class="footer__col-link">Histoire &amp; géographie</a>
+            <a href="langue.html#dialectes" class="footer__col-link">Dialectes</a>
+            <a href="langue.html#phonologie" class="footer__col-link">Sons et tons</a>
+            <a href="ressources.html#dictionnaire" class="footer__col-link">Dictionnaire</a>
+            <a href="ressources.html#bibliotheque" class="footer__col-link">Bibliothèque</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Données</div>
+          <div class="footer__col-links">
+            <a href="corpus.html" class="footer__col-link">Corpus et données</a>
+            <a href="recherche.html" class="footer__col-link">Références</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Communauté</div>
+          <div class="footer__col-links">
+            <a href="apprendre.html" class="footer__col-link">Apprendre</a>
+            <a href="communaute.html" class="footer__col-link">Communauté</a>
+            <a href="contribuer-audio.html" class="footer__col-link">Enregistrer sa voix</a>
+            <a href="contact.html" class="footer__col-link">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copy">© 2026 ay ne hã ciina Digital</span>
+        <div class="footer__bottom-links">
+          <a href="mentions-legales.html" class="footer__bottom-link">Mentions légales</a>
+          <a href="licence.html" class="footer__bottom-link">Licence</a>
+        </div>
+      </div></div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/analytics.js"></script>
+  <script src="assets/js/pages/contact.js"></script>
+</body>
+</html>

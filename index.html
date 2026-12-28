@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ay ne hã ciina Digital — Dictionnaire, grammaire et ressources zarma-songhay</title>
+  <meta name="description" content="Dictionnaire zarma-français, cours de grammaire, carte des dialectes et bibliothèque de références pour apprendre et documenter la langue songhay-zarma." />
+  <meta name="theme-color" content="#2C1A0E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ay ne hã ciina Digital — Dictionnaire, grammaire et ressources zarma-songhay" />
+  <meta property="og:description" content="Cherchez un mot, apprenez la grammaire, explorez les dialectes songhay-zarma." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages/index.css" />
+  <!-- Mesure d'audience : à ajouter une fois l'identifiant GA4 (ou Plausible/Umami) créé -->
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ════════════════════════════ -->
+  <nav class="nav" role="navigation" aria-label="Navigation principale">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <div class="nav__logo-mark">
+          <img src="assets/img/icons/glyph_zarma_bold.svg" alt="Logo ay ne hã ciina" width="40" height="40"/>
+        </div>
+        <div class="nav__logo-text">
+          <span class="nav__logo-name">ay ne hã ciina</span>
+          <span class="nav__logo-sub">Digital</span>
+        </div>
+      </a>
+      <div class="nav__links"><a href="langue.html" class="nav__link">La langue</a><a href="apprendre.html" class="nav__link">Apprendre</a><a href="ressources.html" class="nav__link">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link">Corpus NLP</a></div>
+      <div class="nav__actions">
+        <a href="contact.html" class="btn btn--primary btn--sm">Contribuer</a>
+      </div>
+      <button class="nav__burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile"><a href="langue.html" class="nav__link">La langue</a><a href="apprendre.html" class="nav__link">Apprendre</a><a href="ressources.html" class="nav__link">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link">Corpus NLP</a><a href="contact.html" class="nav__link">Contribuer</a></div>
+
+  <!-- ══ HERO ══════════════════════════════════ -->
+  <section class="hero" aria-label="Présentation">
+    <div class="hero__bg-orb hero__bg-orb--1"></div>
+    <div class="hero__bg-orb hero__bg-orb--2"></div>
+    <div class="hero__pattern"></div>
+
+    <div class="hero__left">
+      <div class="hero__eyebrow">Langue songhay-zarma</div>
+      <h1 class="hero__title">Préserver.<br>Apprendre.<br><em>Transmettre.</em></h1>
+      <p class="hero__desc hero__lead">Un dictionnaire, des cours de grammaire et une bibliothèque de références pour comprendre et pratiquer la langue.</p>
+
+      <form class="hero-search" action="ressources.html#dictionnaire" method="get" role="search">
+        <input type="search" name="q" placeholder="Un mot en zarma ou en français…" aria-label="Chercher dans le dictionnaire" autocomplete="off" autocapitalize="off" />
+        <button type="submit" class="btn btn--primary">Chercher</button>
+      </form>
+      <div class="hero-try"><span>Essayez :</span>
+        <a href="ressources.html?q=maison#dictionnaire">maison</a>
+        <a href="ressources.html?q=hari#dictionnaire">hari</a>
+        <a href="ressources.html?q=enfant#dictionnaire">enfant</a>
+      </div>
+
+      <div class="hero__actions">
+        <a href="apprendre.html" class="btn btn--outline-inverse btn--lg">Commencer les cours</a>
+        <a href="langue.html" class="btn btn--outline-inverse btn--lg">Découvrir la langue</a>
+      </div>
+    </div>
+
+    <div class="hero__right">
+      <div class="hero__visual">
+        <div class="hero__card-main">
+          <div class="hero__card-label">Mot du jour</div>
+          <div class="hero__word-block" id="wotd" aria-live="polite"></div>
+          <div class="hero__divider"></div>
+          <div class="hero__meta-row">
+            <span><span class="hero__meta-dot"></span>Dictionnaire du projet</span>
+            <span>en cours de relecture</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll"><div class="hero__scroll-line"></div>Découvrir</div>
+  </section>
+
+  <!-- ══ CHIFFRES ═══════════════════════════════ -->
+  <section class="stats-band" aria-label="Le projet en chiffres">
+    <div class="container">
+      <div class="stats-band__grid">
+        <div class="stats-band__item"><div class="stats-band__num">2 334</div><div class="stats-band__label">mots au dictionnaire</div></div>
+        <div class="stats-band__item"><div class="stats-band__num">8</div><div class="stats-band__label">leçons de grammaire</div></div>
+        <div class="stats-band__item"><div class="stats-band__num">12</div><div class="stats-band__label">variétés cartographiées</div></div>
+        <div class="stats-band__item"><div class="stats-band__num">15</div><div class="stats-band__label">références en bibliothèque</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PARCOURS ═══════════════════════════════ -->
+  <section class="paths" id="parcours" aria-labelledby="paths-title">
+    <div class="container">
+      <div class="paths__head">
+        <span class="section-label">Par où commencer</span>
+        <h2 class="section-title" id="paths-title">Que souhaitez-vous faire ?</h2>
+      </div>
+      <div class="paths__grid">
+        <a class="path anim-up" href="ressources.html#dictionnaire">
+          <span class="path__who">Je cherche un mot</span>
+          <h3 class="path__title">Dictionnaire</h3>
+          <p class="path__desc">Définitions en français, variantes, exemples traduits. Tapez en zarma ou en français.</p>
+          <span class="path__go">Chercher →</span>
+        </a>
+        <a class="path anim-up" href="apprendre.html">
+          <span class="path__who">Je veux apprendre</span>
+          <h3 class="path__title">Cours de grammaire</h3>
+          <p class="path__desc">Huit leçons sourcées, des sons à la phrase, avec des exemples à chaque étape.</p>
+          <span class="path__go">Commencer →</span>
+        </a>
+        <a class="path anim-up" href="langue.html">
+          <span class="path__who">Je veux comprendre</span>
+          <h3 class="path__title">La langue</h3>
+          <p class="path__desc">Histoire, géographie, dialectes sur une carte interactive, sons et tons.</p>
+          <span class="path__go">Explorer →</span>
+        </a>
+        <a class="path anim-up" href="ressources.html#bibliotheque">
+          <span class="path__who">Je veux lire</span>
+          <h3 class="path__title">Bibliothèque</h3>
+          <p class="path__desc">Grammaires, histoire et littérature : PDF à ouvrir ou liens vers les éditeurs.</p>
+          <span class="path__go">Parcourir →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MISSION ════════════════════════════════ -->
+  <section class="mission section" id="mission" aria-label="Notre mission">
+    <div class="container">
+      <div class="mission__inner">
+        <div class="mission__left anim-up">
+          <span class="section-label">Mission</span>
+          <h2 class="section-title">Une langue vivante mérite des outils modernes</h2>
+          <div class="divider"></div>
+          <blockquote class="mission__quote">« Construire le pont entre la tradition orale du ay ne hã ciina et les technologies de demain. »</blockquote>
+          <p class="mission__note">Les langues songhay sont parlées dans le bassin du Niger, du Mali au Bénin, et jusque dans le Sahara. Selon les sources, le zarma compte de 2 à 5 millions de locuteurs. Elles restent pourtant peu présentes dans les ressources numériques : ce projet rassemble, organise et rend accessible ce qui existe.</p>
+          <p class="mission__note"><a href="langue.html" style="color:var(--ocre-dark);font-weight:600">Lire la présentation de la langue →</a></p>
+        </div>
+        <div class="mission__right">
+          <div class="mission__pillars">
+            <div class="pillar anim-up"><div class="pillar__num">1</div><div class="pillar__content"><div class="pillar__title">Documenter</div><div class="pillar__desc">Un dictionnaire, une grammaire et une carte des dialectes, appuyés sur des sources citées.</div></div></div>
+            <div class="pillar anim-up"><div class="pillar__num">2</div><div class="pillar__content"><div class="pillar__title">Enseigner</div><div class="pillar__desc">Des leçons progressives et des vidéos pour les débutants comme pour les locuteurs d’héritage.</div></div></div>
+            <div class="pillar anim-up"><div class="pillar__num">3</div><div class="pillar__content"><div class="pillar__title">Rassembler</div><div class="pillar__desc">Une bibliothèque de références, ouvertes ou renvoyant vers leurs éditeurs.</div></div></div>
+            <div class="pillar anim-up"><div class="pillar__num">4</div><div class="pillar__content"><div class="pillar__title">Transmettre</div><div class="pillar__desc">Une communauté de locuteurs qui relit, corrige et enregistre sa langue.</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ BIBLIOTHÈQUE ═══════════════════════════ -->
+  <section class="shelf" aria-labelledby="shelf-title">
+    <div class="container">
+      <div class="shelf__head">
+        <div>
+          <span class="section-label">Bibliothèque</span>
+          <h2 class="section-title" id="shelf-title">Pour aller plus loin</h2>
+        </div>
+        <a href="ressources.html#bibliotheque" class="btn btn--outline">Toute la bibliothèque</a>
+      </div>
+      <div class="shelf__grid">
+        <a class="book anim-up" href="assets/docs/oif-bi-grammaire-ch1-songhay-zarma-francais.pdf" target="_blank" rel="noopener">
+          <span class="book__tag">Grammaire · PDF</span>
+          <span class="book__title">Bi-grammaire songhay-zarma – français, chapitre 1</span>
+          <span class="book__meta">OIF · 2009</span>
+          <span class="book__desc">Alphabets, voyelles, diacritiques et syllabes : le point de départ.</span>
+        </a>
+        <a class="book anim-up" href="assets/docs/hanafiou-grammaire-comparee-francais-songhay-zarma-2007.pdf" target="_blank" rel="noopener">
+          <span class="book__tag">Grammaire · PDF</span>
+          <span class="book__title">Grammaire comparée français – soŋay-zarma</span>
+          <span class="book__meta">H. S. Hanafiou · 2007</span>
+          <span class="book__desc">Phonétique, orthographe, nom, verbe et phrase, en comparant les deux langues.</span>
+        </a>
+        <a class="book anim-up" href="assets/docs/boubou-hama-histoire-traditionnelle-zarma-songhay-extrait.pdf" target="_blank" rel="noopener">
+          <span class="book__tag">Histoire · Extrait PDF</span>
+          <span class="book__title">L’histoire traditionnelle d’un peuple. Les Zarma-Songhay</span>
+          <span class="book__meta">Boubou Hama · 1967</span>
+          <span class="book__desc">Récits d’origine et traditions des Zarma-Songhay.</span>
+        </a>
+        <a class="book anim-up" href="ressources.html#bibliotheque">
+          <span class="book__tag">Littérature</span>
+          <span class="book__title">Anthologie de la littérature orale songhay-zarma</span>
+          <span class="book__meta">Fatimata Mounkaila · 2008 · 4 tomes</span>
+          <span class="book__desc">Chants, textes circonstanciels, histoire et éthique, textes récréatifs.</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ DIALECTES ══════════════════════════════ -->
+  <section class="dial" aria-labelledby="dial-title">
+    <div class="container">
+      <div class="dial__inner">
+        <div>
+          <span class="section-label">Dialectes</span>
+          <h2 class="section-title" id="dial-title">Une langue, douze variétés</h2>
+          <p style="color:var(--txt-secondary);line-height:1.8">Du Sahara à la côte béninoise, les variétés songhay-zarma diffèrent par leurs sons, leur vocabulaire et leur statut. La carte interactive les situe et résume ce que l’on en sait.</p>
+          <div class="dial__list" aria-label="Variétés">
+            <span>Zarma</span><span>Dendi</span><span>Kaado senni</span><span>Gaawo senni</span><span>Koyra chiini</span><span>Korandje</span><span>Tadaksahak</span><span>Tasawaq</span><span>Taqdal</span><span>et d’autres</span>
+          </div>
+          <a href="langue.html#dialectes" class="btn btn--primary">Ouvrir la carte</a>
+        </div>
+        <div class="dial__facts">
+          <div class="fact"><div class="fact__t">Des sources croisées</div><div class="fact__d">OIF, Hanafiou, Boubou Hama et Wikipédia, citées sur chaque page.</div></div>
+          <div class="fact"><div class="fact__t">Des désaccords signalés</div><div class="fact__d">Quand deux sources divergent (temps verbaux, nombre de locuteurs), la page le dit au lieu de trancher.</div></div>
+          <div class="fact"><div class="fact__t">Des zones schématiques</div><div class="fact__d">Les contours de la carte sont indicatifs ; certaines positions sont marquées « à confirmer ».</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CHAÎNES ════════════════════════════════ -->
+  <section class="chan" id="media" aria-labelledby="chan-title">
+    <div class="container">
+      <span class="section-label" style="color:var(--ocre-light)">Vidéos</span>
+      <h2 class="section-title" id="chan-title" style="color:var(--blanc)">Apprendre par l’image</h2>
+      <p style="color:rgba(245,239,228,.6);max-width:560px;margin-top:var(--space-3)">Leçons, mots du jour et séries sur nos trois chaînes.</p>
+      <div class="chan__grid">
+        <a class="chan-card" href="https://www.youtube.com/@aynehaciina" target="_blank" rel="noopener"><span class="chan-card__name">YouTube</span><span class="chan-card__num">584</span><span class="chan-card__lbl">abonnés · leçons et séries</span><span class="chan-card__go">Voir les cours →</span></a>
+        <a class="chan-card" href="https://www.tiktok.com/@ayneha" target="_blank" rel="noopener"><span class="chan-card__name">TikTok</span><span class="chan-card__num">138 000</span><span class="chan-card__lbl">abonnés · mots du jour</span><span class="chan-card__go">Voir les vidéos →</span></a>
+        <a class="chan-card" href="https://www.facebook.com/profile.php?id=61551012583501" target="_blank" rel="noopener"><span class="chan-card__name">Facebook</span><span class="chan-card__num">2 800</span><span class="chan-card__lbl">abonnés · communauté</span><span class="chan-card__go">Rejoindre →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTRIBUER ═════════════════════════════ -->
+  <section class="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="join__box anim-up">
+        <div>
+          <span class="section-label">Contribuer</span>
+          <h2 class="join__title" id="join-title">Vous parlez zarma ? Aidez-nous à le documenter.</h2>
+          <p class="join__desc">Relire une définition, corriger un exemple, prêter votre voix pour enregistrer des phrases : chaque geste améliore le dictionnaire pour tous.</p>
+        </div>
+        <div class="join__act">
+          <a href="contribuer-audio.html" class="btn btn--primary btn--lg">Enregistrer ma voix</a>
+          <a href="contact.html" class="btn btn--outline btn--lg">Signaler une correction</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CHERCHEURS (discret) ═══════════════════ -->
+  <div class="pro">
+    <div class="container pro__in">
+      <span>Chercheur ou ingénieur ? Le projet constitue aussi un corpus pour le traitement automatique de la langue.</span>
+      <a href="corpus.html">Corpus NLP →</a>
+    </div>
+  </div>
+
+  <!-- ══ FOOTER ══════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">
+            <div class="footer__brand-mark"><img src="assets/img/icons/glyph_zarma_bold.svg" alt="" width="28" height="28"/></div>
+            <span class="footer__brand-name">ay ne hã ciina Digital</span>
+          </div>
+          <p class="footer__brand-desc">Dictionnaire, cours de grammaire et références pour la langue songhay-zarma. Projet de documentation ouvert.</p>
+          <div class="footer__socials">
+            <a href="https://www.youtube.com/@aynehaciina" class="footer__social" aria-label="YouTube" target="_blank" rel="noopener">▶</a>
+            <a href="https://www.tiktok.com/@ayneha" class="footer__social" aria-label="TikTok" target="_blank" rel="noopener">♪</a>
+            <a href="https://www.facebook.com/profile.php?id=61551012583501" class="footer__social" aria-label="Facebook" target="_blank" rel="noopener">f</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">La langue</div>
+          <div class="footer__col-links">
+            <a href="langue.html" class="footer__col-link">Histoire &amp; géographie</a>
+            <a href="langue.html#dialectes" class="footer__col-link">Dialectes</a>
+            <a href="langue.html#phonologie" class="footer__col-link">Sons et tons</a>
+            <a href="ressources.html#dictionnaire" class="footer__col-link">Dictionnaire</a>
+            <a href="ressources.html#bibliotheque" class="footer__col-link">Bibliothèque</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Données</div>
+          <div class="footer__col-links">
+            <a href="corpus.html" class="footer__col-link">Corpus et données</a>
+            <a href="recherche.html" class="footer__col-link">Références</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Communauté</div>
+          <div class="footer__col-links">
+            <a href="apprendre.html" class="footer__col-link">Apprendre</a>
+            <a href="communaute.html" class="footer__col-link">Communauté</a>
+            <a href="contribuer-audio.html" class="footer__col-link">Enregistrer sa voix</a>
+            <a href="contact.html" class="footer__col-link">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copy">© 2026 ay ne hã ciina Digital</span>
+        <div class="footer__bottom-links">
+          <a href="mentions-legales.html" class="footer__bottom-link">Mentions légales</a>
+          <a href="licence.html" class="footer__bottom-link">Licence</a>
+        </div>
+      </div></div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/analytics.js"></script>
+  <script src="assets/js/pages/index.js"></script>
+
+</body>
+</html>

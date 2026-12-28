@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apprendre le Zarma Songhay — Cours de grammaire sourcés</title>
+  <meta name="description" content="Cours de grammaire zarma-songhay en huit leçons, fondé sur la bi-grammaire de l'OIF et la grammaire comparée de H. S. Hanafiou. Exemples sourcés, exercices corrigés." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+
+  <link rel="stylesheet" href="assets/css/pages/sous-pages.css" />
+  <link rel="stylesheet" href="assets/css/pages/sous-pages.css" />
+  <link rel="stylesheet" href="assets/css/pages/apprendre.css" />
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ════════════════════════════ -->
+  <nav class="nav" role="navigation" aria-label="Navigation principale">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <div class="nav__logo-mark">
+          <img src="assets/img/icons/glyph_zarma_bold.svg" alt="Logo ay ne hã ciina" width="40" height="40"/>
+        </div>
+        <div class="nav__logo-text">
+          <span class="nav__logo-name">ay ne hã ciina</span>
+          <span class="nav__logo-sub">Digital</span>
+        </div>
+      </a>
+      <div class="nav__links"><a href="langue.html" class="nav__link">La langue</a><a href="apprendre.html" class="nav__link active">Apprendre</a><a href="ressources.html" class="nav__link">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link">Corpus NLP</a></div>
+      <div class="nav__actions">
+        <a href="contact.html" class="btn btn--primary btn--sm">Contribuer</a>
+      </div>
+      <button class="nav__burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile"><a href="langue.html" class="nav__link">La langue</a><a href="apprendre.html" class="nav__link active">Apprendre</a><a href="ressources.html" class="nav__link">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link">Corpus NLP</a><a href="contact.html" class="nav__link">Contribuer</a></div>
+
+  <!-- ══ PAGE HEADER ═══════════════════════════ -->
+  <header class="learn-header" aria-label="En-tête apprentissage">
+    <div class="learn-header__orb learn-header__orb--1"></div>
+    <div class="learn-header__orb learn-header__orb--2"></div>
+    <div class="container">
+      <div class="learn-header__inner">
+        <div>
+          <div class="breadcrumb">
+            <a href="index.html">Accueil</a>
+            <span class="breadcrumb__sep">›</span>
+            <span>Apprendre</span>
+          </div>
+          <div class="learn-header__label">Grammaire pratique · Sources académiques</div>
+          <h1 class="learn-header__title">Apprendre le Zarma Songhay</h1>
+          <p class="learn-header__desc">
+            Un cours en huit leçons, construit sur la bi-grammaire de l'OIF et la grammaire comparée de H. S. Hanafiou. Chaque exemple est tiré de ces ouvrages. Prolongez avec nos vidéos sur YouTube, TikTok et Facebook.
+          </p>
+          <div class="level-pills">
+            <a href="#lecon-1" class="level-pill level-pill--a1">Écrire et prononcer</a>
+            <a href="#lecon-4" class="level-pill level-pill--a2">Le nom et le pronom</a>
+            <a href="#lecon-6" class="level-pill level-pill--b1">Le verbe</a>
+            <a href="#lecon-7" class="level-pill level-pill--heritage">La phrase</a>
+          </div>
+        </div>
+
+        <div class="header-platforms">
+          <a href="https://www.youtube.com/@aynehaciina" class="platform-stat" target="_blank" rel="noopener">
+            <div class="platform-stat__icon platform-stat__icon--yt">▶</div>
+            <div>
+              <div class="platform-stat__name">YouTube</div>
+              <div class="platform-stat__followers">Chaîne principale · Leçons longues</div>
+            </div>
+            <span class="platform-stat__arrow">↗</span>
+          </a>
+          <a href="https://www.tiktok.com/@ayneha" class="platform-stat" target="_blank" rel="noopener">
+            <div class="platform-stat__icon platform-stat__icon--tt">♪</div>
+            <div>
+              <div class="platform-stat__name">TikTok</div>
+              <div class="platform-stat__followers">Mots du jour · Micro-leçons</div>
+            </div>
+            <span class="platform-stat__arrow">↗</span>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61551012583501" class="platform-stat" target="_blank" rel="noopener">
+            <div class="platform-stat__icon platform-stat__icon--fb">f</div>
+            <div>
+              <div class="platform-stat__name">Facebook</div>
+              <div class="platform-stat__followers">Communauté · Live · Annonces</div>
+            </div>
+            <span class="platform-stat__arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══ FILTRE ════════════════════════════════ -->
+  <div class="filter-bar" role="navigation" aria-label="Filtrer les leçons par thème">
+    <div class="container">
+      <div class="filter-bar__inner">
+        <button class="filter-btn active" data-filter="all">Toutes les leçons</button>
+        <button class="filter-btn" data-filter="ecrire">Écrire et prononcer</button>
+        <button class="filter-btn" data-filter="nom">Le nom et le pronom</button>
+        <button class="filter-btn" data-filter="verbe">Le verbe</button>
+        <button class="filter-btn" data-filter="phrase">La phrase</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ COURS ═════════════════════════════════ -->
+  <section class="parcours-section section--sm" id="cours" aria-label="Cours de grammaire">
+    <div class="container">
+      <h2 class="parcours-section__title">Cours de grammaire zarma-songhay</h2>
+      <p class="parcours-section__sub">
+        Huit leçons, dans l'ordre de la bi-grammaire de l'OIF : écrire, nommer, conjuguer, construire.
+        Chaque exemple est tiré des ouvrages cités en bas de page.
+      </p>
+
+      <ol class="cours-index" aria-label="Sommaire des leçons">
+        <li data-level="ecrire"><a href="#lecon-1"><span class="cours-index__n">1</span><span>L'alphabet et l'orthographe<small>27 lettres, 4 lettres propres au zarma-songhay</small></span></a></li>
+        <li data-level="ecrire"><a href="#lecon-2"><span class="cours-index__n">2</span><span>Voyelles longues, nasales et consonnes doubles<small>Comment l'écriture note la longueur</small></span></a></li>
+        <li data-level="ecrire"><a href="#lecon-3"><span class="cours-index__n">3</span><span>Les sons et les tons<small>Consonnes, voyelles, quatre hauteurs de voix</small></span></a></li>
+        <li data-level="nom"><a href="#lecon-4"><span class="cours-index__n">4</span><span>Le nom : défini, pluriel, genre<small>Tout se place après le nom</small></span></a></li>
+        <li data-level="nom"><a href="#lecon-5"><span class="cours-index__n">5</span><span>Les pronoms personnels<small>Six pronoms, une seule forme sujet et objet</small></span></a></li>
+        <li data-level="verbe"><a href="#lecon-6"><span class="cours-index__n">6</span><span>Le verbe et ses particules<small>Un verbe qui ne se conjugue pas</small></span></a></li>
+        <li data-level="phrase"><a href="#lecon-7"><span class="cours-index__n">7</span><span>La phrase simple et la négation<small>Ordre des mots, si et mana</small></span></a></li>
+        <li data-level="phrase"><a href="#lecon-8"><span class="cours-index__n">8</span><span>Interroger, ordonner, situer<small>Questions, impératif, lieu</small></span></a></li>
+      </ol>
+
+      <!-- ───────── Leçon 1 ───────── -->
+      <article class="lecon" id="lecon-1" data-level="ecrire">
+        <div class="lecon__head">
+          <p class="lecon__num">Leçon 1</p>
+          <h3 class="lecon__title">L'alphabet et l'orthographe</h3>
+          <p class="lecon__goal">Reconnaître les 27 lettres et savoir lesquelles diffèrent du français.</p>
+        </div>
+        <div class="lecon__body">
+          <div class="retenir">
+            <p>L'alphabet compte <strong>27 lettres</strong> : 22 consonnes et 5 voyelles. 23 lettres sont communes avec le français ; 4 sont propres à la langue : <strong class="zm">ɲ  ŋ  š  ž</strong>.</p>
+            <p>Le français a trois lettres que le zarma-songhay n'utilise pas : <strong>q, v, x</strong>.</p>
+          </div>
+
+          <p class="lecon__line"><span class="zm">a b c d e f g h i j k l m n ɲ ŋ o p r s š t u w y z ž</span></p>
+
+          <p>Règle d'or : <strong>une lettre se prononce toujours de la même façon</strong>. En français, la même lettre change de son selon son entourage (<em>face</em>, <em>ciel</em>, <em>gage</em>).</p>
+
+          <div class="table-wrap">
+            <table class="ex-table">
+              <caption>Quelques repères de prononciation (approximations pour francophones)</caption>
+              <thead><tr><th scope="col">Lettre</th><th scope="col">Se prononce comme</th><th scope="col">Exemple</th></tr></thead>
+              <tbody>
+                <tr><td class="zm">ɲ</td><td>« gn » de <em>montagne</em></td><td><span class="zm">ɲa</span> mère</td></tr>
+                <tr><td class="zm">ŋ</td><td>« ng » de l'anglais <em>ring</em></td><td><span class="zm">daŋ</span> mettre</td></tr>
+                <tr><td class="zm">c</td><td>« tch »</td><td><span class="zm">caaca</span> jeu de cartes</td></tr>
+                <tr><td class="zm">j</td><td>« dj »</td><td><span class="zm">jase</span> épaule</td></tr>
+                <tr><td class="zm">w, y</td><td>comme dans l'anglais <em>were</em>, <em>yes</em></td><td><span class="zm">waani</span> savoir · <span class="zm">yo</span> dromadaire</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="note">Repère historique : le zarma-songhay est écrit depuis la conférence de Bamako (février 1966, Unesco). Le Niger a adopté l'alphabet par l'arrêté n° 017/MEN du 27 avril 1967. Les règles d'écriture actuelles datent de l'arrêté n° 215/MEN/SPCNRE du 19 octobre 1999.</p>
+
+          <details class="exo">
+            <summary>Vérifiez-vous</summary>
+            <p>Quelles lettres du français n'existent pas en zarma-songhay ? <strong>q, v, x.</strong><br>Combien de lettres propres à la langue ? <strong>4 : ɲ, ŋ, š, ž.</strong></p>
+          </details>
+
+          <p class="src">Sources : OIF, bi-grammaire, fiche 1 · Hanafiou 2007, §2 · prononciation : Targumi, leçon 10 · exemples : Hanafiou 2007, §1.1.3</p>
+        </div>
+      </article>
+
+      <!-- ───────── Leçon 2 ───────── -->
+      <article class="lecon" id="lecon-2" data-level="ecrire">
+        <div class="lecon__head">
+          <p class="lecon__num">Leçon 2</p>
+          <h3 class="lecon__title">Voyelles longues, nasales et consonnes doubles</h3>
+          <p class="lecon__goal">Savoir écrire la longueur d'une voyelle, la nasalité et une consonne géminée.</p>
+        </div>
+        <div class="lecon__body">
+          <div class="retenir">
+            <p><strong>Voyelle longue</strong> : on double la voyelle (<span class="zm">baaba</span>).<br>
+               <strong>Voyelle nasale</strong> : on ajoute un tilde.<br>
+               <strong>Consonne géminée</strong> : on double la consonne. Toutes peuvent l'être, sauf <span class="zm">h</span>.</p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="ex-table">
+              <thead><tr><th scope="col">Cas</th><th scope="col">Zarma-songhay</th><th scope="col">Français</th></tr></thead>
+              <tbody>
+                <tr><td>Voyelle longue</td><td class="zm">hiiri</td><td>perles</td></tr>
+                <tr><td>Voyelle longue</td><td class="zm">guusu</td><td>trou</td></tr>
+                <tr><td>Voyelle longue</td><td class="zm">deene</td><td>langue (organe)</td></tr>
+                <tr><td>Voyelle longue</td><td class="zm">boori</td><td>être bien, bon</td></tr>
+                <tr><td>Voyelle longue</td><td class="zm">haaru</td><td>rire</td></tr>
+                <tr><td>Voyelle nasale</td><td class="zm">hḛ</td><td>pleurer</td></tr>
+                <tr><td>Voyelle nasale</td><td class="zm">saha̰</td><td>force</td></tr>
+                <tr><td>Consonne géminée</td><td class="zm">sanni</td><td>parole</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>En français, c'est l'<strong>accent</strong> qui modifie la voyelle (<em>é, è, ê</em>) et les consonnes doubles se prononcent souvent comme une consonne simple (<em>aller</em>, <em>donner</em>).</p>
+
+          <details class="exo">
+            <summary>Vérifiez-vous</summary>
+            <p>Comment note-t-on la longueur d'une voyelle ? <strong>En la doublant.</strong><br>Quelle consonne ne peut pas être doublée ? <strong>h.</strong></p>
+          </details>
+
+          <p class="src">Sources : OIF, bi-grammaire, fiches 2 et 3 · exemples : Hanafiou 2007, §1.1.3 et §1.1.4</p>
+        </div>
+      </article>
+
+      <!-- ───────── Leçon 3 ───────── -->
+      <article class="lecon" id="lecon-3" data-level="ecrire">
+        <div class="lecon__head">
+          <p class="lecon__num">Leçon 3</p>
+          <h3 class="lecon__title">Les sons et les tons</h3>
+          <p class="lecon__goal">Connaître l'inventaire des sons et savoir que la hauteur de la voix peut changer le sens.</p>
+        </div>
+        <div class="lecon__body">
+          <div class="retenir">
+            <p>Le zarma-songhay a des <strong>voyelles brèves et longues</strong>, <strong>orales et nasales</strong>. C'est une <strong>langue à tons</strong> : la hauteur de la voix distingue des mots.</p>
+          </div>
+
+          <h4 class="lecon__sub">Consonnes, avec un mot pour chaque son</h4>
+          <div class="table-wrap">
+            <table class="ex-table ex-table--compact">
+              <thead><tr><th scope="col">Son</th><th scope="col">Mot</th><th scope="col">Transcription</th><th scope="col">Sens</th></tr></thead>
+              <tbody>
+                <tr><td>p</td><td class="zm">pati</td><td class="ipa">[pátí]</td><td>casser</td></tr>
+                <tr><td>b</td><td class="zm">baaba</td><td class="ipa">[bà:bà]</td><td>père</td></tr>
+                <tr><td>t</td><td class="zm">taari</td><td class="ipa">[tá:rí]</td><td>mensonge</td></tr>
+                <tr><td>d</td><td class="zm">doonu</td><td class="ipa">[dò:nú]</td><td>boule de mil</td></tr>
+                <tr><td>k</td><td class="zm">kaanu</td><td class="ipa">[ká:nù]</td><td>être bon, agréable</td></tr>
+                <tr><td>c</td><td class="zm">caaca</td><td class="ipa">[cá:cá]</td><td>jeu de cartes</td></tr>
+                <tr><td>j</td><td class="zm">jase</td><td class="ipa">[ɟá:sè]</td><td>épaule</td></tr>
+                <tr><td>m</td><td class="zm">ma</td><td class="ipa">[má:]</td><td>nom</td></tr>
+                <tr><td>n</td><td class="zm">naaru</td><td class="ipa">[ná:rú]</td><td>voyager</td></tr>
+                <tr><td>ɲ</td><td class="zm">ɲa</td><td class="ipa">[ɲâ:]</td><td>mère</td></tr>
+                <tr><td>ŋ</td><td class="zm">daŋ</td><td class="ipa">[dàŋ]</td><td>mettre</td></tr>
+                <tr><td>s</td><td class="zm">sanni</td><td class="ipa">[sánní]</td><td>parole</td></tr>
+                <tr><td>z</td><td class="zm">zaari</td><td class="ipa">[zá:rì]</td><td>jour</td></tr>
+                <tr><td>h</td><td class="zm">hamni</td><td class="ipa">[hámní]</td><td>mouche</td></tr>
+                <tr><td>l</td><td class="zm">lamti</td><td class="ipa">[làmtì]</td><td>sésame</td></tr>
+                <tr><td>r</td><td class="zm">roogo</td><td class="ipa">[ró:gò]</td><td>manioc</td></tr>
+                <tr><td>w</td><td class="zm">waani</td><td class="ipa">[wá:ní]</td><td>savoir</td></tr>
+                <tr><td>y</td><td class="zm">yo</td><td class="ipa">[jǒ:]</td><td>dromadaire</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4 class="lecon__sub">Voyelles orales : i, e, ε, a, ɔ, o, u</h4>
+          <div class="table-wrap">
+            <table class="ex-table ex-table--compact">
+              <thead><tr><th scope="col">Son</th><th scope="col">Mot</th><th scope="col">Sens</th></tr></thead>
+              <tbody>
+                <tr><td>i</td><td class="zm">biri</td><td>os</td></tr>
+                <tr><td>u</td><td class="zm">dugu</td><td>encens</td></tr>
+                <tr><td>e (long)</td><td class="zm">beere</td><td>aîné(e)</td></tr>
+                <tr><td>o (long)</td><td class="zm">boori</td><td>être bien, bon</td></tr>
+                <tr><td>ɔ (long)</td><td class="zm">kooro</td><td>hyène</td></tr>
+                <tr><td>a (long)</td><td class="zm">haaru</td><td>rire</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4 class="lecon__sub">Les tons : un même mot, quatre hauteurs</h4>
+          <div class="table-wrap">
+            <table class="ex-table ex-table--compact">
+              <thead><tr><th scope="col">Ton</th><th scope="col">Mot</th><th scope="col">Sens</th></tr></thead>
+              <tbody>
+                <tr><td>haut</td><td class="zm">bi <span class="ipa">[bí:]</span></td><td>filer</td></tr>
+                <tr><td>bas</td><td class="zm">bi <span class="ipa">[bì:]</span></td><td>plaie, ombre</td></tr>
+                <tr><td>montant</td><td class="zm">bi <span class="ipa">[bǐ:]</span></td><td>hier</td></tr>
+                <tr><td>descendant</td><td class="zm">bi <span class="ipa">[bî:]</span></td><td>être noir</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>L'analyse phonologique ne retient que <strong>deux tons</strong>, haut et bas. Les tons montant et descendant sont des enchaînements de deux tons simples. Le français, lui, a un accent fixe sur la dernière syllabe : l'habitude à désapprendre.</p>
+          <p class="note">Les tons ne sont pas notés dans l'écriture courante. Pour les entendre, écoutez des locuteurs : la page <a href="contribuer-audio.html">Contribuer</a> collecte des enregistrements.</p>
+
+          <details class="exo">
+            <summary>Vérifiez-vous</summary>
+            <p>Combien de tons phonétiques distingue-t-on pour <span class="zm">bi</span> ? <strong>Quatre.</strong> Combien de tons en analyse phonologique ? <strong>Deux.</strong></p>
+          </details>
+
+          <p class="src">Sources : Hanafiou 2007, §1.1.3, §1.1.4 et §1.4. Les transcriptions sont celles de l'auteur.</p>
+        </div>
+      </article>
+
+      <!-- ───────── Leçon 4 ───────── -->
+      <article class="lecon" id="lecon-4" data-level="nom">
+        <div class="lecon__head">
+          <p class="lecon__num">Leçon 4</p>
+          <h3 class="lecon__title">Le nom : défini, pluriel, genre</h3>
+          <p class="lecon__goal">Former « le », « les » et « des » en ajoutant une marque après le nom.</p>
+        </div>
+        <div class="lecon__body">
+          <div class="retenir">
+            <p>Il n'y a pas d'article devant le nom. La marque vient <strong>après</strong>, collée au nom :</p>
+            <p><strong>-o</strong> ou <strong>-a</strong> = défini singulier (« le, la ») · <strong>-ey</strong> = défini pluriel (« les ») · <strong class="zm">yaŋ</strong> = indéfini pluriel (« des »), séparé du nom.</p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="ex-table">
+              <caption>Le défini singulier</caption>
+              <thead><tr><th scope="col">Indéfini</th><th scope="col">Défini</th><th scope="col">Sens</th></tr></thead>
+              <tbody>
+                <tr><td class="zm">hari</td><td class="zm">haro</td><td>l'eau</td></tr>
+                <tr><td class="zm">goy</td><td class="zm">goyo</td><td>le travail</td></tr>
+                <tr><td class="zm">lokkol</td><td class="zm">lokkolo</td><td>l'école</td></tr>
+                <tr><td class="zm">ham</td><td class="zm">hamo</td><td>la viande</td></tr>
+                <tr><td class="zm">boŋ</td><td class="zm">boŋo</td><td>la tête</td></tr>
+                <tr><td class="zm">sana</td><td class="zm">sanaa</td><td>l'aiguille</td></tr>
+                <tr><td class="zm">deene</td><td class="zm">deena</td><td>la langue</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Les noms qui finissent par <span class="zm">i, u, y, w, l, m, n, ŋ, r</span> prennent <strong>-o</strong> ; les autres prennent <strong>-a</strong>.</p>
+
+          <div class="table-wrap">
+            <table class="ex-table">
+              <caption>Le pluriel</caption>
+              <thead><tr><th scope="col">Nom</th><th scope="col">Les…</th><th scope="col">Des…</th></tr></thead>
+              <tbody>
+                <tr><td class="zm">zanka</td><td class="zm">zankey <span class="tr">les enfants</span></td><td class="zm">zanka yaŋ <span class="tr">des enfants</span></td></tr>
+                <tr><td class="zm">boro</td><td class="zm">borey <span class="tr">les personnes</span></td><td class="zm">boro yaŋ <span class="tr">des personnes</span></td></tr>
+                <tr><td class="zm">tira</td><td class="zm">tirey <span class="tr">les papiers</span></td><td class="zm">tira yaŋ <span class="tr">des papiers</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4 class="lecon__sub">Le genre : seul le sexe naturel est marqué</h4>
+          <p>Pas de masculin ni de féminin grammatical. Pour préciser le sexe, on ajoute <span class="zm">aru</span> « mâle » ou <span class="zm">way</span> « femelle » :</p>
+          <p class="lecon__line"><span class="zm">alboro</span> homme ← <span class="zm">aru</span> + <span class="zm">boro</span> &nbsp;·&nbsp; <span class="zm">wayboro</span> femme ← <span class="zm">way</span> + <span class="zm">boro</span> &nbsp;·&nbsp; <span class="zm">hansi way</span> chienne</p>
+
+          <h4 class="lecon__sub">L'adjectif suit le nom</h4>
+          <div class="table-wrap">
+            <table class="ex-table">
+              <tbody>
+                <tr><td class="zm">zanka taji</td><td>nouvel enfant</td></tr>
+                <tr><td class="zm">zanka taji yaŋ</td><td>de nouveaux enfants</td></tr>
+                <tr><td class="zm">feeji beero</td><td>le grand mouton</td></tr>
+                <tr><td class="zm">feeji beerey</td><td>les grands moutons</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="note">Les auteurs ne s'accordent pas sur la nature de la marque du défini : voyelle brève (-a, -o) pour les uns, voyelle longue (-aa, -oo) pour les autres. Vous verrez les deux graphies.</p>
+
+          <details class="exo">
+            <summary>Vérifiez-vous</summary>
+            <p>Défini de <span class="zm">lokkol</span> : <strong class="zm">lokkolo</strong>. Pluriel défini de <span class="zm">zanka</span> : <strong class="zm">zankey</strong>. « Des personnes » : <strong class="zm">boro yaŋ</strong>.</p>
+          </details>
+
+          <p class="src">Sources : Hanafiou 2007, §3.2, §3.3, §3.4.1 et §3.4.2.1</p>
+        </div>
+      </article>
+
+      <!-- ───────── Leçon 5 ───────── -->
+      <article class="lecon" id="lecon-5" data-level="nom">
+        <div class="lecon__head">
+          <p class="lecon__num">Leçon 5</p>
+          <h3 class="lecon__title">Les pronoms personnels</h3>
+          <p class="lecon__goal">Connaître les six pronoms et leurs formes d'insistance.</p>
+        </div>
+        <div class="lecon__body">
+          <div class="retenir">
+            <p>Le pronom <strong>ne change pas de forme</strong> qu'il soit sujet ou complément. <span class="zm">a</span> veut dire « il » comme « elle » : le zarma-songhay ne distingue pas le genre.</p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="ex-table">
+              <thead><tr><th scope="col">Personne</th><th scope="col">Forme simple</th><th scope="col">Forme d'insistance</th><th scope="col">Français</th></tr></thead>
+              <tbody>
+                <tr><td>1re sing.</td><td class="zm">ay</td><td class="zm">agay</td><td>je, moi</td></tr>
+                <tr><td>2e sing.</td><td class="zm">ni</td><td class="zm">ni</td><td>tu, toi</td></tr>
+                <tr><td>3e sing.</td><td class="zm">a</td><td class="zm">nga</td><td>il, elle, lui</td></tr>
+                <tr><td>1re plur.</td><td class="zm">ir, iri</td><td class="zm">iri</td><td>nous</td></tr>
+                <tr><td>2e plur.</td><td class="zm">war, wara</td><td class="zm">war, wara</td><td>vous</td></tr>
+                <tr><td>3e plur.</td><td class="zm">i</td><td class="zm">ngi, ngey</td><td>ils, elles, eux</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-wrap">
+            <table class="ex-table">
+              <caption>Un même modèle, six pronoms</caption>
+              <tbody>
+                <tr><td class="zm">Ay ga koy lokkol.</td><td>Je vais à l'école.</td></tr>
+                <tr><td class="zm">Ni ga koy lokkol.</td><td>Tu vas à l'école.</td></tr>
+                <tr><td class="zm">A ga koy lokkol.</td><td>Il (elle) va à l'école.</td></tr>
+                <tr><td class="zm">Ir ga koy lokkol.</td><td>Nous partons à l'école.</td></tr>
+                <tr><td class="zm">War ga koy lokkol.</td><td>Vous partez à l'école.</td></tr>
+                <tr><td class="zm">I ga koy lokkol.</td><td>Ils (elles) partent à l'école.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>Le français a trois formes (<em>je</em> sujet, <em>me</em> objet, <em>moi</em> insistant) ; le zarma-songhay en a deux : simple et d'insistance.</p>
+          <p class="note">Le guide Targumi note <span class="zm">araŋ</span> pour « vous ». Les deux ouvrages universitaires de ce cours donnent <span class="zm">war</span> (<span class="zm">wara</span>).</p>
+
+          <details class="exo">
+            <summary>Vérifiez-vous</summary>
+            <p>Complétez : « ___ ga koy lokkol » pour « Il va à l'école » : <strong class="zm">A</strong>. Pour « Nous allons » : <strong class="zm">Ir</strong> (ou <span class="zm">Iri</span>).</p>
+          </details>
+
+          <p class="src">Sources : OIF, bi-grammaire, fiche 21 · Hanafiou 2007, §3.5.1 · remarque sur <em>araŋ</em> : Targumi</p>
+        </div>
+      </article>
+
+      <!-- ───────── Leçon 6 ───────── -->
+      <article class="lecon" id="lecon-6" data-level="verbe">
+        <div class="lecon__head">
+          <p class="lecon__num">Leçon 6</p>
+          <h3 class="lecon__title">Le verbe et ses particules</h3>
+          <p class="lecon__goal">Comprendre qu'on ne conjugue pas : on place une particule entre le pronom et le verbe.</p>
+        </div>
+        <div class="lecon__body">
+          <div class="retenir">
+            <p>Le verbe a <strong>une seule forme</strong>, quels que soient le temps, la personne et le mode. C'est la <strong>particule</strong> placée avant lui qui indique si l'action est achevée ou en cours.</p>
+            <p>À l'infinitif, le verbe est précédé de <strong class="zm">ka</strong> : <span class="zm">ka koy</span> aller · <span class="zm">ka caw</span> lire · <span class="zm">ka hantum</span> écrire · <span class="zm">ka day</span> acheter · <span class="zm">ka baa</span> aimer.</p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="ex-table">
+              <caption>Le verbe <span class="zm">koy</span> (aller, partir) ne change jamais</caption>
+              <thead><tr><th scope="col">Valeur</th><th scope="col">Zarma-songhay</th><th scope="col">Français</th></tr></thead>
+              <tbody>
+                <tr><td>Accompli</td><td class="zm">ay koy</td><td>je suis parti</td></tr>
+                <tr><td></td><td class="zm">iri koy</td><td>nous sommes partis</td></tr>
+                <tr><td>En cours</td><td class="zm">ay go ga koy</td><td>je suis en train de partir</td></tr>
+                <tr><td></td><td class="zm">iri go ga koy</td><td>nous sommes en train de partir</td></tr>
+                <tr><td>Inaccompli</td><td class="zm">ay ga koy</td><td>je partirai</td></tr>
+                <tr><td></td><td class="zm">a ga koy</td><td>il partira</td></tr>
+                <tr><td>Accompli négatif</td><td class="zm">ay mana koy</td><td>je ne suis pas parti</td></tr>
+                <tr><td>Inaccompli négatif</td><td class="zm">ay si koy</td><td>je ne pars pas, je ne partirai pas</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4 class="lecon__sub">Avec un objet : <span class="zm">na</span> apparaît</h4>
+          <div class="table-wrap">
+            <table class="ex-table">
+              <tbody>
+                <tr><td class="zm">a day feeji</td><td>il a acheté un mouton</td></tr>
+                <tr><td class="zm">a na feeji day</td><td>il a acheté un mouton</td></tr>
+                <tr><td class="zm">a ga feeji day</td><td>il achètera un mouton</td></tr>
+                <tr><td class="zm">a go ga feeji day</td><td>il est en train d'acheter un mouton</td></tr>
+                <tr><td class="zm">a mana feeji day</td><td>il n'a pas acheté un mouton</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Deux ordres sont possibles : <strong>sujet–verbe–objet</strong> (<span class="zm">a day feeji</span>) et <strong>sujet–objet–verbe</strong> (<span class="zm">a na feeji day</span>). Dans l'ordre sujet–objet–verbe, la particule <span class="zm">na</span> se glisse entre le sujet et l'objet.</p>
+          <p>Le français a trois groupes de verbes et des terminaisons pour chaque temps. Ici, rien de tel : on apprend le verbe une fois.</p>
+
+          <p class="note">Les sources ne découpent pas le temps de la même façon. La fiche 19 de l'OIF présente <span class="zm">ga</span> (présent), <span class="zm">na</span> ou rien (passé) et <span class="zm">ra</span> (futur). Hanafiou (2007), plus détaillé, analyse une opposition entre accompli et inaccompli. Ce cours suit Hanafiou. Faites confirmer l'usage par un locuteur de votre région.</p>
+
+          <details class="exo">
+            <summary>Vérifiez-vous</summary>
+            <p>« Je suis en train de partir » : <strong class="zm">ay go ga koy</strong>. « Nous ne sommes pas partis » : <strong class="zm">iri mana koy</strong>. « Il est en train d'acheter un mouton » : <strong class="zm">a go ga feeji day</strong>.</p>
+          </details>
+
+          <p class="src">Sources : OIF, bi-grammaire, fiches 18 et 19 · Hanafiou 2007, §4.4</p>
+        </div>
+      </article>
+
+      <!-- ───────── Leçon 7 ───────── -->
+      <article class="lecon" id="lecon-7" data-level="phrase">
+        <div class="lecon__head">
+          <p class="lecon__num">Leçon 7</p>
+          <h3 class="lecon__title">La phrase simple et la négation</h3>
+          <p class="lecon__goal">Construire une phrase affirmative, puis la mettre au négatif.</p>
+        </div>
+        <div class="lecon__body">
+          <div class="retenir">
+            <p>Une phrase simple suit le plan <strong>sujet – (particule) – verbe</strong>, avec ou sans objet. Pour nier, on remplace la particule : <strong class="zm">si</strong> pour le présent et le futur, <strong class="zm">mana</strong> pour le passé.</p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="ex-table">
+              <thead><tr><th scope="col">Affirmatif</th><th scope="col">Négatif</th></tr></thead>
+              <tbody>
+                <tr><td><span class="zm">Ami ga hugoo haabu.</span><br><span class="tr">Ami balaie la maison.</span></td><td><span class="zm">Ami si hugoo haabu.</span><br><span class="tr">Ami ne balaie pas la maison.</span></td></tr>
+                <tr><td><span class="zm">A ga koy lokkol.</span><br><span class="tr">Elle va à l'école.</span></td><td><span class="zm">A si koy lokkol.</span><br><span class="tr">Elle ne va pas à l'école.</span></td></tr>
+                <tr><td><span class="zm">Faatuma kaa hugey do.</span><br><span class="tr">Fatouma est venue à la maison.</span></td><td><span class="zm">Faatuma mana kaa hugey do.</span><br><span class="tr">Fatouma n'est pas venue à la maison.</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>Le français encadre le verbe (<em>ne… pas</em>). Le zarma-songhay place <strong>un seul mot</strong> avant le verbe.</p>
+
+          <details class="exo">
+            <summary>Vérifiez-vous</summary>
+            <p>Mettez au négatif : <span class="zm">Amadu ga koy lokkol.</span> → <strong class="zm">Amadu si koy lokkol.</strong><br>Mettez au négatif : <span class="zm">Faatuma kaa hugey do.</span> → <strong class="zm">Faatuma mana kaa hugey do.</strong></p>
+          </details>
+
+          <p class="src">Sources : OIF, bi-grammaire, fiches 27 et 28 · Hanafiou 2007, §4.4</p>
+        </div>
+      </article>
+
+      <!-- ───────── Leçon 8 ───────── -->
+      <article class="lecon" id="lecon-8" data-level="phrase">
+        <div class="lecon__head">
+          <p class="lecon__num">Leçon 8</p>
+          <h3 class="lecon__title">Interroger, ordonner, situer</h3>
+          <p class="lecon__goal">Poser une question, donner un ordre et dire où se passe l'action.</p>
+        </div>
+        <div class="lecon__body">
+          <h4 class="lecon__sub">Poser une question</h4>
+          <div class="retenir">
+            <p>Le mot interrogatif ouvre la phrase, suivi de <strong class="zm">no</strong>, du sujet, puis du verbe :</p>
+            <p class="lecon__line"><span class="zm">mot interrogatif + no + sujet + ga + verbe</span></p>
+          </div>
+          <div class="table-wrap">
+            <table class="ex-table">
+              <tbody>
+                <tr><td class="zm">Man no Amadu ga koy ?</td><td>Où va Amadou ?</td></tr>
+                <tr><td class="zm">May no ma caw ?</td><td>Qui lit ?</td></tr>
+                <tr><td class="zm">Macin no Haamidu ga tee ?</td><td>Qu'est-ce que Hamidou fait ?</td></tr>
+                <tr><td class="zm">Macin se Amadu ga kaa ?</td><td>Pourquoi Amadou vient-il ?</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Mots interrogatifs vus ici : <span class="zm">man</span> où · <span class="zm">may</span> qui · <span class="zm">macin</span> quoi · <span class="zm">macin se</span> pourquoi.</p>
+
+          <h4 class="lecon__sub">Donner un ordre</h4>
+          <p>On emploie l'impératif, ou la particule <strong class="zm">ma</strong> (2<sup>e</sup> personne du singulier ou du pluriel, 1<sup>re</sup> du pluriel).</p>
+          <div class="table-wrap">
+            <table class="ex-table">
+              <tbody>
+                <tr><td class="zm">Koy !</td><td>Va !</td></tr>
+                <tr><td class="zm">Wa koy !</td><td>Allez !</td></tr>
+                <tr><td class="zm">Ir ma koy !</td><td>Allons-y !</td></tr>
+                <tr><td class="zm">Wa hantum !</td><td>Écrivez !</td></tr>
+                <tr><td class="zm">Wa caw !</td><td>Lisez !</td></tr>
+                <tr><td class="zm">Wa kilaasoo haabu !</td><td>Balayez la classe !</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4 class="lecon__sub">Situer : la particule locative vient après</h4>
+          <div class="table-wrap">
+            <table class="ex-table">
+              <tbody>
+                <tr><td class="zm">Fanta ga koy yooboo ra.</td><td>Fanta va au marché.</td></tr>
+                <tr><td class="zm">A ga koy hugey do.</td><td>Elle va à la maison.</td></tr>
+                <tr><td class="zm">A ga koy hugey.</td><td>Elle va à la maison.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Le complément de lieu se place <strong>après le verbe</strong>. La particule (<span class="zm">ra</span>, <span class="zm">do</span>) suit le nom ; en français, la préposition le précède et reste obligatoire. En zarma-songhay, elle est <strong>facultative</strong>.</p>
+
+          <details class="exo">
+            <summary>Vérifiez-vous</summary>
+            <p>« Où va Amadou ? » : <strong class="zm">Man no Amadu ga koy ?</strong><br>« Lisez ! » : <strong class="zm">Wa caw !</strong><br>« Au marché » : <strong class="zm">yooboo ra</strong> (le mot, puis la particule).</p>
+          </details>
+
+          <p class="src">Sources : OIF, bi-grammaire, fiches 23, 29 et 31</p>
+        </div>
+      </article>
+
+      <!-- ───────── Sources ───────── -->
+      <div class="sources" id="sources">
+        <h3 class="sources__title">Sources et références</h3>
+        <ul class="sources__list">
+          <li><strong>OIF (2009)</strong>. <em>Bi-grammaire songhay-zarma – français</em>. Programme d'apprentissage du français en contexte multilingue. Direction : A. Maïga ; Y. M. Haïdara, H. S. Hanafiou, B. A. Touré, A. M. Haïdara, Z. Nounta ; collaboration : M. Daff, L.-J. Calvet. Chapitres 1, 3 et 4 (fiches 1 à 6, 18 à 26, 27 à 34).</li>
+          <li><strong>Hanafiou, H. S. (2007)</strong>. <em>Grammaire comparée à l'usage des formateurs de maîtres et auteurs de manuels bilingues, français – soŋay-zarma</em>. Institut de recherches en sciences humaines, Université Abdou Moumouni de Niamey.</li>
+          <li><strong>Targumi (2026)</strong>. « Apprendre le zarma : guide complet pour débutants » (23 avril 2026) et « Apprenons la langue Zarma, leçon n° 10 : l'alphabet ». Source grand public, utilisée uniquement pour les repères de prononciation et la remarque sur <em>araŋ</em>.</li>
+        </ul>
+        <p class="note">Ces ouvrages décrivent le zarma-songhay du Niger et du Mali. Les variétés locales diffèrent : faites valider vos phrases par un locuteur. Retrouvez les ouvrages dans la <a href="ressources.html#bibliotheque">bibliothèque</a>.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ CHAÎNES ════════════════════════════════ -->
+  <section class="pg-section pg-section--alt" id="chaines" aria-labelledby="t-chaines">
+    <div class="container">
+      <div class="pg-head">
+        <span class="section-label">Prolonger en vidéo</span>
+        <h2 class="section-title" id="t-chaines">Nos chaînes</h2>
+        <p class="pg-lead">Les leçons de ce cours se prolongent en vidéo : cours sur YouTube, mots du jour sur TikTok, échanges sur Facebook.</p>
+      </div>
+      <div class="pg-grid pg-grid--3">
+        <a class="tile" href="https://www.youtube.com/@aynehaciina" target="_blank" rel="noopener"><span class="tile__tag">YouTube</span><span class="tile__num">584</span><p class="tile__desc">abonnés · leçons et séries pour apprendre pas à pas.</p><span class="tile__go">Ouvrir la chaîne ↗</span></a>
+        <a class="tile" href="https://www.tiktok.com/@ayneha" target="_blank" rel="noopener"><span class="tile__tag">TikTok</span><span class="tile__num">138 000</span><p class="tile__desc">abonnés · un mot, une phrase, en une minute.</p><span class="tile__go">Ouvrir le compte ↗</span></a>
+        <a class="tile" href="https://www.facebook.com/profile.php?id=61551012583501" target="_blank" rel="noopener"><span class="tile__tag">Facebook</span><span class="tile__num">2 800</span><p class="tile__desc">abonnés · échanges avec les apprenants et les locuteurs.</p><span class="tile__go">Ouvrir la page ↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MOT DU JOUR ════════════════════════════ -->
+  <section class="mot-du-jour" id="mot-du-jour" aria-label="Mot du jour interactif">
+    <div class="container">
+      <div class="mot-du-jour__inner">
+
+        <div class="mot-card" id="mot-card">
+          <div class="mot-card__label">Mot du cours</div>
+          <div class="mot-card__word" id="mot-word">lokkol</div>
+          <div class="mot-card__phonetic" id="mot-phonetic"></div>
+          <div class="mot-card__sep"></div>
+          <div class="mot-card__def" id="mot-def">école</div>
+          <div class="mot-card__example" id="mot-example">
+            <strong id="mot-ex-zarma">A ga koy lokkol.</strong><br>
+            <span id="mot-ex-fr">Elle va à l'école.</span>
+          </div>
+          <div class="mot-card__nav">
+            <button class="mot-nav-btn" id="mot-prev" aria-label="Mot précédent">←</button>
+            <span class="mot-card__counter" id="mot-counter">1 / 5</span>
+            <button class="mot-nav-btn" id="mot-next" aria-label="Mot suivant">→</button>
+          </div>
+        </div>
+
+        <div class="mot-right anim-up">
+          <h2 class="mot-right__title">Cinq mots,<br>cinq exemples sourcés</h2>
+          <p class="mot-right__desc">
+            Des mots tirés des exemples du cours, avec leur transcription quand les ouvrages la donnent. Retrouvez le vocabulaire du quotidien en vidéo sur TikTok.
+          </p>
+          <div class="flex gap-4" style="flex-wrap: wrap;">
+            <a href="https://www.tiktok.com/@ayneha" class="btn btn--outline-inverse">Voir sur TikTok</a>
+            <a href="ressources.html" class="btn btn--outline-inverse">Dictionnaire</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">
+            <div class="footer__brand-mark"><img src="assets/img/icons/glyph_zarma_bold.svg" alt="" width="28" height="28"/></div>
+            <span class="footer__brand-name">ay ne hã ciina Digital</span>
+          </div>
+          <p class="footer__brand-desc">Dictionnaire, cours de grammaire et références pour la langue songhay-zarma. Projet de documentation ouvert.</p>
+          <div class="footer__socials">
+            <a href="https://www.youtube.com/@aynehaciina" class="footer__social" aria-label="YouTube" target="_blank" rel="noopener">▶</a>
+            <a href="https://www.tiktok.com/@ayneha" class="footer__social" aria-label="TikTok" target="_blank" rel="noopener">♪</a>
+            <a href="https://www.facebook.com/profile.php?id=61551012583501" class="footer__social" aria-label="Facebook" target="_blank" rel="noopener">f</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">La langue</div>
+          <div class="footer__col-links">
+            <a href="langue.html" class="footer__col-link">Histoire &amp; géographie</a>
+            <a href="langue.html#dialectes" class="footer__col-link">Dialectes</a>
+            <a href="langue.html#phonologie" class="footer__col-link">Sons et tons</a>
+            <a href="ressources.html#dictionnaire" class="footer__col-link">Dictionnaire</a>
+            <a href="ressources.html#bibliotheque" class="footer__col-link">Bibliothèque</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Données</div>
+          <div class="footer__col-links">
+            <a href="corpus.html" class="footer__col-link">Corpus et données</a>
+            <a href="recherche.html" class="footer__col-link">Références</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Communauté</div>
+          <div class="footer__col-links">
+            <a href="apprendre.html" class="footer__col-link">Apprendre</a>
+            <a href="communaute.html" class="footer__col-link">Communauté</a>
+            <a href="contribuer-audio.html" class="footer__col-link">Enregistrer sa voix</a>
+            <a href="contact.html" class="footer__col-link">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copy">© 2026 ay ne hã ciina Digital</span>
+        <div class="footer__bottom-links">
+          <a href="mentions-legales.html" class="footer__bottom-link">Mentions légales</a>
+          <a href="licence.html" class="footer__bottom-link">Licence</a>
+        </div>
+      </div></div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/analytics.js"></script>
+  <script src="assets/js/pages/apprendre.js"></script>
+
+</body>
+</html>

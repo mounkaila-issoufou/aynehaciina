@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enregistrer sa voix — ay ne hã ciina Digital</title>
+  <meta name="description" content="Enregistrez des phrases en zarma depuis votre appareil et proposez-en de nouvelles. Les enregistrements restent sur votre appareil jusqu'à ce que vous les envoyiez." />
+  <meta name="theme-color" content="#2C1A0E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages/contribuer-audio.css" />
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ════════════════════════════ -->
+  <nav class="nav" role="navigation" aria-label="Navigation principale">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <div class="nav__logo-mark">
+          <img src="assets/img/icons/glyph_zarma_bold.svg" alt="Logo ay ne hã ciina" width="40" height="40"/>
+        </div>
+        <div class="nav__logo-text">
+          <span class="nav__logo-name">ay ne hã ciina</span>
+          <span class="nav__logo-sub">Digital</span>
+        </div>
+      </a>
+      <div class="nav__links"><a href="langue.html" class="nav__link">La langue</a><a href="apprendre.html" class="nav__link">Apprendre</a><a href="ressources.html" class="nav__link">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link">Corpus NLP</a></div>
+      <div class="nav__actions">
+        <a href="contact.html" class="btn btn--primary btn--sm">Contribuer</a>
+      </div>
+      <button class="nav__burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile"><a href="langue.html" class="nav__link">La langue</a><a href="apprendre.html" class="nav__link">Apprendre</a><a href="ressources.html" class="nav__link">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link">Corpus NLP</a><a href="contact.html" class="nav__link active">Contribuer</a></div>
+
+  <!-- BARRE D'ONGLETS -->
+  <div class="top-bar">
+    <div class="top-bar__inner">
+      <div class="mode-tabs" role="tablist">
+        <button class="mode-tab active" id="tab-record" role="tab" onclick="setMode('record')"><span>Parler</span></button>
+        <button class="mode-tab" id="tab-write" role="tab" onclick="setMode('write')"><span>Écrire</span></button>
+      </div>
+      <span class="top-bar__note">Enregistrement sur votre appareil · rien n’est envoyé automatiquement</span>
+    </div>
+  </div>
+
+  <main class="audio-main">
+    <div id="panel-record">
+      <div class="record-layout">
+        <div>
+          <div class="record-stage">
+            <div class="stage-meta">
+              <div class="stage-meta__left"><span class="stage-counter" id="phrase-counter">1 / 30</span><span class="stage-cat">Phrase du dictionnaire</span></div>
+            </div>
+            <div class="stage-phrase">
+              <div class="phrase-main" id="phrase-zarma"></div>
+              <div class="phrase-translation" id="phrase-fr"></div>
+            </div>
+            <div class="stage-wave">
+              <div class="wave-idle" id="wave-idle"><div class="wave-idle__bar"></div><div class="wave-idle__bar"></div><div class="wave-idle__bar"></div><div class="wave-idle__bar"></div><div class="wave-idle__bar"></div><div class="wave-idle__bar"></div><div class="wave-idle__bar"></div><div class="wave-idle__bar"></div><div class="wave-idle__bar"></div><div class="wave-idle__bar"></div><div class="wave-idle__bar"></div></div>
+              <canvas class="wave-canvas" id="wave-canvas"></canvas>
+              <div class="wave-timer" id="wave-timer">0:00</div>
+              <div class="wave-label" id="wave-label">Prêt à enregistrer</div>
+            </div>
+            <div class="stage-controls">
+              <button class="ctrl-round" title="Agrandir le texte" aria-label="Agrandir le texte" onclick="toggleFont()">Aa</button>
+              <button class="ctrl-round" id="btn-play" title="Réécouter" aria-label="Réécouter" onclick="playback()" disabled>▶</button>
+              <button class="mic-btn mic-btn--idle" id="mic-btn" onclick="toggleRecord()" aria-label="Démarrer l’enregistrement" style="font-size:.9rem;font-weight:700;letter-spacing:.04em">REC</button>
+              <button class="ctrl-round" id="btn-submit" title="Enregistrer le fichier" aria-label="Enregistrer le fichier" onclick="saveRecording()" disabled>↓</button>
+              <button class="ctrl-round" title="Passer" aria-label="Passer cette phrase" onclick="skipPhrase()">⏭</button>
+            </div>
+            <div class="stage-state" id="stage-state" aria-live="polite"></div>
+            <div class="stage-actions">
+              <div class="stage-actions__left">
+                <button class="pill-btn" onclick="prevPhrase()">← Précédent</button>
+                <button class="pill-btn" onclick="reportPhrase()">Signaler une erreur</button>
+              </div>
+              <button class="pill-btn" onclick="nextPhrase()">Suivant →</button>
+            </div>
+            <div class="stage-note">Les phrases viennent des exemples du dictionnaire, en cours de relecture. Si une phrase vous semble fausse, passez-la ou signalez-la.</div>
+          </div>
+        </div>
+
+        <aside class="record-sidebar">
+          <div class="tips-card">
+            <div class="tips-card__head"><div><div class="tips-card__title">Conseils d’enregistrement</div><div class="tips-card__sub">À lire avant de commencer</div></div></div>
+            <div class="tips-list">
+              <div class="tip"><div class="tip__num">1</div><div class="tip__text"><strong>Endroit calme</strong> : sans rue, musique ou ventilateur.</div></div>
+              <div class="tip"><div class="tip__num">2</div><div class="tip__text"><strong>Distance</strong> : 20 à 30 cm du micro.</div></div>
+              <div class="tip"><div class="tip__num">3</div><div class="tip__text"><strong>Voix naturelle</strong> : ni trop vite, ni trop lent.</div></div>
+              <div class="tip"><div class="tip__num">4</div><div class="tip__text"><strong>Réécoutez</strong> avant d’enregistrer le fichier.</div></div>
+              <div class="tip"><div class="tip__num">5</div><div class="tip__text"><strong>Passez</strong> les phrases que vous ne comprenez pas.</div></div>
+            </div>
+          </div>
+          <div class="small-card">
+            <div class="small-card__title">Ma variété</div>
+            <select class="form-input" id="dialect" aria-label="Ma variété de la langue"><option value="zarma">Zarma</option><option value="dendi">Dendi</option><option value="songhay-gao">Songhay de Gao (Koyraboro senni)</option><option value="koyra-chiini">Koyra chiini</option><option value="autre">Autre / je ne sais pas</option></select>
+          </div>
+          <div class="small-card">
+            <div class="small-card__title">Ma session</div>
+            <div class="s-line"><span>Fichiers enregistrés</span><b id="st-saved">0</b></div>
+            <div class="s-line"><span>Phrases passées</span><b id="st-skip">0</b></div>
+            <div class="s-line"><span>Phrases disponibles</span><b id="phrase-total">30</b></div>
+          </div>
+          <div class="small-card">
+            <div class="small-card__title">Et ensuite ?</div>
+            <p>Chaque enregistrement est un fichier sur votre appareil. Envoyez-nous vos fichiers par email : ils seront écoutés avant tout usage.</p>
+            <a class="btn btn--outline btn--sm" href="contact.html?sujet=voix">Envoyer mes fichiers</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <div id="panel-write">
+      <div class="wr-layout">
+        <div class="wr-stage">
+          <div class="wr-head"><h2 class="wr-head__title">Proposer une phrase</h2><p class="wr-head__sub">Votre message s’ouvre dans votre messagerie. Chaque phrase est relue avant d’être utilisée.</p></div>
+          <div class="wr-body" id="w-to" data-to="zakubery@gmail.com">
+            <div class="form-group"><label class="form-label" for="w-zarma">Phrase en zarma *</label><textarea class="zarma-area" id="w-zarma" rows="3" placeholder="Écrivez une phrase en zarma…"></textarea></div>
+            <div class="wr-two">
+              <div class="form-group"><label class="form-label" for="w-fr">Traduction française *</label><input type="text" class="form-input" id="w-fr" placeholder="En français…"/></div>
+              <div class="form-group"><label class="form-label" for="w-dialect">Variété</label><select class="form-input" id="w-dialect"><option value="zarma">Zarma</option><option value="dendi">Dendi</option><option value="songhay-gao">Songhay de Gao (Koyraboro senni)</option><option value="koyra-chiini">Koyra chiini</option><option value="autre">Autre / je ne sais pas</option></select></div>
+            </div>
+            <div style="display:flex;justify-content:flex-end"><button class="btn btn--primary btn--lg" onclick="submitPhrase()">Préparer l’email</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ══ FOOTER ══════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">
+            <div class="footer__brand-mark"><img src="assets/img/icons/glyph_zarma_bold.svg" alt="" width="28" height="28"/></div>
+            <span class="footer__brand-name">ay ne hã ciina Digital</span>
+          </div>
+          <p class="footer__brand-desc">Dictionnaire, cours de grammaire et références pour la langue songhay-zarma. Projet de documentation ouvert.</p>
+          <div class="footer__socials">
+            <a href="https://www.youtube.com/@aynehaciina" class="footer__social" aria-label="YouTube" target="_blank" rel="noopener">▶</a>
+            <a href="https://www.tiktok.com/@ayneha" class="footer__social" aria-label="TikTok" target="_blank" rel="noopener">♪</a>
+            <a href="https://www.facebook.com/profile.php?id=61551012583501" class="footer__social" aria-label="Facebook" target="_blank" rel="noopener">f</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">La langue</div>
+          <div class="footer__col-links">
+            <a href="langue.html" class="footer__col-link">Histoire &amp; géographie</a>
+            <a href="langue.html#dialectes" class="footer__col-link">Dialectes</a>
+            <a href="langue.html#phonologie" class="footer__col-link">Sons et tons</a>
+            <a href="ressources.html#dictionnaire" class="footer__col-link">Dictionnaire</a>
+            <a href="ressources.html#bibliotheque" class="footer__col-link">Bibliothèque</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Données</div>
+          <div class="footer__col-links">
+            <a href="corpus.html" class="footer__col-link">Corpus et données</a>
+            <a href="recherche.html" class="footer__col-link">Références</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Communauté</div>
+          <div class="footer__col-links">
+            <a href="apprendre.html" class="footer__col-link">Apprendre</a>
+            <a href="communaute.html" class="footer__col-link">Communauté</a>
+            <a href="contribuer-audio.html" class="footer__col-link">Enregistrer sa voix</a>
+            <a href="contact.html" class="footer__col-link">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copy">© 2026 ay ne hã ciina Digital</span>
+        <div class="footer__bottom-links">
+          <a href="mentions-legales.html" class="footer__bottom-link">Mentions légales</a>
+          <a href="licence.html" class="footer__bottom-link">Licence</a>
+        </div>
+      </div></div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/analytics.js"></script>
+  <script src="assets/js/pages/contribuer-audio.js"></script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ressources — ay ne hã ciina Digital</title>
+  <meta name="description" content="Dictionnaire zarma-français avec définitions et exemples, et bibliothèque de grammaires, d'histoire et de littérature en songhay-zarma." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages/ressources.css" />
+  <!-- Mesure d'audience : à ajouter une fois l'identifiant GA4 (ou Plausible/Umami) créé -->
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ════════════════════════════ -->
+  <nav class="nav" role="navigation" aria-label="Navigation principale">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <div class="nav__logo-mark">
+          <img src="assets/img/icons/glyph_zarma_bold.svg" alt="Logo ay ne hã ciina" width="40" height="40"/>
+        </div>
+        <div class="nav__logo-text">
+          <span class="nav__logo-name">ay ne hã ciina</span>
+          <span class="nav__logo-sub">Digital</span>
+        </div>
+      </a>
+      <div class="nav__links"><a href="langue.html" class="nav__link">La langue</a><a href="apprendre.html" class="nav__link">Apprendre</a><a href="ressources.html" class="nav__link active">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link">Corpus NLP</a></div>
+      <div class="nav__actions">
+        <a href="contact.html" class="btn btn--primary btn--sm">Contribuer</a>
+      </div>
+      <button class="nav__burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile"><a href="langue.html" class="nav__link">La langue</a><a href="apprendre.html" class="nav__link">Apprendre</a><a href="ressources.html" class="nav__link active">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link">Corpus NLP</a><a href="contact.html" class="nav__link">Contribuer</a></div>
+
+  <!-- ══ PAGE HEADER ═══════════════════════════ -->
+  <header class="res-header" aria-label="En-tête ressources">
+    <div class="res-header__orb res-header__orb--1"></div>
+    <div class="res-header__orb res-header__orb--2"></div>
+    <div class="container">
+      <div class="res-header__inner">
+        <div class="breadcrumb">
+          <a href="index.html">Accueil</a>
+          <span class="breadcrumb__sep">›</span>
+          <span>Ressources</span>
+        </div>
+        <h1 class="res-header__title">Ressources</h1>
+        <p class="res-header__desc">Cherchez un mot, ou parcourez les livres et grammaires de référence.</p>
+        <nav class="res-nav" aria-label="Sections des ressources">
+          <div class="res-nav__sections">
+            <a href="#dictionnaire" class="res-nav__link active" data-section="dictionnaire">Dictionnaire</a>
+            <a href="#bibliotheque" class="res-nav__link" data-section="bibliotheque">Bibliothèque</a>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══ DICTIONNAIRE ═══════════════════════════ -->
+  <section class="res-section" id="dictionnaire" aria-labelledby="dict-title">
+    <div class="container">
+      <div class="res-head">
+        <span class="section-label">Dictionnaire</span>
+        <h2 class="section-title" id="dict-title">Trouvez un mot</h2>
+        <p class="section-subtitle"><span id="dict-total">2 334</span> mots, avec définition, variantes et exemples. Écrivez en zarma ou en français : la recherche reconnaît les deux.</p>
+      </div>
+
+      <div class="dict-box">
+        <div class="dict-field">
+          <input type="search" id="dict-input" class="dict-input" placeholder="Un mot en zarma ou en français…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Rechercher dans le dictionnaire" />
+          <button type="button" id="dict-clear" class="dict-clear" aria-label="Effacer la recherche">×</button>
+        </div>
+        <div class="dict-tools">
+          <div class="dict-try"><span>Essayez :</span>
+            <button type="button" class="dict-chip" data-try="ba">ba</button>
+            <button type="button" class="dict-chip" data-try="hari">hari</button>
+            <button type="button" class="dict-chip" data-try="maison">maison</button>
+            <button type="button" class="dict-chip" data-try="enfant">enfant</button>
+          </div>
+          <div class="dict-chars"><span>Lettres :</span>
+            <button type="button" class="dict-chip dict-chip--char" data-char="ɲ" aria-label="Insérer ɲ">ɲ</button>
+            <button type="button" class="dict-chip dict-chip--char" data-char="ŋ" aria-label="Insérer ŋ">ŋ</button>
+          </div>
+        </div>
+
+        <div class="dict-status" id="dict-status" aria-live="polite"></div>
+        <div class="dict-results" id="dict-results"></div>
+
+        <details class="dict-az">
+          <summary>Parcourir de A à Z</summary>
+          <div class="dict-az__l" id="dict-az-l"></div>
+        </details>
+      </div>
+
+      <div class="dict-foot">
+        <span>Lexique en cours de relecture par des locuteurs. Une erreur ou un mot manquant ? <a href="contact.html" style="color:var(--ocre-dark)">Écrivez-nous</a>.</span>
+        <details class="dict-open">
+          <summary>Pour les chercheurs et développeurs</summary>
+          <p>Données du lexique en accès libre :
+            <a href="assets/data/dictionnaire.json" download>JSON</a>
+            <a href="assets/data/dictionnaire.csv" download>CSV</a>
+            <a href="assets/data/zarma.db" download>SQLite</a></p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ BIBLIOTHÈQUE ════════════════════════════ -->
+  <section class="res-section res-section--alt" id="bibliotheque" aria-labelledby="lib-title">
+    <div class="container">
+      <div class="res-head">
+        <span class="section-label">Bibliothèque</span>
+        <h2 class="section-title" id="lib-title">Apprendre, comprendre, lire</h2>
+        <p class="section-subtitle">Une sélection de références, classées par besoin. Les PDF marqués « sur ce site » s’ouvrent directement.</p>
+      </div>
+
+      <div class="lib-tools">
+        <div class="lib-chips" role="group" aria-label="Choisir une collection">
+          <button type="button" class="lib-chip on" data-f="all" aria-pressed="true">Tout<span>15</span></button>
+          <button type="button" class="lib-chip" data-f="grammaire" aria-pressed="false">Grammaire<span>4</span></button>
+          <button type="button" class="lib-chip" data-f="histoire" aria-pressed="false">Histoire<span>1</span></button>
+          <button type="button" class="lib-chip" data-f="litterature" aria-pressed="false">Littérature<span>10</span></button>
+        </div>
+        <input type="search" id="lib-find" class="lib-find" placeholder="Titre ou auteur…" aria-label="Filtrer par titre ou auteur" />
+      </div>
+
+      <!-- Grammaire -->
+      <div class="coll" data-coll="grammaire">
+        <div class="coll__head">
+          <h3 class="coll__title">Apprendre la grammaire</h3>
+          <p class="coll__lead">Pour les débutants comme pour les enseignants. Suivez l’ordre proposé.</p>
+        </div>
+
+        <article class="doc" data-text="Bi-grammaire songhay-zarma français chapitre 1 OIF Maïga alphabet sons syllabes">
+          <div>
+            <div class="doc__step">Pour commencer</div>
+            <h4 class="doc__title">Bi-grammaire songhay-zarma – français · Chapitre 1</h4>
+            <div class="doc__meta">OIF, dir. Amidou Maïga · 2009 · Français</div>
+            <p class="doc__desc">Les alphabets des deux langues, la valeur des voyelles, les consonnes doubles, les signes diacritiques, les diphtongues et les syllabes (fiches 1 à 8).</p>
+          </div>
+          <div class="doc__act">
+            <a class="btn btn--primary btn--sm" href="assets/docs/oif-bi-grammaire-ch1-songhay-zarma-francais.pdf" target="_blank" rel="noopener">Ouvrir le PDF</a>
+            <span class="doc__info">Sur ce site · 0,2 Mo · <a class="doc__alt" href="assets/docs/oif-bi-grammaire-ch1-songhay-zarma-francais.pdf" download>télécharger</a></span>
+          </div>
+        </article>
+
+        <article class="doc" data-text="Bi-grammaire songhay-zarma français chapitre 3 OIF Maïga verbe temps pronoms compléments">
+          <div>
+            <div class="doc__step">Ensuite</div>
+            <h4 class="doc__title">Bi-grammaire songhay-zarma – français · Chapitre 3</h4>
+            <div class="doc__meta">OIF, dir. Amidou Maïga · 2009 · Français</div>
+            <p class="doc__desc">Le verbe et le temps grammatical, la relation sujet-verbe, les pronoms personnels, les compléments de lieu, de manière et de temps, les formes verbales (fiches 18 à 26).</p>
+          </div>
+          <div class="doc__act">
+            <a class="btn btn--primary btn--sm" href="assets/docs/oif-bi-grammaire-ch3-songhay-zarma-francais.pdf" target="_blank" rel="noopener">Ouvrir le PDF</a>
+            <span class="doc__info">Sur ce site · 0,2 Mo · <a class="doc__alt" href="assets/docs/oif-bi-grammaire-ch3-songhay-zarma-francais.pdf" download>télécharger</a></span>
+          </div>
+        </article>
+
+        <article class="doc" data-text="Bi-grammaire songhay-zarma français chapitre 4 OIF Maïga phrase négation interrogation">
+          <div>
+            <div class="doc__step">Puis</div>
+            <h4 class="doc__title">Bi-grammaire songhay-zarma – français · Chapitre 4</h4>
+            <div class="doc__meta">OIF, dir. Amidou Maïga · 2009 · Français</div>
+            <p class="doc__desc">Construire la phrase : déclarative, négative, interrogative, injonctive, exclamative, phrase complexe et proposition relative (fiches 27 à 34).</p>
+          </div>
+          <div class="doc__act">
+            <a class="btn btn--primary btn--sm" href="assets/docs/oif-bi-grammaire-ch4-songhay-zarma-francais.pdf" target="_blank" rel="noopener">Ouvrir le PDF</a>
+            <span class="doc__info">Sur ce site · 0,2 Mo · <a class="doc__alt" href="assets/docs/oif-bi-grammaire-ch4-songhay-zarma-francais.pdf" download>télécharger</a></span>
+          </div>
+        </article>
+
+        <article class="doc" data-text="Grammaire comparée français soŋay-zarma Hanafiou 2007 phonétique orthographe nom verbe phrase">
+          <div>
+            <div class="doc__step">Pour aller plus loin</div>
+            <h4 class="doc__title">Grammaire comparée français – soŋay-zarma</h4>
+            <div class="doc__meta">Hamidou Seydou Hanafiou · 2007 · Français</div>
+            <p class="doc__desc">Une grammaire complète qui compare les deux langues : phonétique, orthographe, le nom, le verbe et la phrase.</p>
+          </div>
+          <div class="doc__act">
+            <a class="btn btn--primary btn--sm" href="assets/docs/hanafiou-grammaire-comparee-francais-songhay-zarma-2007.pdf" target="_blank" rel="noopener">Ouvrir le PDF</a>
+            <span class="doc__info">Sur ce site · 0,7 Mo · <a class="doc__alt" href="assets/docs/hanafiou-grammaire-comparee-francais-songhay-zarma-2007.pdf" download>télécharger</a></span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Histoire -->
+      <div class="coll" data-coll="histoire">
+        <div class="coll__head">
+          <h3 class="coll__title">Histoire et traditions</h3>
+          <p class="coll__lead">Les Zarma-Songhay racontés par la tradition.</p>
+        </div>
+        <article class="doc" data-text="Boubou Hama histoire traditionnelle d'un peuple Zarma-Songhay Présence Africaine 1967">
+          <div>
+            <h4 class="doc__title">L’histoire traditionnelle d’un peuple. Les Zarma-Songhay</h4>
+            <div class="doc__meta">Boubou Hama · Présence Africaine, 1967 · Français</div>
+            <p class="doc__desc">Récits d’origine et traditions des Zarma-Songhay. Extrait de 32 pages ; le livre complet s’obtient chez l’éditeur.</p>
+          </div>
+          <div class="doc__act">
+            <a class="btn btn--primary btn--sm" href="assets/docs/boubou-hama-histoire-traditionnelle-zarma-songhay-extrait.pdf" target="_blank" rel="noopener">Ouvrir l’extrait</a>
+            <span class="doc__info">Sur ce site · 8 Mo · <a class="doc__alt" href="assets/docs/boubou-hama-histoire-traditionnelle-zarma-songhay-extrait.pdf" download>télécharger</a></span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Littérature -->
+      <div class="coll" data-coll="litterature">
+        <div class="coll__head">
+          <h3 class="coll__title">Littérature</h3>
+          <p class="coll__lead">Textes oraux et écrits, en songhay et en français. Catalogue de songhay.org.</p>
+        </div>
+
+        <div class="sub">
+          <h4 class="sub__title">Littérature orale</h4>
+          <article class="doc" data-text="Anthologie de la littérature orale songhay-zarma Fatimata Mounkaila 2008 chants histoire éthique textes circonstanciels récréatifs">
+            <div>
+              <h4 class="doc__title">Anthologie de la littérature orale songhay-zarma</h4>
+              <div class="doc__meta">Fatimata Mounkaila · 2008 · Français · 4 tomes</div>
+              <p class="doc__desc">Quatre volumes : textes circonstanciels, chants d’intégration sociale, histoire, éthique et idéal, textes récréatifs.</p>
+            </div>
+            <div class="doc__act">
+              <div class="doc__vols">
+                <a class="btn btn--outline btn--sm" href="https://isbnsearch.org/isbn/9782296067615" target="_blank" rel="noopener">Tome 1</a>
+                <a class="btn btn--outline btn--sm" href="https://isbnsearch.org/isbn/9782296210653" target="_blank" rel="noopener">Tome 2</a>
+                <a class="btn btn--outline btn--sm" href="https://isbnsearch.org/isbn/9782296210691" target="_blank" rel="noopener">Tome 3</a>
+                <a class="btn btn--outline btn--sm" href="https://isbnsearch.org/isbn/9782296074071" target="_blank" rel="noopener">Tome 4</a>
+              </div>
+              <span class="doc__info">Fiches du livre (ISBN) · externe</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="sub">
+          <h4 class="sub__title">Textes en songhay</h4>
+          <article class="doc" data-text="À l'école du caméléon Daamaamololoo cawyan fondaa Cissé Houssouba 2009 songhay">
+            <div>
+              <h4 class="doc__title">À l’école du caméléon – Daamaamololoo cawyan fondaa</h4>
+              <div class="doc__meta">A. Cissé, Mohomodou Houssouba · 2009 · Songhay</div>
+            </div>
+            <div class="doc__act"><a class="btn btn--primary btn--sm" href="https://www.songhay.org/fr/library/publications/23/" target="_blank" rel="noopener">Télécharger ↗</a><span class="doc__info">Sur songhay.org</span></div>
+          </article>
+          <article class="doc" data-text="Ay ne ha Hamidou Seydou Hanafiou 2004 songhay">
+            <div>
+              <h4 class="doc__title">Ay ne ha</h4>
+              <div class="doc__meta">Hamidou Seydou Hanafiou · 2004 · Songhay</div>
+            </div>
+            <div class="doc__act"><a class="btn btn--primary btn--sm" href="https://www.songhay.org/fr/library/publications/19/" target="_blank" rel="noopener">Télécharger ↗</a><span class="doc__info">Sur songhay.org</span></div>
+          </article>
+          <article class="doc" data-text="Bana Hamidou Seydou Hanafiou 1970 songhay">
+            <div>
+              <h4 class="doc__title">Bana</h4>
+              <div class="doc__meta">Hamidou Seydou Hanafiou · 1970 · Songhay</div>
+            </div>
+            <div class="doc__act"><a class="btn btn--primary btn--sm" href="https://www.songhay.org/fr/library/publications/24/" target="_blank" rel="noopener">Télécharger ↗</a><span class="doc__info">Sur songhay.org</span></div>
+          </article>
+          <article class="doc" data-text="Bone manti doonay Kadi Issa Mahamadou 2000 songhay">
+            <div>
+              <h4 class="doc__title">Bone manti doonay</h4>
+              <div class="doc__meta">Kadi Issa Mahamadou · 2000 · Songhay</div>
+            </div>
+            <div class="doc__act"><a class="btn btn--primary btn--sm" href="https://www.songhay.org/fr/library/publications/26/" target="_blank" rel="noopener">Télécharger ↗</a><span class="doc__info">Sur songhay.org</span></div>
+          </article>
+        </div>
+
+        <div class="sub">
+          <h4 class="sub__title">Textes en français</h4>
+          <article class="doc" data-text="Au sortir de belle île Gungu-henna fattaroo Mohomodou Houssouba 2000">
+            <div>
+              <h4 class="doc__title">Au sortir de belle île – Gungu-henna fattaroo</h4>
+              <div class="doc__meta">Mohomodou Houssouba · 2000 · Français</div>
+            </div>
+            <div class="doc__act"><a class="btn btn--primary btn--sm" href="https://www.songhay.org/fr/library/publications/30/" target="_blank" rel="noopener">Télécharger ↗</a><span class="doc__info">Sur songhay.org</span></div>
+          </article>
+          <article class="doc" data-text="Bagoundié blues Mohomodou Houssouba 2003">
+            <div>
+              <h4 class="doc__title">Bagoundié blues</h4>
+              <div class="doc__meta">Mohomodou Houssouba · 2003 · Français</div>
+            </div>
+            <div class="doc__act"><a class="btn btn--outline btn--sm" href="https://www.amazon.com/Bagoundie-Blues-Mohomodou-Houssouba/dp/2841722406" target="_blank" rel="noopener">Voir le livre ↗</a><span class="doc__info">Sur Amazon</span></div>
+          </article>
+        </div>
+      </div>
+
+      <p class="lib-none" id="lib-none" hidden>Aucun document ne correspond. Essayez un autre mot ou choisissez « Tout ».</p>
+      <p class="lib-legal">Références : OIF, <em>Bi-grammaire songhay-zarma – français</em> ; H. S. Hanafiou (2007) ; Boubou Hama (Présence Africaine, 1967) ; <a href="https://www.songhay.org/fr/library" target="_blank" rel="noopener">bibliothèque de songhay.org</a>. Les droits restent ceux des auteurs et des éditeurs.</p>
+    </div>
+  </section>
+
+  <!-- ══ CTA ════════════════════════════════════ -->
+  <section class="res-cta" aria-label="Contribuer aux ressources">
+    <div class="container">
+      <div class="res-cta__inner">
+        <div>
+          <span class="section-label" style="color: var(--ocre-light);">Ressources manquantes ?</span>
+          <h2 class="res-cta__title">Contribuez à la bibliothèque</h2>
+          <p class="res-cta__desc">
+            Vous avez un document, un enregistrement, une traduction ou une publication à partager ? Écrivez-nous : chaque document est vérifié avant d’être ajouté, et les droits des auteurs et des éditeurs sont respectés.
+          </p>
+        </div>
+        <div class="res-cta__actions">
+          <a href="contact.html" class="btn btn--primary btn--lg">Soumettre une ressource</a>
+          <a href="contribuer-audio.html" class="btn btn--outline-inverse btn--lg">Enregistrer sa voix</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">
+            <div class="footer__brand-mark"><img src="assets/img/icons/glyph_zarma_bold.svg" alt="" width="28" height="28"/></div>
+            <span class="footer__brand-name">ay ne hã ciina Digital</span>
+          </div>
+          <p class="footer__brand-desc">Dictionnaire, cours de grammaire et références pour la langue songhay-zarma. Projet de documentation ouvert.</p>
+          <div class="footer__socials">
+            <a href="https://www.youtube.com/@aynehaciina" class="footer__social" aria-label="YouTube" target="_blank" rel="noopener">▶</a>
+            <a href="https://www.tiktok.com/@ayneha" class="footer__social" aria-label="TikTok" target="_blank" rel="noopener">♪</a>
+            <a href="https://www.facebook.com/profile.php?id=61551012583501" class="footer__social" aria-label="Facebook" target="_blank" rel="noopener">f</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">La langue</div>
+          <div class="footer__col-links">
+            <a href="langue.html" class="footer__col-link">Histoire &amp; géographie</a>
+            <a href="langue.html#dialectes" class="footer__col-link">Dialectes</a>
+            <a href="langue.html#phonologie" class="footer__col-link">Sons et tons</a>
+            <a href="ressources.html#dictionnaire" class="footer__col-link">Dictionnaire</a>
+            <a href="ressources.html#bibliotheque" class="footer__col-link">Bibliothèque</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Données</div>
+          <div class="footer__col-links">
+            <a href="corpus.html" class="footer__col-link">Corpus et données</a>
+            <a href="recherche.html" class="footer__col-link">Références</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Communauté</div>
+          <div class="footer__col-links">
+            <a href="apprendre.html" class="footer__col-link">Apprendre</a>
+            <a href="communaute.html" class="footer__col-link">Communauté</a>
+            <a href="contribuer-audio.html" class="footer__col-link">Enregistrer sa voix</a>
+            <a href="contact.html" class="footer__col-link">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copy">© 2026 ay ne hã ciina Digital</span>
+        <div class="footer__bottom-links">
+          <a href="mentions-legales.html" class="footer__bottom-link">Mentions légales</a>
+          <a href="licence.html" class="footer__bottom-link">Licence</a>
+        </div>
+      </div></div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/analytics.js"></script>
+  <script src="assets/data/dictionnaire.js"></script>
+  <script src="assets/js/pages/dictionnaire.js"></script>
+  <script src="assets/js/pages/ressources.js"></script>
+</body>
+</html>

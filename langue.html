@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La langue Zarma Songhay — Histoire, dialectes et grammaire sourcés</title>
+  <meta name="description" content="Histoire, géographie, dialectes, sons, tons et grammaire du zarma-songhay, d'après Boubou Hama, l'OIF et Hanafiou. Carte des dialectes sur fond de contours réels." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/global.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+
+  <link rel="stylesheet" href="assets/css/pages/langue.css" />
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ════════════════════════════ -->
+  <nav class="nav" role="navigation" aria-label="Navigation principale">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <div class="nav__logo-mark">
+          <img src="assets/img/icons/glyph_zarma_bold.svg" alt="Logo ay ne hã ciina" width="40" height="40"/>
+        </div>
+        <div class="nav__logo-text">
+          <span class="nav__logo-name">ay ne hã ciina</span>
+          <span class="nav__logo-sub">Digital</span>
+        </div>
+      </a>
+      <div class="nav__links"><a href="langue.html" class="nav__link active">La langue</a><a href="apprendre.html" class="nav__link">Apprendre</a><a href="ressources.html" class="nav__link">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link">Corpus NLP</a></div>
+      <div class="nav__actions">
+        <a href="contact.html" class="btn btn--primary btn--sm">Contribuer</a>
+      </div>
+      <button class="nav__burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="nav__mobile"><a href="langue.html" class="nav__link active">La langue</a><a href="apprendre.html" class="nav__link">Apprendre</a><a href="ressources.html" class="nav__link">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link">Corpus NLP</a><a href="contact.html" class="nav__link">Contribuer</a></div>
+
+  <!-- ══ EN-TÊTE ═══════════════════════════════ -->
+  <header class="lng-header">
+    <div class="lng-header__orb lng-header__orb--1"></div>
+    <div class="lng-header__orb lng-header__orb--2"></div>
+    <div class="container">
+      <div class="lng-header__inner">
+        <div>
+          <div class="breadcrumb">
+            <a href="index.html">Accueil</a>
+            <span class="breadcrumb__sep">›</span>
+            <span>La langue</span>
+          </div>
+          <div class="lng-header__label">Histoire · Dialectes · Linguistique</div>
+          <h1 class="lng-header__title">
+            Le Zarma Songhay —<br>
+            une langue <em>vivante</em>
+          </h1>
+          <p class="lng-header__desc">
+            Langue de la branche songhay (famille nilo-saharienne), appelée soŋay au Mali et soŋay-zarma au Niger. Elle se parle de Hombori et Djenné à Gaya et Kandi : dans le sud-ouest du Niger, le sud-est du Mali, le nord du Bénin et le nord du Burkina Faso.
+          </p>
+          <div class="lng-header__stats">
+            <div class="lng-stat"><div class="lng-stat__num">27</div><div class="lng-stat__lbl">Lettres</div></div>
+            <div class="lng-stat"><div class="lng-stat__num">2</div><div class="lng-stat__lbl">Tons</div></div>
+            <div class="lng-stat"><div class="lng-stat__num">SOV·SVO</div><div class="lng-stat__lbl">Ordres des mots</div></div>
+          </div>
+        </div>
+
+        <div class="lng-header__map">
+          <div class="map-container">
+            <span class="map-title">Carte des dialectes du songhay</span>
+            <svg class="map-svg map-svg--mini" viewBox="0 0 520 480" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Carte des dialectes songhay">
+<defs><clipPath id="mapclip2"><rect width="520" height="480" rx="6"/></clipPath></defs>
+<rect width="520" height="480" fill="#152a1e" rx="6"/>
+<g clip-path="url(#mapclip2)">
+<g class="map-countries">
+<path class="mc" data-country="Sudan" d="M598.8,419.8L586.8,412.8L581.4,408.3L580.3,403.3L582.9,396.7L582.8,390.2L573.8,380.2L572,373.4L572.2,369.5L566.4,364.8L566.3,355.4L563,349.2L557.4,350.2L559,344.2L563.1,337.5L561.3,330.8L566.5,325.9L563.2,322.1L567.3,312.1L574.5,300.1L588.1,301.2L587.3,235.8L587.5,228.8L605.6,228.7L605.6,195.1L668.7,195.1L729.6,195.1L791.9,195.1L797,211.7L793.6,214.7L795.8,232L801.6,251.8L807.6,255.9L816.2,262L808.2,271.4L796.7,274.1L791.7,279.2L790.2,290.1L783.4,314L785.1,320.5L782.5,334.4L776.2,350.3L766.7,358.3L760,370.5L758.4,377.1L750.9,381.6L746.3,398.2L746.5,412.5L746.3,400.2L744.1,399.8L744.4,391.9L742.6,386.4L734.5,380.1L732.5,368.6L734.5,356.7L727.2,355.6L726.1,359.2L716.7,360L720.4,364.7L721.7,374.4L713.2,383.1L705.4,394.6L697.2,396.3L684,387L678.1,390.3L676.5,394.9L668.4,397.9L667.9,401.2L652.2,401.2L650.1,397.9L638.7,397.4L633.1,400.1L628.7,398.7L620.6,389.4L617.9,385L606.6,387.2L602.3,394.6L598.3,408.9L592.9,411.8L588.1,413.6Z"/>
+<path class="mc" data-country="Chad" d="M587.3,235.8L588.1,301.2L574.5,300.1L567.3,312.1L563.2,322.1L566.5,325.9L561.3,330.8L563.1,337.5L559,344.2L557.4,350.2L563,349.2L566.3,355.4L566.4,364.8L572.2,369.5L572,373.4L562.1,376.1L554.1,382.6L542.7,400L528,407.3L512.8,406.4L508.4,407.8L509.9,413.4L501.7,419L495.1,425.1L475.3,431.2L471.4,427.6L468.8,427.3L465.8,431.4L452.9,432.6L455.3,428.3L450.4,417.4L448.2,410.8L441.3,408.1L432.1,398.8L435.5,391.3L442.6,392.9L447.1,391.7L455.8,391.9L447.3,377.4L447.8,366.7L446.8,356.1L440.6,345.8L442.1,338.2L432.1,337.8L432.1,327.4L425.6,321.4L432.4,300L452.4,284.6L453.2,263.2L459.3,229.5L462.7,222.3L456.1,216.5L455.9,211.2L450,206.8L446.2,180.4L462,171.1L524.6,203.7Z"/>
+<path class="mc" data-country="Senegal" d="M-49.6,333.9L-56.1,321.3L-63.9,315.5L-57,312.5L-49.5,301L-45.7,292.6L-40.3,287.4L-32.5,288.8L-24.9,285.2L-16.1,285.1L-8.6,289.9L1.8,294.2L11.3,306.2L21.7,317.4L22.5,327.5L25.5,336.7L31.4,341.2L32.8,347.5L32,352.5L29.8,353.4L21.2,352.1L20,353.9L16.6,354.3L5.3,350.3L-2.3,350.2L-31.3,349.5L-35.5,351.3L-40.7,350.8L-49.1,353.4L-51.7,341.1L-37.4,341.4L-33.6,339.2L-30.7,339L-24.9,335.3L-18.2,338.7L-11.3,339L-4.6,335.4L-7.7,330.7L-12.9,333.4L-17.8,333.3L-24,329.4L-29,329.6L-32.5,333.4Z"/>
+<path class="mc mc--active" data-country="Mali" d="M32,352.5L32.8,347.5L31.4,341.2L25.5,336.7L22.5,327.5L21.7,317.4L27,314.4L29.6,304.8L34.6,304.4L45.6,309L54.5,305.8L60.5,306.8L62.9,303.2L125.9,303L129.4,291.5L126.7,289.5L119.1,218L111.5,144.5L135.6,144.2L188.5,181.7L241.5,218.5L245.3,226.4L255,231.2L262.3,233.9L262.5,244.5L279.9,242.9L280,280.9L271.4,291.8L270,301.9L256.1,304.5L234.6,305.9L228.9,311.7L218.8,312.3L208.7,312.4L204.8,309.2L196.1,311.6L181.5,318.3L178.5,323.4L166.3,330.6L164.1,334.8L157.6,338.1L150,335.9L145.7,339.8L143.4,350.9L130.9,364.2L131.3,369.6L127,376.4L128,385.7L121.5,388.1L117.9,390.1L115.4,383.2L110.9,385L108.2,384.7L105.3,389.4L93.1,389.3L88.8,386.9L86.8,388.3L82,383.7L82.8,379L80.8,377.1L77.5,378.7L78.1,373.5L81.3,369.3L74.9,362.6L73,358.2L69.5,354.6L66.4,354.2L62.6,356.5L57.5,358.6L53.2,362.1L46.5,360.8L42.1,356.7L39.5,356.2L35.4,358.3L32.9,358.4Z"/>
+<path class="mc" data-country="Mauritania" d="M-55.1,212L-51.7,206.4L9.8,206.5L6.8,182L10.7,173.2L25.4,171.7L24.9,127.5L76.4,128.4L76.5,101.8L135.6,144.2L111.5,144.5L119.1,218L126.7,289.5L129.4,291.5L125.9,303L62.9,303.2L60.5,306.8L54.5,305.8L45.6,309L34.6,304.4L29.6,304.8L27,314.4L21.7,317.4L11.3,306.2L1.8,294.2L-8.6,289.9L-16.1,285.1L-24.9,285.2L-32.5,288.8L-40.3,287.4L-45.7,292.6L-47.1,283.8L-42.7,275.7L-40.7,260.2L-42.4,243.8L-44.4,235.6L-42.8,227.2L-46.9,219.2Z"/>
+<path class="mc mc--active" data-country="Benin" d="M255.1,451L242.2,452.8L238.3,441.9L239,405.5L235.9,402.2L235.2,394.4L229.8,388.8L225,384.1L227,375.7L232.4,373.9L235.6,366.9L243.3,365.4L246.7,360.6L252,355.9L257.6,355.8L269.6,365.1L269,370.4L272.5,379.9L269.5,386.3L271.1,390.6L263.5,400.5L258.6,405.4L255.7,415.4L256.1,425.5Z"/>
+<path class="mc mc--active" data-country="Niger" d="M446.2,180.4L450,206.8L455.9,211.2L456.1,216.5L462.7,222.3L459.3,229.5L453.2,263.2L452.4,284.6L432.4,300L425.6,321.4L432.1,327.4L432.1,337.8L442.1,338.2L440.6,345.8L436.1,346.7L435.6,351.8L432.7,352.2L422.1,334.5L418.4,333.9L406.1,342.9L394,338.2L385.5,337.3L381,339.5L371.7,339.1L362.5,345.9L354.5,346.3L335.4,338L328,341.9L320,341.7L314.1,335.6L298.3,329.5L281.5,331.5L277.4,335L275.2,344.2L270.7,350.7L269.6,365.1L257.6,355.8L252,355.9L246.7,360.6L247.1,349.6L229,345.9L228.5,338.1L219.6,327.5L217.5,320.2L218.8,312.3L228.9,311.7L234.6,305.9L256.1,304.5L270,301.9L271.4,291.8L280,280.9L279.9,242.9L302.1,235.4L347.5,202.5L401.4,170.1L426.2,177.4L435,186.8Z"/>
+<path class="mc" data-country="Nigeria" d="M255.1,451L256.1,425.5L255.7,415.4L258.6,405.4L263.5,400.5L271.1,390.6L269.5,386.3L272.5,379.9L269,370.4L269.6,365.1L270.7,350.7L275.2,344.2L277.4,335L281.5,331.5L298.3,329.5L314.1,335.6L320,341.7L328,341.9L335.4,338L354.5,346.3L362.5,345.9L371.7,339.1L381,339.5L385.5,337.3L394,338.2L406.1,342.9L418.4,333.9L422.1,334.5L432.7,352.2L435.6,351.8L441.9,358.2L440.1,361.1L439.3,366.5L426.1,378.8L421.9,389L419.7,397.3L416.4,400.9L413.2,412L404.8,418.6L402.4,426.6L398.8,433L397.4,439.6L386.6,444.9L377.7,438.4L371.8,438.7L362.5,447.9L357.9,448.1L350.4,463.3L346.4,474.4L330.1,480.1L324.1,479.3L318.1,482.8L305.5,482.5L297.1,472.6L292,461.2L280.8,450.8L269,451Z"/>
+<path class="mc" data-country="Cameroon" d="M440.6,345.8L446.8,356.1L447.8,366.7L447.3,377.4L455.8,391.9L447.1,391.7L442.6,392.9L435.5,391.3L432.1,398.8L441.3,408.1L448.2,410.8L450.4,417.4L455.3,428.3L452.9,432.6L445,448.6L441.2,451.5L440,463.7L441.6,470.4L440.3,475.1L447.7,483.3L449,488.9L454.9,497.1L462,502.1L462.7,509.3L464.4,513.9L463.2,522.4L450.8,518.6L438.1,514.5L418.3,513.9L416.3,513L407,515L397.5,512.9L390,513.9L364.4,513.6L366.7,501.2L360.6,490.8L353.4,488.1L350.3,481.1L346.2,478.8L346.4,474.4L350.4,463.3L357.9,448.1L362.5,447.9L371.8,438.7L377.7,438.4L386.6,444.9L397.4,439.6L398.8,433L402.4,426.6L404.8,418.6L413.2,412L416.4,400.9L419.7,397.3L421.9,389L426.1,378.8L439.3,366.5L440.1,361.1L441.9,358.2L435.6,351.8L436.1,346.7Z"/>
+<path class="mc" data-country="Togo" d="M227,375.7L225,384.1L229.8,388.8L235.2,394.4L235.9,402.2L239,405.5L238.3,441.9L242.2,452.8L229.5,456.2L226,450.6L221.8,440.6L220.6,432.7L224,418.5L220.1,412.7L218.6,400.1L218.7,388.6L212.1,380.3L213.2,375.3Z"/>
+<path class="mc" data-country="Ghana" d="M213.2,375.3L212.1,380.3L218.7,388.6L218.6,400.1L220.1,412.7L224,418.5L220.6,432.7L221.8,440.6L226,450.6L229.5,456.2L204.9,465.4L196.2,470.8L182,475.4L168,470.9L168.7,464.7L161.9,451.1L166,433.2L172.6,419.9L168.5,397.3L166.3,385.3L166.7,376.2L194,375.5L200.9,376.7L206,374.1Z"/>
+<path class="mc" data-country="Côte d'Ivoire" d="M86.8,388.3L88.8,386.9L93.1,389.3L105.3,389.4L108.2,384.7L110.9,385L115.4,383.2L117.9,390.1L121.5,388.1L128,385.7L135,389.2L137.8,394.4L144.9,397.8L150.4,393.8L157.7,393.2L168.5,397.3L172.6,419.9L166,433.2L161.9,451.1L168.7,464.7L168,470.9L160.9,471.1L149.9,468L139.9,468.2L121.3,470.9L110.3,475.5L94.8,481.3L91.7,480.9L93,467.9L94.4,465.9L94,459.7L87.3,453.1L82.3,452L77.8,447.7L81.2,440.7L79.6,433L80.3,428.4L82.8,428.4L83.8,421.5L82.5,418.4L84,416.2L89.9,414.3L86,401.6L82.3,395L83.6,389.6Z"/>
+<path class="mc" data-country="Guinea" d="M-2.3,350.2L5.3,350.3L16.6,354.3L20,353.9L21.2,352.1L29.8,353.4L32,352.5L32.9,358.4L35.4,358.3L39.5,356.2L42.1,356.7L46.5,360.8L53.2,362.1L57.5,358.6L62.6,356.5L66.4,354.2L69.5,354.6L73,358.2L74.9,362.6L81.3,369.3L78.1,373.5L77.5,378.7L80.8,377.1L82.8,379L82,383.7L86.8,388.3L83.6,389.6L82.3,395L86,401.6L89.9,414.3L84,416.2L82.5,418.4L83.8,421.5L82.8,428.4L80.3,428.4L75.9,428L72.7,434.4L68.3,434.3L65.2,430.9L66.2,424.6L59.7,414.8L55.5,416.6L52.2,417L47.9,417.9L48,412.1L45.5,407.9L46,403.3L42.7,396.6L38.2,390.9L25.7,390.9L22,393.9L17.7,394.2L15,397.7L13.2,402.1L4.8,409.1L-2.1,399.7L-8.2,393.4L-12.2,391.4L-16.1,388.2L-17.9,381.1L-20.2,377.6L-24.7,375L-17.8,367.2L-13,367.5L-8.9,364.8L-5.5,364.8L-3,362.6L-4.3,357.3L-2.6,355.6Z"/>
+<path class="mc" data-country="Guinea-Bissau" d="M-49.1,353.4L-40.7,350.8L-35.5,351.3L-31.3,349.5L-2.3,350.2L-2.6,355.6L-4.3,357.3L-3,362.6L-5.5,364.8L-8.9,364.8L-13,367.5L-17.8,367.2L-24.7,375L-33.2,368.3L-39.8,367.2L-43.3,362.7L-43.3,360.3L-48,356.9Z"/>
+<path class="mc" data-country="Liberia" d="M80.3,428.4L79.6,433L81.2,440.7L77.8,447.7L82.3,452L87.3,453.1L94,459.7L94.4,465.9L93,467.9L91.7,480.9L87.6,481L71.4,473.5L57.2,461.5L43.8,452.8L33.2,442.6L36.9,437.6L37.8,433L44.9,424.4L52.2,417L55.5,416.6L59.7,414.8L66.2,424.6L65.2,430.9L68.3,434.3L72.7,434.4L75.9,428Z"/>
+<path class="mc" data-country="Sierra Leone" d="M4.8,409.1L13.2,402.1L15,397.7L17.7,394.2L22,393.9L25.7,390.9L38.2,390.9L42.7,396.6L46,403.3L45.5,407.9L48,412.1L47.9,417.9L52.2,417L44.9,424.4L37.8,433L36.9,437.6L33.2,442.6L29,441.5L17.7,435.1L9.5,426.6L6.7,420.8Z"/>
+<path class="mc mc--active" data-country="Burkina Faso" d="M128,385.7L127,376.4L131.3,369.6L130.9,364.2L143.4,350.9L145.7,339.8L150,335.9L157.6,338.1L164.1,334.8L166.3,330.6L178.5,323.4L181.5,318.3L196.1,311.6L204.8,309.2L208.7,312.4L218.8,312.3L217.5,320.2L219.6,327.5L228.5,338.1L229,345.9L247.1,349.6L246.7,360.6L243.3,365.4L235.6,366.9L232.4,373.9L227,375.7L213.2,375.3L206,374.1L200.9,376.7L194,375.5L166.7,376.2L166.3,385.3L168.5,397.3L157.7,393.2L150.4,393.8L144.9,397.8L137.8,394.4L135,389.2Z"/>
+<path class="mc" data-country="Central African Rep." d="M642.8,467.2L637.7,468.8L627.6,468.5L615.8,466.8L609.9,468.2L607.6,472L602.5,472.5L596.3,469.1L578.8,477L571.6,475.4L569.5,476.6L564.8,486.1L553.1,483.1L541.6,481.5L531.6,475.7L518.6,470.4L510.2,475.4L504.1,483.4L502.7,494.4L492.6,493.5L482,490.9L472.6,499.2L464.4,513.9L462.7,509.3L462,502.1L454.9,497.1L449,488.9L447.7,483.3L440.3,475.1L441.6,470.4L440,463.7L441.2,451.5L445,448.6L452.9,432.6L465.8,431.4L468.8,427.3L471.4,427.6L475.3,431.2L495.1,425.1L501.7,419L509.9,413.4L508.4,407.8L512.8,406.4L528,407.3L542.7,400L554.1,382.6L562.1,376.1L572,373.4L573.8,380.2L582.8,390.2L582.9,396.7L580.3,403.3L581.4,408.3L586.8,412.8L598.8,419.8L607.4,426.2L607.5,431.3L618,439.6L624.6,446.4L628.6,455.9L640.3,462.2Z"/>
+<path class="mc" data-country="Eq. Guinea" d="M364.4,513.6L390,513.9L390.1,532.9L367.3,532.7L362,533.6L359,531.2Z"/>
+<path class="mc" data-country="Gambia" d="M-49.6,333.9L-32.5,333.4L-29,329.6L-24,329.4L-17.8,333.3L-12.9,333.4L-7.7,330.7L-4.6,335.4L-11.3,339L-18.2,338.7L-24.9,335.3L-30.7,339L-33.6,339.2L-37.4,341.4L-51.7,341.1Z"/>
+<path class="mc" data-country="Tunisia" d="M361.8,49.6L355.1,16.6L345.4,9.1L345.3,4.6L332.4,-6.6L331.1,-20.8L340.8,-31.4L344.4,-47.3L341.9,-65.7L345.2,-75.8L362.2,-83.8L373.3,-81.4L372.8,-71.4L386.1,-78.7L387.2,-74.9L379.4,-65.3L379.3,-56.3L384.7,-51.5L382.7,-34.8L372.3,-25.2L375.3,-14.9L383.4,-14.6L387.3,-5.6L393.3,-2.7L392.4,11.6L384.8,17L379.9,22.9L369.1,30L370.8,37.6L369.5,45.3Z"/>
+<path class="mc mc--active" data-country="Algeria" d="M76.5,101.8L76.8,98.4L76.8,97.2L76.6,76L102,62.8L117.7,60L130.5,55.1L136.6,46L154.9,38.8L155.6,25.2L164.7,23.6L171.8,16.7L192.3,13.6L195.2,6.4L191.1,2.4L185.7,-17.4L184.7,-29L178.8,-41.3L193.9,-51.8L210.9,-55.1L220.8,-63.2L235.9,-69.1L262.6,-72.6L288.5,-74.2L296.4,-71.3L311.2,-79L328,-79.2L334.4,-74.6L345.2,-75.8L341.9,-65.7L344.4,-47.3L340.8,-31.4L331.1,-20.8L332.4,-6.6L345.3,4.6L345.4,9.1L355.1,16.6L361.8,49.6L366.9,65.6L367.7,73.9L365,88.5L366.1,96.6L364.1,106.3L365.5,117.3L359.2,124.7L368.5,137.4L369.1,144.8L374.7,154.5L382.1,151.3L394.5,159.3L401.4,170.1L347.5,202.5L302.1,235.4L279.9,242.9L262.5,244.5L262.3,233.9L255,231.2L245.3,226.4L241.5,218.5L188.5,181.7L135.6,144.2Z"/>
+<path class="mc" data-country="Morocco" d="M178.8,-41.3L184.7,-29L185.7,-17.4L191.1,2.4L195.2,6.4L192.3,13.6L171.8,16.7L164.7,23.6L155.6,25.2L154.9,38.8L136.6,46L130.5,55.1L117.7,60L102,62.8L76.6,76L76.8,97.2L74.4,97.2L74.8,106.7L65,107.2L60,111.2L52.8,111.2L47.2,108.9L33.9,110.8L28.8,124.5L23.9,125.8L16.5,147.7L-5.3,166.3L-10.5,189.9L-16.9,197.5L-18.8,203.6L-54.1,204.9L-54.4,204.9L-53.7,197.1L-47.7,192.4L-42.6,183.6L-43.6,177.8L-38.1,165.7L-29.4,154.8L-24.1,152L-19.9,141.9L-19.6,132.7L-13.9,121.9L-3.5,115.5L6.5,97.5L6.8,97.2L14.7,90.4L29.3,88.4L41.6,76.2L49.6,71.4L62.7,56.4L58.7,33.7L64.7,17.8L66.8,8L76.9,-4.6L92.6,-13.2L104.3,-21.1L114.8,-40.8L119.7,-52.6L131.3,-52.6L140.8,-44.4L155.7,-45.7L172,-41.5Z"/>
+<path class="mc" data-country="Libya" d="M605.6,195.1L605.6,228.7L587.5,228.8L587.3,235.8L524.6,203.7L462,171.1L446.2,180.4L435,186.8L426.2,177.4L401.4,170.1L394.5,159.3L382.1,151.3L374.7,154.5L369.1,144.8L368.5,137.4L359.2,124.7L365.5,117.3L364.1,106.3L366.1,96.6L365,88.5L367.7,73.9L366.9,65.6L361.8,49.6L369.5,45.3L370.8,37.6L369.1,30L379.9,22.9L384.8,17L392.4,11.6L393.3,-2.7L411.8,3.8L418.4,2.1L431.5,5.2L452.3,13.6L459.7,30L473.8,33.6L495.9,41.3L512.6,50.3L520.3,45.6L527.9,37.2L524.2,23.1L529.1,14.1L540.4,5.3L551.3,2.8L572.5,6.6L577.8,14.9L583.7,15L588.7,18.2L604.3,20.4L608.2,26.5L602.4,35.3L604.9,43.1L600.9,54.4L605.6,68.9L605.6,131.9Z"/>
+</g>
+<g class="map-zones">
+<path class="dz d-koranje" data-dialect="koranje" tabindex="0" role="button" aria-label="Korandje" d="M145.3,57.0L175.2,53.3L178.3,69.6L150.1,75.0Z"/>
+<path class="dz d-tadaksahak" data-dialect="tadaksahak" tabindex="0" role="button" aria-label="Tadaksahak" d="M231.7,283.4L269.4,280.1L285.1,304.6L272.6,324.1L247.4,314.4L228.6,304.6Z"/>
+<path class="dz d-taqdal" data-dialect="taqdal" tabindex="0" role="button" aria-label="Taqdal" d="M285.1,271.9L332.3,262.0L352.7,286.7L343.2,316.0L315.0,329.0L288.3,317.6Z"/>
+<path class="dz d-tasawaq" data-dialect="tasawaq" tabindex="0" role="button" aria-label="Tasawaq" d="M310.3,273.5L333.8,271.9L337.0,288.3L313.4,289.9Z"/>
+<path class="dz d-tunbutu" data-dialect="tunbutu" tabindex="0" role="button" aria-label="Tunbutu ciini" d="M135.9,278.5L176.8,273.5L183.0,286.7L154.8,294.8L135.9,289.9Z"/>
+<path class="dz d-gaawo" data-dialect="gaawo" tabindex="0" role="button" aria-label="Gaawo senni" d="M186.2,276.8L216.0,278.5L239.6,296.5L236.4,307.9L212.9,298.1L190.9,291.6Z"/>
+<path class="dz d-honbori" data-dialect="honbori" tabindex="0" role="button" aria-label="Honbori senni" d="M179.9,299.7L195.6,299.7L195.6,312.8L179.9,312.8Z"/>
+<path class="dz d-jenne" data-dialect="jenne" tabindex="0" role="button" aria-label="Jenne ciini" d="M132.8,322.5L148.5,322.5L148.5,335.5L132.8,335.5Z"/>
+<path class="dz d-maranse" data-dialect="maranse" tabindex="0" role="button" aria-label="Maranse" d="M200.3,319.3L216.0,319.3L216.0,332.2L200.3,332.2Z"/>
+<path class="dz d-kaado" data-dialect="kaado" tabindex="0" role="button" aria-label="Kaado senni" d="M220.7,325.7L241.2,325.7L241.2,350.0L220.7,350.0Z"/>
+<path class="dz d-zarma" data-dialect="zarma" tabindex="0" role="button" aria-label="Zarma senni" d="M242.7,316.0L271.0,320.9L283.6,345.1L272.6,361.2L247.4,359.6L242.7,340.3Z"/>
+<path class="dz d-dendi" data-dialect="dendi" tabindex="0" role="button" aria-label="Dendi" d="M252.1,354.8L272.6,353.2L275.7,370.8L256.9,377.2ZM247.4,394.8L260.0,394.8L260.0,407.5L247.4,407.5ZM233.3,393.2L244.3,393.2L244.3,402.8L233.3,402.8Z"/>
+</g>
+<g class="map-labels">
+<text class="mc-lbl mc-lbl--active" x="244.3" y="117.6" text-anchor="middle">ALGERIA</text>
+<text class="mc-lbl mc-lbl--active" x="156.3" y="242.1" text-anchor="middle">MALI</text>
+<text class="mc-lbl mc-lbl--active" x="362.1" y="235.4" text-anchor="middle">NIGER</text>
+<text class="mc-lbl mc-lbl--active" x="176.8" y="354.8" text-anchor="middle">BURKINA FASO</text>
+<text class="mc-lbl mc-lbl--active" x="251.4" y="418.7" text-anchor="middle">BENIN</text>
+<text class="mc-lbl" x="346.4" y="399.6" text-anchor="middle">NIGERIA</text>
+<text class="mc-lbl" x="194.0" y="426.6" text-anchor="middle">GHANA</text>
+<text class="mc-lbl" x="442.2" y="311.1" text-anchor="middle">CHAD</text>
+<text class="mc-lbl" x="228.6" y="432.9" text-anchor="middle">TOGO</text>
+<text class="mc-lbl" x="79.4" y="228.8" text-anchor="middle">MAURITANIA</text>
+<circle class="map-city" cx="246.0" cy="335.3" r="2.2"/><text class="map-city-lbl" x="254.0" y="329.3" text-anchor="start">Niamey</text>
+<circle class="map-city" cx="212.1" cy="290.4" r="2.2"/><text class="map-city-lbl" x="206.1" y="284.4" text-anchor="end">Gao</text>
+<circle class="map-city" cx="165.8" cy="282.2" r="2.2"/><text class="map-city-lbl" x="165.8" y="276.2" text-anchor="middle">Tombouctou</text>
+<circle class="map-city" cx="141.4" cy="329.0" r="2.2"/><text class="map-city-lbl" x="135.4" y="341.0" text-anchor="end">Djenné</text>
+<circle class="map-city" cx="321.9" cy="281.9" r="2.2"/><text class="map-city-lbl" x="321.9" y="275.9" text-anchor="middle">In-Gall</text>
+<circle class="map-city" cx="161.8" cy="66.0" r="2.2"/><text class="map-city-lbl" x="161.8" y="60.0" text-anchor="middle">Tabelbala</text>
+</g>
+</g>
+</svg>
+
+            <a class="map-link" href="#dialectes">Voir la carte détaillée et la légende</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══ TABS ══════════════════════════════════ -->
+  <div class="tabs-bar" role="navigation" aria-label="Sections de la page">
+    <div class="container">
+      <div class="tabs-bar__inner">
+        <a href="#histoire"   class="tab-btn active">Histoire</a>
+        <a href="#geographie" class="tab-btn">Géographie</a>
+        <a href="#dialectes"  class="tab-btn">Dialectes</a>
+        <a href="#phonologie" class="tab-btn">Sons et tons</a>
+        <a href="#grammaire"  class="tab-btn">Grammaire</a>
+        <a href="#traditions" class="tab-btn">Traditions</a>
+        <a href="#statut"     class="tab-btn">Écriture et statut</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ LAYOUT PRINCIPAL ══════════════════════ -->
+  <main>
+    <div class="container">
+      <div class="lng-layout">
+
+        <!-- Sidebar -->
+        <aside class="lng-sidebar">
+          <nav class="side-nav" aria-label="Sur cette page">
+            <div class="side-nav__title">Sur cette page</div>
+            <a href="#histoire"   class="side-nav__link active"><span class="side-nav__dot"></span>Histoire</a>
+            <a href="#geographie" class="side-nav__link"><span class="side-nav__dot"></span>Géographie</a>
+            <a href="#dialectes"  class="side-nav__link"><span class="side-nav__dot"></span>Dialectes</a>
+            <a href="#phonologie" class="side-nav__link"><span class="side-nav__dot"></span>Sons et tons</a>
+            <a href="#grammaire"  class="side-nav__link"><span class="side-nav__dot"></span>Grammaire</a>
+            <a href="#traditions" class="side-nav__link"><span class="side-nav__dot"></span>Traditions</a>
+            <a href="#statut"     class="side-nav__link"><span class="side-nav__dot"></span>Écriture et statut</a>
+            <a href="#sources"    class="side-nav__link"><span class="side-nav__dot"></span>Sources</a>
+          </nav>
+
+          <div class="fact-box">
+            <div class="fact-box__title">Fiche rapide</div>
+            <div class="fact-item"><div class="fact-item__label">Famille</div><div class="fact-item__value">Nilo-saharienne, branche songhay</div></div>
+            <div class="fact-item"><div class="fact-item__label">Appellation</div><div class="fact-item__value">soŋay au Mali · soŋay-zarma au Niger</div></div>
+            <div class="fact-item"><div class="fact-item__label">Ordre des mots</div><div class="fact-item__value">SOV et SVO</div></div>
+            <div class="fact-item"><div class="fact-item__label">Tons</div><div class="fact-item__value">Langue à tons (2 tonèmes)</div></div>
+            <div class="fact-item"><div class="fact-item__label">Écriture</div><div class="fact-item__value">Alphabet latin, 27 lettres</div></div>
+            <div class="fact-item"><div class="fact-item__label">Code ISO 639-3</div><div class="fact-item__value">dje (zarma) · son (songhay)</div></div>
+          </div>
+        </aside>
+
+        <!-- Contenu -->
+        <div>
+
+          <!-- ── HISTOIRE ───────────────────────── -->
+          <section class="lng-section" id="histoire">
+            <h2 class="lng-section__title">Histoire</h2>
+            <p class="lead">
+              Zarma et Songhay forment, selon Boubou Hama, des « ethnies voisines d'un même peuple », très peu différentes l'une de l'autre. Leur langue est liée à l'Empire songhay, dont Gao fut la capitale. Les repères ci-dessous distinguent ce que disent les sources écrites et ce que rapporte la tradition orale.
+            </p>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-item__dot"></div>
+                <div class="timeline-item__date">Avant l'empire</div>
+                <h3 class="timeline-item__title">Les empires de l'Ouest soudanais</h3>
+                <p class="timeline-item__body">
+                  Pour Boubou Hama, l'histoire du Soudan occidental se précise avec l'Empire du Ghana (qu'il situe « 300 ans après Jésus-Christ »), puis avec le Mali, Gao et le Bornou. Le peuple zarma-songhay a connu le voisinage des Mandé, des Marocains, des Touareg, des Peul, des Haoussa, des Berbères et des Kanouri.
+                </p>
+                <p class="src">Hama 1967, ch. 1</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-item__dot"></div>
+                <div class="timeline-item__date">Début du XIVe siècle</div>
+                <h3 class="timeline-item__title">L'Empire du Mali à son apogée</h3>
+                <p class="timeline-item__body">
+                  À son apogée, l'Empire du Mali s'étend jusqu'à Zaria et Kano. 
+                </p>
+                <p class="src">Hama 1967, ch. 1</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-item__dot"></div>
+                <div class="timeline-item__date">1464 – 1492</div>
+                <h3 class="timeline-item__title">Sonni Ali Ber</h3>
+                <p class="timeline-item__body">
+                  Fondateur de l'Empire songhay (1464), conquérant de Tombouctou et de Djenné.
+                </p>
+                <p class="src">Targumi 2026</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-item__dot"></div>
+                <div class="timeline-item__date">1493 – 1528</div>
+                <h3 class="timeline-item__title">Askia Mohammed Touré</h3>
+                <p class="timeline-item__body">
+                  Boubou Hama date de 1493 la prise du pouvoir d'Askia Mohammed, de la fraction Sylla des Soninké. L'empire atteint son apogée, avec le développement de l'université de Sankoré à Tombouctou. L'histoire songhay de cette époque est conservée par les griots <em>diéséré</em> en soninké, et non en songhay.
+                </p>
+                <p class="src">Hama 1967, ch. 1 · Targumi 2026</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-item__dot"></div>
+                <div class="timeline-item__date">XVIe siècle</div>
+                <h3 class="timeline-item__title">Le plus vaste territoire</h3>
+                <p class="timeline-item__body">
+                  L'empire couvre alors Kano, Zaria, Agadès et le Sahara malien et nigérien. Il prend fin en 1591.
+                </p>
+                <p class="src">Hama 1967, ch. 1 · Targumi 2026</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-item__dot"></div>
+                <div class="timeline-item__date">1966 – 1999</div>
+                <h3 class="timeline-item__title">La langue passe à l'écrit</h3>
+                <p class="timeline-item__body">
+                  Le zarma-songhay n'est écrit que depuis la conférence de Bamako (février 1966, Unesco). Le Niger adopte l'alphabet par l'arrêté n° 017/MEN du 27 avril 1967 ; les règles actuelles datent de l'arrêté n° 215/MEN/SPCNRE du 19 octobre 1999.
+                </p>
+                <p class="src">Hanafiou 2007, §2</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-item__dot"></div>
+                <div class="timeline-item__date">2007 – 2009</div>
+                <h3 class="timeline-item__title">Description et enseignement bilingue</h3>
+                <p class="timeline-item__body">
+                  La grammaire comparée de Hanafiou (2007) et la bi-grammaire de l'OIF (2009) soutiennent l'enseignement bilingue langue nationale – français au Mali et au Niger.
+                </p>
+                <p class="src">Hanafiou 2007 · OIF 2009</p>
+              </div>
+            </div>
+
+            <p class="note">Boubou Hama écrit à partir de l'histoire orale des Songhay et des Zarma, enrichie de l'histoire écrite de l'empire. Il demande lui-même de lire son texte comme un témoignage oral. Les dates de la tradition peuvent différer des sources écrites.</p>
+          </section>
+
+          <!-- ── GÉOGRAPHIE ────────────────────── -->
+          <section class="lng-section" id="geographie">
+            <h2 class="lng-section__title">Géographie</h2>
+            <p class="lead">
+              Boubou Hama situe l'habitat traditionnel des Songhay et des Zarma de <strong>Hombori et Djenné</strong> (Mali) à <strong>Gaya</strong> (Niger) et à la région de <strong>Kandi</strong> (Bénin). Les locuteurs ont aujourd'hui la conviction de parler la même langue, même si l'intercompréhension baisse d'un bout à l'autre de l'espace, du sud-est malien au sud-ouest nigérien.
+            </p>
+
+            <div class="geo-grid">
+              <div class="geo-card">
+                <div class="geo-card__country">Niger</div>
+                <div class="geo-card__region">Sud-ouest : Niamey, Dosso, Tillabéri</div>
+                <p class="geo-card__text">Niamey, capitale à dominante zarma, est la ville où la langue sert d'échange quotidien. Le fleuve Niger traverse le sud-ouest du pays, où vivent les Zarma.</p>
+                <p class="src">Targumi 2026 · Wikipédia</p>
+              </div>
+              <div class="geo-card">
+                <div class="geo-card__country">Mali</div>
+                <div class="geo-card__region">Sud-est : Gao, Tombouctou, Hombori, Djenné</div>
+                <p class="geo-card__text">On y parle le soŋay, en plusieurs variétés. Le dialecte de Gao est celui retenu par l'État pour l'enseignement primaire.</p>
+                <p class="src">OIF 2009 · Hama 1967 · Wikipédia</p>
+              </div>
+              <div class="geo-card">
+                <div class="geo-card__country">Bénin</div>
+                <div class="geo-card__region">Nord : Kandi, Malanville, Parakou, Djougou</div>
+                <p class="geo-card__text">La région de Kandi (ancien Haut-Dahomey) fait partie de l'habitat traditionnel. On y parle notamment le dendi.</p>
+                <p class="src">Hama 1967 · Wikipédia</p>
+              </div>
+              <div class="geo-card">
+                <div class="geo-card__country">Burkina Faso</div>
+                <div class="geo-card__region">Nord : Dori, Wanobia, Yatenga</div>
+                <p class="geo-card__text">Des groupements songhay importants existent dans le nord du pays (cercle de Dori), à Wanobia (cercle de Gaya) et dans le Yatenga.</p>
+                <p class="src">Hama 1967, ch. 1</p>
+              </div>
+              <div class="geo-card">
+                <div class="geo-card__country">Sahara</div>
+                <div class="geo-card__region">Agadès, Ménaka, Sud algérien</div>
+                <p class="geo-card__text">Le songhay était parlé à Agadès avant l'arrivée des Français, et des noms de quartiers le rappellent. Les Touareg de Ménaka et les Haratin du Sud algérien parlent entre eux un dialecte songhay.</p>
+                <p class="src">Hama 1967, ch. 1</p>
+              </div>
+              <div class="geo-card">
+                <div class="geo-card__country">Diaspora</div>
+                <div class="geo-card__region">France, Côte d'Ivoire, Nigeria, pays du Golfe</div>
+                <p class="geo-card__text">Pour les jeunes nés en France ou en Côte d'Ivoire, le zarma est souvent menacé par le français ou le haoussa. Le maintenir est un acte identitaire.</p>
+                <p class="src">Targumi 2026</p>
+              </div>
+            </div>
+
+            <p class="note">Les estimations du nombre de locuteurs divergent selon les sources (de 2 à 5 millions pour le zarma). Aucun chiffre n'est donné ici tant qu'un recensement fiable n'a pas été retenu.</p>
+          </section>
+
+          <!-- ── DIALECTES ───────────────────────── -->
+          <section class="lng-section" id="dialectes">
+            <h2 class="lng-section__title">Dialectes et langues du groupe songhay</h2>
+            <p class="lead">
+              On distingue un groupe <strong>nord</strong> (songhay saharien) et un groupe <strong>sud</strong> (songhay du fleuve). Les noms ci-dessous suivent la carte de référence du projet ; les classements des auteurs varient.
+            </p>
+
+            <figure class="dmap">
+              <div class="dmap__canvas">
+                <svg class="map-svg" viewBox="0 0 520 480" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Carte des dialectes songhay">
+<defs><clipPath id="mapclip1"><rect width="520" height="480" rx="6"/></clipPath></defs>
+<rect width="520" height="480" fill="#152a1e" rx="6"/>
+<g clip-path="url(#mapclip1)">
+<g class="map-countries">
+<path class="mc" data-country="Tunisia" d="M393.6,-3.5L393.6,-3L393,0.5L392.9,1.8L392.8,4L392.8,6.6L394,8.8L394.1,9.7L393.6,10.8L391.2,12.1L388.3,13.7L385.7,15.3L382.9,17L382.1,18.1L380.7,18.9L379.5,19.8L379.3,20.6L378.5,22.2L377.4,23.4L374.7,23.9L374.3,24.3L373,26.2L372.5,26.9L371.7,28.4L372.6,32.3L373.8,36.3L374,38L373.9,39.4L373.3,40.9L371.9,43L370.9,44.6L368.9,47.4L368.3,48.1L366.9,48.9L364.3,50L362.4,51L361.5,46.7L360.6,43L359.9,40L358.7,34.6L357.8,30.1L356.8,25.5L355.9,21.3L354.9,17.2L354.6,16.6L351.8,14.6L349.2,12.7L346.6,10.7L343.8,8.4L343.3,5.5L341.8,1.2L340.3,-1.2L339.7,-1.8L336.6,-3.4L334.8,-4.5L334.3,-5.1L334,-6.9L332.7,-10.4L331.2,-13.6L330.7,-15.8L330.6,-18.5L330.9,-20.5L331.5,-21.3L334.6,-23.8L336,-26.7L337.8,-27.9L339.2,-28.7L340.5,-29.7L341.5,-31.2L342.4,-32.9L342.5,-34.7L342.9,-37.6L343.4,-39.7L344.7,-41.9L344.2,-43.8L343.5,-45.8L343.7,-49.2L343.5,-50.6L343,-51.9L342.4,-53.5L342.4,-54.8L343,-58.3L343.4,-61L344,-64.5L343.8,-65.5L343.3,-66.2L341.8,-67L341.8,-67.4L342.2,-67.9L344.3,-69.6L345.5,-72.2L346.5,-72.7L348,-73.6L347.9,-74.6L347.6,-75.6L351.4,-76.8L355.2,-79.9L356.5,-80.7L365.1,-83.6L366.1,-83.4L367.4,-82.9L367,-81.9L366.5,-81L367.3,-79.5L368.3,-80.4L368.1,-81.1L368,-81.8L369.8,-81.9L371.3,-81.8L373,-80.9L372.9,-77.5L375.2,-74.2L374.6,-72.6L376.4,-71.6L378.1,-72.8L378.9,-74.5L382,-75.5L384.9,-78L386.5,-78.3L386.8,-76.2L387.6,-74.4L386.6,-73.8L385.1,-71.8L382.5,-66.9L380.1,-65.5L378.2,-63.6L377.6,-62.3L377.5,-60.7L377.9,-58L379.2,-55.1L380.8,-53.4L382.3,-52.9L385.7,-50.2L385.7,-48.6L386.2,-46.7L386.3,-44.5L387.5,-42.6L385,-38.7L383.6,-35.8L380.8,-31.9L378.4,-29.3L373.1,-25.5L371.8,-24.3L370.9,-23L370.6,-21.6L370.7,-20L372.4,-16.1L374.7,-13.8L377.1,-12.6L381.1,-13.1L381,-11.6L381.3,-9.8L382.9,-9.9L384.1,-10.1L385,-11.9L387,-10.7L388,-7.1L389.7,-5.9L389.9,-5.5L389.3,-5.2L388.8,-4.8L389.3,-4.5L391,-4L391.9,-4.3ZM390,-33.3L387.6,-31.9L388.1,-33.1L389.7,-34.6L390.1,-34.2ZM385,-13.7L384.6,-13.6L383.8,-13.1L383.4,-13.1L382.3,-13.6L381.9,-13.6L381.3,-14L381.5,-16.2L381.6,-16.9L384.4,-16.9L385.9,-15.6L386.2,-15.3L386.2,-14.9L385.5,-14.2Z"/>
+<path class="mc" data-country="Togo" d="M227,375.7L226.6,377.5L225.8,379.6L225.2,380.3L224.9,385.4L225.1,385.9L225.3,386L227.9,387.8L231.3,390L233.8,391.7L234,392.2L234,395.6L234.1,398.5L234.6,400.2L234.6,401.8L235.2,403L237.5,405.4L238,406.7L238.1,411.2L238.1,414.5L238.4,419.1L238.4,422.9L238.4,427.8L238.4,433.4L238.4,439.3L236.9,439.4L237.7,441.2L237.8,442.9L238.1,443.4L237.7,444.2L238,445.4L238.6,445.9L240.3,448.3L240.8,450.4L238.2,451.1L238.4,451.6L233.5,452.8L231.5,453.7L231.5,452.8L230.8,452.6L229.9,452.3L229.4,451.9L228.6,450.8L228.3,450L227.2,449.9L225.8,449L224.4,447.9L224,446.9L224.1,446.4L223.9,445.9L223.4,445.7L222.2,443.3L221.5,442.4L221.1,441.6L221.3,441L221.1,440.2L221.3,439.6L222,439.2L222.2,438.7L222.2,437.7L222.6,435.7L222.9,433.6L222.2,433.1L221.3,432.9L220.9,432.4L220.7,431.4L220.7,430.6L222.4,427.7L222.1,421.1L222.3,420.1L223,419.4L223.7,418.6L223.7,417.8L222.6,415.8L220.5,414.3L219.4,413.1L218.8,412L218.7,411.4L220,410.5L220.5,409.9L220.7,409.2L220.1,407.9L220.2,405.7L220.7,404L221.2,401.8L221.2,401.2L219.9,399.9L219.2,399.7L218.7,399.8L217.4,400.7L217,400.8L216.7,400.5L216.5,400.2L217,399.7L216.8,399L217.2,398.4L218,398.2L218.3,397.9L217.1,397.6L217,397.3L217.1,396.9L217.4,396.8L217.8,396.9L217.9,396.6L218.1,394.7L218.3,394.1L218.4,392.8L218.6,387.8L218.8,387.3L218.8,387L218.1,386.7L216.3,385.4L215.2,384.4L214.3,383.3L213.5,382.6L211.9,381.6L211.6,380.9L211.4,380.2L211.9,378.8L212.7,377.4L213,375.3L212.8,374.7L211.8,373.8L215.4,374.5L220.5,375.8L220.6,376L220.6,376.4L221.5,376.4L223,375.9Z"/>
+<path class="mc" data-country="Sudan" d="M748.2,400.2L748.1,400.2L745.2,400.2L745.2,400.2L745.1,400.1L745,400L745,399.9L744.9,399.5L744.8,398.8L744.9,397.6L745.3,396.1L746.3,394.1L746.3,393.9L746.3,393.8L746.3,393.7L746.2,393.4L746.1,393L746.1,392.6L746.2,391.5L746.2,391.2L746.2,390.8L746.1,390.5L745.4,388.7L745.2,388.4L738.4,382.8L737.2,381.3L737,381.2L736.8,381.1L733.4,379.8L733.2,379.7L733.3,379.5L733.3,379.3L733.8,378.5L733.9,378.3L733.9,378L732.3,366.2L732.3,365.9L732.4,365.8L732.5,365.7L732.7,365.4L732.9,365.2L733.1,364.7L733.1,364.5L733.3,362.4L733.3,360.6L734.2,357.4L734.3,356.1L726.8,356L726.8,356.1L726.8,356.2L726.8,356.3L726.8,356.4L726.8,356.6L726.7,357L726.7,357.2L726.7,357.4L726.8,358.1L727.1,358.7L727.1,358.9L727.1,359.1L727.1,359.4L716.6,359.5L720.7,364.2L720.8,364.3L720.9,364.5L720.9,364.7L721,366.4L720.8,368.9L720.8,370.6L721.1,371.7L722.1,373.8L722.1,374.2L721.9,374.7L714.5,381L714.2,381.3L713.2,384L712.3,385.5L711.8,385.9L710,388.1L703.3,394.8L702.2,395.3L698.8,395.5L697,395.5L696.9,395.5L696.6,395.7L696.4,395.8L696.1,396L696,395.9L695.7,395.7L691.6,391.9L684.1,387.2L683.4,387.6L679.2,389.7L678.4,390.2L677.9,390.6L677.9,392.9L677.1,394L675.8,395.3L672.2,396.1L670.3,396.8L668.4,397.8L668,398.1L667.3,398.8L665.8,400.2L665.7,401.3L665.9,402.3L653.4,402.3L652.6,401.5L650.8,398L650.8,397.9L649.5,398.2L638.1,397.8L636.5,398.1L633.3,399.6L631.6,399.8L629.9,399.2L623.9,392.2L622.6,391.3L622.1,390.9L621.3,389.6L620,388.9L619.6,388.4L619.4,387.6L619.5,386.1L619,385.1L618.1,384.9L610,386.5L608.9,386.3L607.2,386.6L606.6,386.9L605.9,387.8L605.8,388.8L605.8,389.8L605.6,390.7L605,391.8L602.7,394.2L602.2,395.2L602.3,397.8L602.1,399.1L601.8,399.7L600.8,400.8L600.4,401.3L600.2,402.1L600.2,403.9L600,404.7L598.8,406.7L598.5,407.4L598.4,408.9L598.2,409.3L594.5,410.5L593.2,411.2L592.4,412.4L592.2,412.9L590.6,412.4L588.6,412.1L584.8,411.8L583.3,411.3L582.6,410.5L582.8,408.4L582.4,408L581.8,407.6L581.4,406.8L581.5,405.7L583.5,403.4L583.9,402.1L584.2,397.8L584.5,396.2L584.3,394.4L582.7,391.1L581.3,388.8L579,385.4L578.1,384.3L573.5,379.6L573,378.9L571.9,376.9L572.5,375.2L573.2,372.6L573.2,371.4L572.9,370.1L571.7,369.2L570.7,369.1L570.3,368.6L569.4,367.9L568.5,367.4L567.7,366.4L567.2,364.9L567.6,359.8L567.3,359.1L566.1,358.9L565.9,358.5L565.9,357.5L565.2,354.6L564.6,352.2L565,350.8L563.9,349L562.1,348.2L560.3,348.4L558.5,348.8L557.3,348.7L556.5,348.4L556,347.7L555.7,346.9L556,345.7L557,343.5L558.3,341.7L560.9,340.1L561.6,339.2L562,338.2L562.1,337.1L561.9,335.9L561.6,334.8L560.8,333.4L560.1,331.7L560.1,330.6L560.4,329.8L561.2,328.8L562.5,327.7L562.9,327.5L563.8,326.9L564.5,326.5L566.4,325.3L566.9,324.8L566.7,324.1L566.3,323.5L565.5,322.8L565.3,321.8L565.1,320.2L564.7,319.2L564.4,318.5L565,317.9L565.7,317.1L566.8,316.6L568.3,316.2L569,315.7L569.1,314.6L569.1,313.5L569.6,312.8L570.4,311.2L571,310.4L572,309.6L573.1,308.5L573.5,307.3L573.7,306.1L573.1,302.5L574.3,300.9L575.8,299.7L578,299.8L581.4,299.5L583.6,299L585.3,299L589,299.7L589.3,299.5L589.4,299.4L589.5,298.4L589.5,296L589.5,288.7L589.5,281.4L589.5,274.1L589.5,266.7L589.5,259.4L589.5,252L589.5,244.6L589.5,237.2L589.5,235.1L589.5,233L589.5,230.9L589.5,228.8L593.4,228.8L597.3,228.8L601.1,228.8L605,228.8L605.1,228.8L605.1,228.8L605.2,228.7L605.2,228.7L605.2,220.4L605.2,212L605.2,203.6L605.2,195.2L611.3,195.2L617.3,195.2L623.2,195.2L629.2,195.2L635.2,195.2L641.2,195.2L647.2,195.2L653.2,195.2L659.2,195.2L665.3,195.2L671.3,195.2L677.2,195.2L683.2,195.2L689.2,195.2L695.2,195.2L701.2,195.2L703.1,195.2L703.9,195.1L705.4,191.9L706.1,191.7L707,191.9L707.4,192.6L707.1,193.7L706.6,195.2L709.5,195.2L714.7,195.2L719.8,195.2L725,195.2L730.2,195.2L735.3,195.2L740.5,195.2L745.6,195.2L750.8,195.2L755.9,195.2L761.1,195.2L766.2,195.2L771.4,195.2L776.5,195.2L781.7,195.2L786.8,195.2L792,195.2L792.2,199L792.9,202.1L795.3,206.5L797.3,208.9L798.1,210.2L798.1,210.8L798.1,211.3L797.5,210.7L796.4,210.3L796.2,212.3L796.5,213.8L796.7,216.5L797.6,219.4L797,222.2L797.1,226.7L798.1,232.3L797.9,235.7L799.7,243.9L801.4,248.4L802.4,249.5L803.5,250.1L805.5,250.5L808.5,252.8L810.9,255.2L811.8,256.5L812.9,257.9L813.7,257.6L814.2,257.3L814.9,258.4L818.7,260.8L819.3,261.9L817.9,263L816.3,264.9L816,265.6L815.8,266.1L815.6,266.7L815.2,267.2L814.3,268L813.9,268.3L813.7,268.8L813.2,269.2L812.6,269.2L812.1,269.4L811.3,269.8L810.1,269.6L808.9,270L808.5,270.4L807.6,270.7L806.6,270.8L806.3,270.9L805.4,271.6L804.4,272.4L803.1,273L802.6,273.1L802,273.7L801.1,276.7L800.5,277.4L799.4,277.5L797.9,277.5L796.7,277.8L795,277.4L794.2,277.5L794,278.1L793.6,280.7L793.7,281.7L793,283L792.3,284.6L792.5,287.3L792.7,290L791.3,294L791.1,294.9L789.7,298.1L789,299.3L787.2,305.2L786.5,307.1L785,309L785.4,312.1L785.7,315.4L786,318.5L786.5,323.2L785.3,327.6L785.4,329.9L784.5,333.4L783.8,335L783.2,336L782.6,337L781.6,339.2L780.8,342L780.4,344.9L780.4,346.7L780.3,347.4L780,347.9L778.1,348.2L775.5,348.6L774.1,349L773.1,349.6L772,351L769.7,354.8L768.5,357.1L766.6,360.3L764.4,362.6L763.9,363.6L763.5,365.7L762.7,368.9L762,371.2L762.1,373.1L761.4,376.2L761.6,377.8L760.8,378.7L759.7,379.5L759,379.7L757.5,378.7L756.4,377.8L755.9,377.6L754.9,378.1L753.7,379L752.3,381.1L751.2,383.2L751.8,387.6L751.8,388.6L751.5,389.6L749.8,392.9L749.4,393.9L748.8,395.9L748.2,399.4Z"/>
+<path class="mc" data-country="Sierra Leone" d="M51.4,415.7L51.3,416.2L50.9,418.5L50.2,420.4L49.7,420.9L47.7,421.4L46.8,422.3L46.1,425.1L45.7,427.2L45,427.6L42,430.7L40.1,431.9L38.8,433L37.5,434.3L35.9,435.6L34.2,437.8L33,440L32.1,440.7L31.5,440.1L28.6,437.9L25.5,436.3L19,433.8L16.8,433.2L16.9,432.2L17.6,430.6L16.4,428.7L16.9,427.3L16.4,427.3L15.5,428.2L13.4,427.9L12.1,426.7L11,426.3L10.5,425.7L9.9,422.5L9.3,421.1L8.4,420.2L6.4,420L5.5,418.1L4.4,416.6L4.6,415.7L5.5,415.7L6.2,416.4L7.4,416.7L8.8,415.1L10.1,414.2L10.4,413.4L10.2,413L9.4,413.7L7.3,413.5L6.8,414.1L5.8,414.3L5.1,412.4L5.2,411.3L5.4,410L7.6,409.8L7.8,409.4L6.3,409.2L4.4,407.7L4.1,406.8L5,406.4L5.9,406.6L6.6,406.8L7.5,406.4L8.3,405.9L8.7,405.2L9.3,403.3L11.3,402.7L12.5,401.6L13.6,399.8L14.2,398.6L14.6,398L14.9,397.4L15.1,396.8L15.6,396.3L16.2,395L16.5,393.8L17.7,393.2L20,392.7L22.2,393.6L25.6,392.9L25.8,391.7L29,391.7L32.7,391.7L35.8,391.7L36.9,392L37.3,392.8L38.3,394.1L39.4,395L40.7,397L42.3,399.3L43.9,401.4L45,402.5L45.1,402.9L45,403.4L44.5,404.4L44,405.6L44.1,406L44.4,406.2L46.2,406.6L46.3,407.9L46.3,409.6L47.1,411.3L48,412.5L47.9,412.9L45.9,415L45.2,417.1L44.8,417.6L44.6,418.1L45,418.3L45.5,418.2L46.3,418.3L47.1,418.4L48,417.7L49.6,415.8L50.2,415.6ZM16.1,432.4L15.9,432.8L14.9,431.8L9.5,430.2L11,429.4L14.7,429.2L15.9,429.6L16.4,430L16.5,430.8Z"/>
+<path class="mc" data-country="Senegal" d="M20,314.3L21.4,316.9L21.2,318.1L20.8,319.9L21.7,321.3L22.6,322.1L23.3,322.9L24.1,324L24.2,326.2L24.1,327.8L24.6,328.5L25,329.4L25,330.1L24.7,330.8L23.7,331.7L23.5,333.3L25.1,335.3L26,336.4L26,337L26.3,337.6L27,338.4L27.5,338.2L28,337.6L28.2,337.2L29.5,337.4L30.2,337.6L30.9,338.8L31.3,339.7L31.5,340.8L32.4,342.1L33.2,343.1L33.3,343.7L34,344.4L33.6,346.2L33.6,347.1L33.2,349.5L33,350.7L33,351.1L34.1,351.9L34,353.1L32.9,352.9L31.1,352.7L27.4,353.4L26.1,353.1L23.7,353.2L22,353.6L19.8,354.3L18.1,354.1L17.2,353.5L16,353.6L14.7,353.2L13.2,352.6L11.9,352.4L10.4,351.2L9.8,351L9.3,351.4L8.9,351.7L8.5,351.9L7.7,351.7L7.4,351L7.7,350.3L7.8,349.7L7.4,349.4L6.5,349.3L5.1,349.3L2.8,349.1L2.3,348.9L-2.8,348.8L-8,348.8L-12.5,348.7L-18.1,348.7L-22.1,348.7L-25.8,348.7L-28.6,350.1L-31.8,351.7L-35.9,352.6L-40.7,352.2L-42.2,352.5L-43.8,353.2L-45,353.7L-46.6,354L-48.7,353.8L-49.6,353.9L-50.1,353.2L-50.8,352L-50.4,351.2L-49.1,350.6L-47.1,349.9L-46.1,350.3L-45.5,350.3L-45.4,349.8L-45.6,349.6L-47,348.9L-47.8,348.1L-48.4,348.6L-49,349.6L-49.5,349.9L-50.1,350.2L-50.5,349.5L-50.6,348.8L-50.4,348.3L-50.5,345.4L-50.3,343.9L-50.4,342.5L-49.5,341.6L-48.6,341L-45.2,341L-42,340.9L-38.9,341L-35.8,341L-35.5,338.3L-34.5,338.1L-33.1,337.8L-30.3,337.4L-27.2,337.1L-26.6,336.6L-26,335.7L-25.7,334.9L-25.1,334.5L-24.2,334.8L-23.1,335.2L-21.9,335.9L-20.6,336.5L-19.7,336.9L-17.6,337.8L-13.9,339.2L-10.9,339.7L-7.2,338.7L-4.6,338.1L-4.3,336.9L-4.7,335.8L-6.7,334.8L-9.3,334.9L-10.2,335.1L-11.4,335.5L-12.1,335.6L-13.4,335.4L-15,334.5L-16,333.6L-17.4,333.2L-19,332.7L-21.7,330.9L-23.1,330.5L-24.4,330.4L-27,330.8L-29.4,331.8L-30.7,334.1L-33.2,334L-38.4,333.9L-43.3,333.9L-47.3,334.1L-47.6,332.4L-48.6,331.1L-50.1,330L-50.5,328.9L-50,328L-48.5,327.3L-48.2,326.7L-48.9,326.8L-50.1,327.3L-50.9,327.3L-50.9,325.9L-52.2,324L-53.7,320.8L-55.4,319.6L-56.8,317L-58.2,316L-59.6,315.5L-60.7,315.6L-61.1,316.8L-62.5,315.1L-60.6,314.5L-56.5,312.4L-51.7,306.3L-47.4,299.2L-46.9,297.5L-46.3,296.2L-46,293.3L-45.3,291.5L-44.8,291.2L-44,289.8L-43.2,287.5L-42.2,286.2L-41.1,285.9L-40.2,286L-39.6,286.5L-37.8,286.8L-34.8,286.9L-32.5,286.6L-30.9,285.7L-28.7,285.3L-26,285.3L-24.6,285L-24.5,284.3L-24.1,284.1L-23.6,284.4L-23.1,284.3L-22.6,283.8L-22.1,283.7L-21.6,284.1L-19.4,284.3L-15.4,284.1L-11.7,285.4L-8.3,288L-6.6,289.8L-6.5,290.6L-6,291.5L-5,292.4L-4.1,292.6L-3.2,292L-2.5,292.1L-2.1,292.8L-1.1,292.9L0,292.5L0.8,292.6L0.9,293L1,293.3L1.5,293.3L2.3,293.9L3.2,295.3L4,297.2L4.7,299.7L5.4,301.1L6.5,301.3L7,301.8L7.1,302.4L7.4,302.8L7.9,303.1L8.8,302.9L9.8,303.8L10.9,305.6L11,306.4L10.9,306.9L10.9,307.2L11.6,307.5L12.3,308.1L12.9,309L14,309.8L15.9,310.5L17.2,311.5L18,313L19.6,314.1Z"/>
+<path class="mc" data-country="Nigeria" d="M327.5,480L326.1,480.5L325,480.4L326.4,478.3L327.1,478.7L328,478.9ZM426.6,332.1L429.1,335.6L431.7,339.4L433.8,342.3L435.3,349.8L435.5,351.2L435.6,351.8L435.7,352.4L435.9,353.4L437,353.9L439.3,354.1L441,354.8L441.9,356L442,356.2L442.5,357.2L442.6,357.9L442.5,359.8L442.1,362.3L441.6,364L441.9,366.2L441.8,367.1L441.6,367.7L440.6,368.5L439.2,369.2L436,371.3L435,371.7L433.7,371.7L432.5,372.2L431.1,373.4L428.1,377.7L425.5,381.9L424.6,385.5L423.6,388.9L421.3,391L421,392.2L420.9,392.9L420.8,394.6L420.5,397.3L420.2,398.6L419.8,398.9L417.4,399.8L416,400.7L415.1,402.7L414.8,404.8L414.3,407.2L414,409.3L413.6,410.4L412.8,411.6L411.6,412.8L410.5,413.5L407.7,414L406.2,416.7L405,418.9L405,419.8L403.8,424.3L401.8,427.7L401.6,428.9L401.6,429.9L399.1,432.9L398.4,433.8L397.7,434.9L398.4,436.1L399.1,437.1L399.2,437.4L398,438.4L396,440L394.8,441L394.5,441.6L394.3,444L394,444.7L393.2,445.6L392,446.6L390.7,447.4L389.4,448L388.1,448.2L387.3,447.8L386.9,447.1L386.2,444L385.8,443.4L384.9,442.8L383.2,441.1L381.5,439.4L379.5,438.3L379,438.3L378.7,438.7L378.1,440.4L377.5,441L376.4,441.2L374.6,441.2L373.2,441L372.9,440.6L372.6,439.9L372.2,439.3L370.6,440.5L368,442.4L367.1,442.7L366.5,443L365.6,444.8L364.6,446.7L363.3,447.6L362,448.5L361.2,449.2L360.1,450L358,452.1L355.2,454.9L354.2,456.4L353.2,458.5L352.6,460.9L352,463.5L351.1,467.7L349.7,470.1L348.6,472L347.7,473.5L347.3,474.7L347.1,474.7L346.6,475.2L345.3,474.8L344.7,473.8L343.9,473.6L342.5,472L342.2,472.3L343.7,476.3L343.1,477.8L339,477.8L335.4,478.4L333,478.3L331.7,477.8L331.1,476.3L331,476.4L330.8,477.2L330.1,477.8L327.3,478L326.1,477L325.1,475.8L324,475.3L324.2,475.8L325.4,476.9L325.3,478.5L323.1,480.3L321.6,480.4L320.7,479.7L320.3,478.4L320.1,476.5L319.5,475.2L319.2,475.2L319.4,476.3L319.6,477.3L319.6,479.2L320.6,480.7L319,481.2L318.4,481.2L317.1,481.2L316.8,480.7L316.6,479.4L316.2,479.1L315.8,481.2L315,481.4L314.4,481.3L311.8,481.8L311.2,481.7L311.1,481.3L311.5,480.7L311.4,479.8L310.5,480.5L310.3,482L309.8,482.2L308.3,482L306.7,481.3L305.6,480.5L303.9,479.4L300.7,476.4L300.1,475.1L299.1,473.4L298.5,471.7L297.4,468.8L297.7,468.6L298.5,468.8L298.9,468.4L297.5,468.1L297.2,467.8L297.2,466.8L297.2,465.5L298.3,465.1L299.3,464.9L299.8,464.1L300,463.4L297.5,464.5L295.1,463.2L294.6,462.4L294.8,461.8L296,461.8L297.6,461.8L298.6,461.2L298,461L296.9,461L296.5,460.6L296.5,459.7L296.2,459.9L295.7,460.7L294.1,461.3L293.2,460.7L293.1,459.4L292.9,458.7L292.1,458.3L289.2,454.7L285.7,451.6L282.5,449.6L277.7,448.6L267.6,448.6L267.1,448.3L267.7,447.8L268.6,447.5L271.8,445.8L271.3,445.6L267.9,446.7L266.7,446.8L265.3,448.8L256.4,449.1L255.4,449.2L255.4,448.3L255.8,445.7L256.1,444.6L256.4,443.8L256.1,442.9L255.8,441.6L255.6,439.6L256.1,439L256.2,438.2L256.1,437L256.1,433L256.3,432.6L256.6,432.2L256.6,431.7L256.1,430.7L255.6,429.5L255.6,427.8L255.4,426.2L255.1,425.4L255.3,422.6L255.5,419.1L255.3,417.5L255.7,416.4L255.8,413.7L255.8,411L256.4,406.8L258.4,406.6L260.7,406.2L261.8,404.6L262.3,402.4L262.2,400.4L262.6,399.7L263.5,398.5L265.2,396.9L265.1,395.2L265.6,394.6L266.3,394.2L267.5,394L268.8,393.1L269.5,391.5L270.1,389.1L269.1,387.3L269.1,387L269.5,386L270.1,385.1L270.7,384.8L271.9,385L272.1,384.9L272.3,384.7L273.1,381.9L273,381.2L271.9,379.3L271.7,378L271.5,376.1L271.3,374.4L270.9,373.7L270.3,373.2L270,372.8L267.6,369.3L267.7,367.6L268.7,365.5L269.3,364.5L270.2,363.9L270.4,363.4L270.2,362.8L269.7,362.4L269.6,361.4L269.7,360.8L270.1,360.1L270,358.6L270,356.4L270.1,353.1L270.1,351.1L272.1,349.6L274.9,347.1L276.3,344.6L277.1,342.6L278,336.1L278.7,335.7L279.5,335.4L282.3,333.1L284.5,332.2L286.1,331.7L288.6,331.2L290.2,331.4L293,331.5L295.2,331.3L297.1,330L298,329.6L299.1,329.4L304.6,331.2L310,332.8L311,332.6L311.8,332.9L313.2,333.8L315.2,335.7L316.4,336.9L316.9,337.6L319.8,341.8L320.8,342.8L321.8,343.4L322.9,343.6L323.7,343.5L324.5,343L325.5,342.1L327.1,341.7L328.4,341.8L335.2,338.1L335.9,338L337.8,338.3L340,338.8L345.7,342.6L350.3,345L353.6,345.8L357.4,346.4L363.9,346.6L368.9,341.3L370.7,340.2L372.9,339.2L373.6,339L377.4,338.2L385,337.5L392.1,337.8L393.5,338L396.6,338.7L401.2,340.4L403.2,342.1L406.3,342.3L408.6,342L409.4,340.4L411.7,338.3L413.3,337.4L415.1,336.3L417.8,334.9L420.1,334.3L422.2,332.7L423.8,332.2Z"/>
+<path class="mc mc--active" data-country="Niger" d="M426.6,332.1L423.8,332.2L422.2,332.7L420.1,334.3L417.8,334.9L415.1,336.3L413.3,337.4L411.7,338.3L409.4,340.4L408.6,342L406.3,342.3L403.2,342.1L401.2,340.4L396.6,338.7L393.5,338L392.1,337.8L385,337.5L377.4,338.2L373.6,339L372.9,339.2L370.7,340.2L368.9,341.3L363.9,346.6L357.4,346.4L353.6,345.8L350.3,345L345.7,342.6L340,338.8L337.8,338.3L335.9,338L335.2,338.1L328.4,341.8L327.1,341.7L325.5,342.1L324.5,343L323.7,343.5L322.9,343.6L321.8,343.4L320.8,342.8L319.8,341.8L316.9,337.6L316.4,336.9L315.2,335.7L313.2,333.8L311.8,332.9L311,332.6L310,332.8L304.6,331.2L299.1,329.4L298,329.6L297.1,330L295.2,331.3L293,331.5L290.2,331.4L288.6,331.2L286.1,331.7L284.5,332.2L282.3,333.1L279.5,335.4L278.7,335.7L278,336.1L277.1,342.6L276.3,344.6L274.9,347.1L272.1,349.6L270.1,351.1L270.1,353.1L270,356.4L270,358.6L270.1,360.1L269.7,360.8L269.6,361.4L269.7,362.4L270.2,362.8L270.4,363.4L270.2,363.9L269.3,364.5L268.4,363L267.1,362L265.7,361.5L264.7,360.8L264.2,359.7L262.3,357.7L258.1,353.7L257.6,353.6L257,353.4L255.7,353.9L255,354.6L254.5,354.8L253.7,354.9L251.6,355.4L250.1,356L250,356.6L250.8,359.6L250.4,361.3L249.7,360.5L247.3,357.4L245.7,355.1L245.4,354.6L245.2,353.9L245.4,353.5L246,353.3L247.5,353L247.8,352.7L247.9,352.1L247.6,351L246.8,349.4L245.9,348.3L245.5,348.1L244.6,348.1L243.6,348.2L241.8,349.5L241,349.8L239.1,349.6L237.4,349.4L236.4,348.7L233.4,346.2L230.1,343.5L228.7,343.1L228.4,342.9L228.2,340.8L228.2,338.3L228.4,337.6L229.8,338L231.3,338.2L231.7,337.8L230.6,336.9L228.9,336L228.2,334.6L227.7,334.1L227,333.7L226.1,333.4L225.2,333L224.6,332.6L223.7,332.5L222.6,332.2L221.1,330L219.6,327.8L218.7,326.1L218.4,325.1L218.9,323.4L218.4,322.7L216.8,321L215.5,319.3L215.8,316.8L216.1,314.7L216.1,313.3L216.3,312.6L216.5,311.7L217.4,311.5L219.7,311.5L224.2,311.9L227.8,311.4L227.9,311.3L230.5,309.1L233.3,306.7L237.5,306.5L242.1,306.2L245.7,306.1L250.9,305.9L255.1,305.8L260,305.6L260.2,304.5L260.5,304.2L261,304.2L264.5,304.8L267.9,305.4L268.2,303.3L271.1,300.7L272.8,300.2L273.2,299.7L273.8,298.8L274.1,297.5L274.3,296.5L274.9,295.7L275.3,294.3L276,291.7L277.6,289L278.6,285.3L278.7,281.8L278.9,279.1L279.4,278.5L279.4,273.7L279.3,268.9L279.3,264.8L279.3,259.7L279.3,255.2L279.3,250.3L279.3,246L279.3,243L282.7,242.4L286.2,241.6L291.4,240.6L297,239.5L303.2,238.2L304.6,237.5L309.1,233.2L311.2,231.3L315.4,227.6L318.6,224.6L322.7,220.9L327,217.1L330.4,214.1L335.8,210.7L343.9,205.6L352.1,200.4L360.2,195.3L368.3,190.1L376.4,184.9L384.6,179.7L392.7,174.5L400.9,169.3L409.1,171.2L416.8,173.1L424.6,175L426.5,176.1L430.6,179.8L435.9,184.5L436.1,184.6L436.4,184.6L441.5,181.8L448.1,178.2L449.9,188L451.2,196.4L451.3,201.8L451.4,203.2L451.9,204.1L453.1,205.1L458,212.8L457,214.1L457.7,216.5L459,217.5L463.1,222.1L463.6,223L463.4,223.7L460.5,229.1L460,230.4L459.4,237.2L459,242L458.5,248.6L457.9,256.4L457.3,263L456.6,271.7L455.9,280L451.8,284.5L444.5,292.4L438.6,298.9L435.6,303.3L429.8,311.7L427.2,317.2L425.1,320L424.1,321.2L425,325.2Z"/>
+<path class="mc" data-country="Morocco" d="M178,-40L178.5,-38.6L179.4,-37.5L182.7,-34.9L184.7,-33.3L184.7,-32.7L184.1,-31.4L183.8,-30.5L184.4,-29.6L185.5,-28.4L185.7,-27.8L185.4,-27.2L184.7,-26L186.1,-22.3L186.3,-18.8L185.9,-16.3L185.9,-14.8L186.1,-13.6L187.2,-10.8L186.5,-6.1L187.4,-3.5L188.5,-1.5L189.2,2.2L190.1,3.9L191.6,5.4L192.5,5.9L194.2,7.2L195.4,8.2L196.2,9.8L194.6,11.1L193.4,12.2L193.1,13.5L193.6,15.4L193.6,16.5L192.8,16.9L189.7,16.8L187.2,16.7L184.4,16.6L180.3,16.4L177.9,16.2L174.4,16.1L173.3,16.2L170.1,16.7L167.9,17.1L167.6,17.2L166.8,17.7L166.4,19.2L165.9,20.8L165.5,21.6L158.9,23.9L156.3,24.3L154.8,24L153.7,24.2L152.8,24.7L152.5,25.5L152.4,26.5L152.6,27.5L153.3,28.9L153.4,30.3L153,31.2L152.9,32.2L152.7,33.3L153,33.9L153.7,34L154.3,34.4L155.2,34.9L156,35.7L155.9,36.9L155.3,37.6L154.7,37.9L152.2,38.2L150.3,38.5L147.7,40.4L145,42.4L141.7,43.8L140.3,44.1L137.8,45.1L134.8,46.7L133.4,49.2L131.5,52.1L129.7,54.1L127.3,55.9L125,56.6L122.2,57.5L118.6,58.2L116,58.4L115.3,58.6L113.1,58.6L111.9,58.5L111.1,58.4L110.8,58.6L110.7,59.1L110.6,60.1L110.5,61.3L109.8,62.3L109.3,62.8L108.6,63L106.8,62.7L105.2,62.4L101.5,61.9L100.7,62L100.4,62.1L99.3,62.8L97.4,64.3L96.2,65.6L95.3,66.1L93.1,66.4L92.2,66.9L88.1,70.1L87.3,70.8L83.1,73.6L81.9,74.5L80.9,75.3L78.4,77.4L76.9,78.2L76.6,78.8L76.5,80L76.5,82.7L76.5,85.3L76.5,89.1L76.5,92.8L76.5,97.2L74.4,97.2L74.4,97.2L74.4,97.9L74.9,99.4L75.1,100.6L74.8,101.4L74.6,102.4L74.7,103.3L75.1,104.4L75.4,105.4L75.4,106.1L74.8,106.7L73.2,106.9L71.5,107.2L70.2,107.2L68.3,107L67,107L66,107L65,107.2L63.9,107.9L62.6,108.9L60.9,110.4L60,111.2L58.7,111.4L57.4,111.4L56.1,110.7L55.3,110.4L54.8,110.4L53.9,110.9L52.8,111.2L51.9,111.2L50.2,110.5L48.3,109.5L47.2,108.9L45.5,108.8L43.9,108.4L42.8,108.6L41.3,108.6L39.4,109.3L37.7,109.8L36,110.4L33.9,110.8L34.5,112.4L35.1,113.3L35.1,114.3L34.8,115.2L33.8,116.1L32.7,117.2L32.1,118.1L31.4,119.3L30.9,120L30.1,121.1L29.4,122.6L29.1,123.5L28.8,124.5L28.2,124.8L26.3,125.1L25,125.4L23.9,125.8L23.5,126.4L23.4,126.5L23.1,127.7L23.1,128.6L22.8,129.3L22.4,131L21.7,132.6L21.2,134.7L20.8,136.4L20.1,139.2L19.5,141.8L18.7,144.3L18.1,145.8L17.6,146.7L16.5,147.7L15.6,148.4L14.5,149.3L13.3,150.1L11.5,151.2L10.1,152L9.5,152.4L8.8,152.9L7.7,154.1L6.8,155.8L6.2,157.2L5.1,159.4L4.3,160.6L3.8,161.3L2.6,162L1.2,162.5L-0.4,163.2L-1.7,163.9L-3.4,164.6L-4.5,165.3L-5.3,166.3L-5.9,167.5L-6.7,169.2L-7.3,171.1L-7.7,172.3L-8.6,176.4L-8.9,178.8L-9.3,180.3L-9.7,182.2L-10,185.1L-10,187.5L-10.3,188.8L-10.5,189.9L-11.3,191L-11.9,191.9L-13,193.1L-13.9,193.7L-14.2,194.4L-15.2,195.3L-16.2,196.6L-16.9,197.5L-16.8,198.2L-16.6,199.3L-17.1,200.5L-17.6,201.9L-18.8,203.6L-20.2,204.4L-22.3,204.6L-25.1,204.6L-27.3,204.4L-29.9,204.4L-32.3,204.1L-34.5,203.7L-37.2,203.6L-39.1,203.6L-41.4,203.9L-47.5,203.9L-49.9,204.1L-53.4,204.8L-54.2,204.9L-53,196.8L-50.9,192.4L-49.2,190.5L-46.5,189.4L-44.1,185L-43.2,180.9L-41.6,179L-41.1,177.6L-41.7,176.4L-40.2,174.2L-38.4,170.8L-37.5,168.7L-35.4,165.3L-35.1,164.6L-35.3,163.7L-36.2,164.4L-37.1,165.7L-38.1,166.6L-37.7,165.4L-36.8,163.7L-34.9,161.8L-31.9,159.8L-25.7,152.8L-23.3,151.5L-21.2,148.6L-20.4,145.9L-20.2,139.9L-19.5,136.7L-18.1,134.2L-16.5,129.7L-15.2,127.6L-14.4,123.5L-13.5,121.9L-11.9,121.1L-9.6,119L-6.3,117.8L-2.2,115.1L-0.4,113.4L0.9,111L2.3,106.2L4.7,101.1L5.9,97.3L6,97.2L8,95.2L9.5,92.6L12,91.5L17,90.9L24.6,88.8L31.4,85.6L33.3,84.3L35.4,81.7L38.8,78.3L45.3,74.3L48.2,72L52.7,66.3L55.7,61.6L58.1,58.6L59.8,55.9L61,53.2L61.7,48.7L61.3,47L59.4,44.2L58.1,43.4L57.8,42.1L58.4,39.7L58.4,35.6L58.8,29.1L60.9,23.9L66.1,16.9L67,14L67.6,9.5L67.6,7.8L74.1,1.4L77.9,-3.6L79.2,-4.9L82.5,-7.1L94.1,-12.2L100.7,-15.7L104.5,-18.4L106.8,-21.5L113.1,-33.7L119.3,-51.1L119.8,-53.2L122.6,-53.7L124.6,-54L126.2,-54.6L128.1,-56L130,-55.4L129.1,-54.5L129.1,-52.4L130.4,-49.9L132.7,-47L136.9,-43.4L140.2,-42L144.9,-41.1L150.3,-42.7L153.4,-42.7L154.9,-43.4L156.5,-42.4L159.6,-42.1L162.5,-42.6L164.8,-44.1L166.2,-45.8L166.4,-45L166.5,-44.1L166.9,-43.5L167.8,-41.3L168.3,-40.5L170,-40.6L171.5,-40.2L174.8,-40.4Z"/>
+<path class="mc" data-country="Mauritania" d="M-44.3,233.7L-45.3,235.3L-45.7,234.7L-45.9,233.6L-45,232.1L-44.6,231.3L-43.8,231ZM20,314.3L19.6,314.1L18,313L17.2,311.5L15.9,310.5L14,309.8L12.9,309L12.3,308.1L11.6,307.5L10.9,307.2L10.9,306.9L11,306.4L10.9,305.6L9.8,303.8L8.8,302.9L7.9,303.1L7.4,302.8L7.1,302.4L7,301.8L6.5,301.3L5.4,301.1L4.7,299.7L4,297.2L3.2,295.3L2.3,293.9L1.5,293.3L1,293.3L0.9,293L0.8,292.6L0,292.5L-1.1,292.9L-2.1,292.8L-2.5,292.1L-3.2,292L-4.1,292.6L-5,292.4L-6,291.5L-6.5,290.6L-6.6,289.8L-8.3,288L-11.7,285.4L-15.4,284.1L-19.4,284.3L-21.6,284.1L-22.1,283.7L-22.6,283.8L-23.1,284.3L-23.6,284.4L-24.1,284.1L-24.5,284.3L-24.6,285L-26,285.3L-28.7,285.3L-30.9,285.7L-32.5,286.6L-34.8,286.9L-37.8,286.8L-39.6,286.5L-40.2,286L-41.1,285.9L-42.2,286.2L-43.2,287.5L-44,289.8L-44.8,291.2L-45.3,291.5L-46,293.3L-46.3,296.2L-46.9,297.5L-46.9,290.2L-46,287.4L-45.7,285L-43.9,279.7L-41.7,275.3L-39.7,269.5L-38.9,263.8L-39.2,258.3L-39.8,253.4L-40.8,250.1L-41.8,245.4L-43.2,242.9L-45.9,240.7L-46.5,239.4L-45.9,238.9L-44.3,238.6L-43.2,236.9L-45.4,237.6L-42.9,232.3L-42.1,228.7L-42.2,226.4L-41.7,224.9L-43.7,221.8L-45.2,217.8L-46,217.2L-46.7,216.9L-46.8,217.8L-47.3,218.7L-48.2,218.1L-49.9,215.3L-52.2,210.5L-53,210.1L-53.7,210.7L-54.1,211.3L-54.9,215.3L-55.1,213.7L-54.8,211.9L-54.2,209.6L-53.6,206.5L-51.5,206.5L-48,206.5L-44.4,206.5L-40.7,206.4L-37.1,206.4L-33.6,206.4L-29.9,206.4L-26.3,206.4L-22.8,206.4L-19.1,206.4L-15.5,206.4L-12,206.4L-8.3,206.4L-4.7,206.4L-1.1,206.4L2.5,206.4L6.1,206.4L8.4,206.4L8.3,204.1L8.2,202.4L8,199.9L7.9,197.6L7.8,195.2L7.6,193L7.5,190.7L7.3,188.6L7.2,186.7L7,185.6L6.2,183.4L6.1,182.3L6.3,181.2L6.8,180.1L8.2,178.1L10.3,176.6L12.8,174.8L14.7,173.5L15.6,173.1L18.6,172.7L20.8,171.7L23.1,170.7L24.1,170.1L24.2,168.2L24.2,166.2L24.2,163.8L24.2,161.5L24.2,159.2L24.2,156.8L24.2,154.5L24.2,152.1L24.2,149.8L24.2,147.4L24.2,145.1L24.2,142.7L24.2,140.3L24.2,138L24.2,135.6L24.2,133.2L24.2,130.9L24.2,128.5L24.2,126.4L26.5,126.4L29.4,126.4L32.4,126.4L35.2,126.4L38.2,126.4L41.1,126.4L44.1,126.4L47,126.4L49.9,126.4L52.8,126.4L55.8,126.4L58.7,126.4L61.6,126.4L64.5,126.4L67.5,126.4L70.4,126.4L73.3,126.4L76.5,126.4L76.5,124.4L76.5,121.5L76.5,117.6L76.5,113.7L76.5,110.2L76.5,106.7L76.5,103.7L79.5,105.7L82.4,107.6L85.3,109.6L88.3,111.5L91.3,113.5L94.2,115.4L97.2,117.4L100.1,119.3L103.1,121.2L106,123.2L109,125.1L111.9,127L114.9,129L117.9,130.9L120.8,132.8L123.7,134.8L126.2,136.4L130,139L133.6,141.4L137.1,143.8L131.7,143.8L124.3,143.8L119.3,143.8L114.1,143.8L109.3,143.8L109.7,147.8L110.2,152.1L110.6,156.3L111.1,160.6L111.5,164.9L112,169.2L112.4,173.4L112.9,177.7L113.3,181.9L113.7,186.1L114.2,190.4L114.6,194.6L115.1,198.8L115.5,203L116,207.2L116.4,211.4L116.9,215.6L117.3,219.7L117.8,223.9L118.3,228.1L118.6,232.2L119.1,236.4L119.6,240.5L120,244.6L120.5,248.8L120.9,252.9L121.4,257L121.8,261.1L122.3,265.2L122.7,269.3L123.2,273.4L123.6,277.5L124,281.6L124.5,285.5L126.3,287.6L128.7,290.2L128,293.9L127.2,298.3L126.3,303.1L123,303.1L119.8,303.1L116.6,303.1L113.4,303.1L110.2,303.1L106.9,303.1L103.8,303.1L100.6,303.1L97.3,303.1L94.2,303.1L90.9,303.1L87.7,303.1L84.6,303.1L81.3,303.1L78.1,303.1L74.9,303.1L71.7,303.1L68.7,303.1L66.9,303L66.2,302.6L66,300.1L65.4,300.3L64.8,301L64.5,301.8L64.6,302.8L64.5,303.7L62.4,304L59.7,304.6L56.7,305.1L53.8,304.9L52.8,304.7L51.7,304.4L49.3,304L48.1,304L46.6,304.1L44.9,304.3L44.3,304.7L43,306.6L41.7,308.7L40.9,308.7L40,307.5L37.5,305.3L34.3,302.4L33,301L32.2,300.8L30.7,301.8L29.5,302.8L28.2,304.2L27.6,305.6L27.1,307.2L26.9,309L26.4,311.2L25.4,313L24.1,314.3L23.1,314.9L22.8,315.3Z"/>
+<path class="mc mc--active" data-country="Mali" d="M34,353.1L34.1,351.9L33,351.1L33,350.7L33.2,349.5L33.6,347.1L33.6,346.2L34,344.4L33.3,343.7L33.2,343.1L32.4,342.1L31.5,340.8L31.3,339.7L30.9,338.8L30.2,337.6L29.5,337.4L28.2,337.2L28,337.6L27.5,338.2L27,338.4L26.3,337.6L26,337L26,336.4L25.1,335.3L23.5,333.3L23.7,331.7L24.7,330.8L25,330.1L25,329.4L24.6,328.5L24.1,327.8L24.2,326.2L24.1,324L23.3,322.9L22.6,322.1L21.7,321.3L20.8,319.9L21.2,318.1L21.4,316.9L20,314.3L22.8,315.3L23.1,314.9L24.1,314.3L25.4,313L26.4,311.2L26.9,309L27.1,307.2L27.6,305.6L28.2,304.2L29.5,302.8L30.7,301.8L32.2,300.8L33,301L34.3,302.4L37.5,305.3L40,307.5L40.9,308.7L41.7,308.7L43,306.6L44.3,304.7L44.9,304.3L46.6,304.1L48.1,304L49.3,304L51.7,304.4L52.8,304.7L53.8,304.9L56.7,305.1L59.7,304.6L62.4,304L64.5,303.7L64.6,302.8L64.5,301.8L64.8,301L65.4,300.3L66,300.1L66.2,302.6L66.9,303L68.7,303.1L71.7,303.1L74.9,303.1L78.1,303.1L81.3,303.1L84.6,303.1L87.7,303.1L90.9,303.1L94.2,303.1L97.3,303.1L100.6,303.1L103.8,303.1L106.9,303.1L110.2,303.1L113.4,303.1L116.6,303.1L119.8,303.1L123,303.1L126.3,303.1L127.2,298.3L128,293.9L128.7,290.2L126.3,287.6L124.5,285.5L124,281.6L123.6,277.5L123.2,273.4L122.7,269.3L122.3,265.2L121.8,261.1L121.4,257L120.9,252.9L120.5,248.8L120,244.6L119.6,240.5L119.1,236.4L118.6,232.2L118.3,228.1L117.8,223.9L117.3,219.7L116.9,215.6L116.4,211.4L116,207.2L115.5,203L115.1,198.8L114.6,194.6L114.2,190.4L113.7,186.1L113.3,181.9L112.9,177.7L112.4,173.4L112,169.2L111.5,164.9L111.1,160.6L110.6,156.3L110.2,152.1L109.7,147.8L109.3,143.8L114.1,143.8L119.3,143.8L124.3,143.8L131.7,143.8L137.1,143.8L141.9,147.1L146.3,150.2L151.4,153.9L156.6,157.6L161.7,161.3L166.9,165L172,168.7L177.1,172.3L182.3,176L187.4,179.6L192.6,183.3L197.7,186.9L202.8,190.6L208,194.2L213.1,197.8L218.3,201.4L223.4,205L228.6,208.7L230.9,210.3L231.1,211L231.3,212.3L231.2,213.8L231.2,215.1L231.9,215.9L233.2,216.8L238.2,219.5L238.6,220L238.7,221.1L239.4,222.4L240.4,223.2L241.7,223.8L243.2,224.2L247.7,224.6L248.7,225.3L250.7,227.7L251.8,228.2L254.8,228.9L257,229.3L257.9,229.5L259.9,230.2L262,231.3L263.2,232.3L263.2,232.6L263.2,233.5L263.2,236.1L263.6,237.6L264,238.6L264,239.2L263.5,239.7L263,240.2L262.8,241L262.2,241.9L261.6,242.9L261.9,243.7L262.7,244.2L264,245.2L265.1,245.6L265.6,245.6L266.3,245.6L266.9,245.5L270.8,244.7L274.3,244L279.3,243L279.3,246L279.3,250.3L279.3,255.2L279.3,259.7L279.3,264.8L279.3,268.9L279.4,273.7L279.4,278.5L278.9,279.1L278.7,281.8L278.6,285.3L277.6,289L276,291.7L275.3,294.3L274.9,295.7L274.3,296.5L274.1,297.5L273.8,298.8L273.2,299.7L272.8,300.2L271.1,300.7L268.2,303.3L267.9,305.4L264.5,304.8L261,304.2L260.5,304.2L260.2,304.5L260,305.6L255.1,305.8L250.9,305.9L245.7,306.1L242.1,306.2L237.5,306.5L233.3,306.7L230.5,309.1L227.9,311.3L227.8,311.4L224.2,311.9L219.7,311.5L217.4,311.5L216.5,311.7L216.3,312.6L213,311.4L209.2,310.2L206.5,311L206.1,310.7L205.7,310.2L204.4,309.9L202.4,310L200.9,310.4L198.6,312.2L196.9,313.7L196.4,314.1L194,315L189.4,317.2L186.8,318.8L186.3,319.1L185.1,319.5L183.3,319.6L181.9,320L180.6,324.2L179.7,324.6L174.3,322.9L173.2,323.2L172.3,323.7L169.3,326.2L167.7,328.2L166.9,330.8L167.1,331.6L167.1,332.5L166.5,333L165.8,333.2L165.1,333.2L162.6,332.6L161.8,332.9L161.5,334.2L161.6,337.1L161,339L159.5,339.6L158.4,340.4L157.5,340.6L156.7,340.4L152.3,337.5L150.9,337L149.2,337.4L147.7,338.6L147,339.4L146,340.3L144.9,341.6L145.2,342.7L146,343.9L146.5,345.5L146.5,346.9L142.5,348.8L142.9,349.5L143.4,350.3L143.4,351.7L143.3,354.2L142.5,355.1L141.5,356L140.8,357.1L140.2,357.7L139.1,358.4L137.5,359.1L134.8,359.7L132.7,360.1L131.9,360.5L130.7,361.4L129.8,362.4L129.6,363.5L129.8,364.7L130.1,365.7L130.5,366.4L130.7,367.3L130.4,369.6L129.6,372.3L128.9,373.6L127.7,374.2L126.6,375L127,376.7L127.2,379.3L126.8,381.3L126.8,382.6L126.4,383.9L126.1,384.8L125.6,384.6L123.5,384.7L121.1,385.4L120.3,386L120.1,386.7L119.6,387.2L118.8,387.8L118.1,388.5L116.8,388.4L115.5,387.9L114.9,387.4L114.9,387.2L115.3,386.5L115.6,385.7L115.7,385.2L115.2,384L114.9,382.7L115,382.1L114.7,380.1L114.5,380.1L112.9,380.6L112.3,380.7L112,380.9L111.9,381.2L112.3,382.5L112,382.7L111.1,382.7L109.8,382.2L108.4,381.1L108,381.5L107.8,382.4L107.8,383.4L108.1,385.3L107.7,386L106.8,385.9L105.5,385.9L104.5,386.1L103.7,386.2L103.3,386.8L103,387.6L103.5,388.5L103.4,388.8L103.1,389.1L102.6,389.3L102.3,389.3L101.3,388.4L100,388L97.2,387.5L96.9,386.2L96.4,386.2L95.7,385.5L95.1,384.6L94.6,384.6L94.1,384.9L92.5,384.8L91.2,386.2L90.2,387.8L89,388.6L87.8,389L87.4,389L87.6,388L87.4,387.2L87.1,386.5L83.6,384.6L83,383.9L82.5,381.7L82.1,379.6L82.2,378.4L82.4,377.3L82.3,376.4L82,375.8L80.9,375.2L79.7,374.9L78.4,375.7L77.7,375.8L77.1,375.8L76.8,375.5L76.8,375.1L78.3,372.8L79.1,371.9L80,371.1L80.5,370.7L80.9,370.2L81,369.8L80.8,369.4L79.9,369L78.3,368L77.5,367.9L76.8,367.4L76.1,365.7L75.7,365.4L75,365.3L74.3,364.8L74.4,362.7L74.4,360.9L72.8,357.9L72.3,356L71.5,354.1L70.9,353.1L69.6,352.4L68.2,351.9L66.8,351.7L65.8,351.9L65.3,352.1L65.3,352.5L66.2,353.7L66.3,354.4L66.2,355.1L65.9,355.5L65.2,355.6L63.9,355.9L62.3,356.7L61.2,357.3L60.3,358.9L59.7,359.1L58.7,358.9L55.7,357.7L53.2,356.8L51.5,356.2L50.5,356.5L49.9,356.7L48.5,357.4L46.6,359.8L46.1,360.6L45.7,360.8L45.2,361.2L44.7,361.2L44.3,360.9L44.1,360.8L43.2,359.1L42,357.2L41.2,356.3L40.1,356.3L39.1,356.9L38.1,358.1L36.8,359.2L36,359.6L35.3,359.4L33.6,357.9L32.4,356.9L32.2,356.4L32.6,355.6L33.1,354.5L33.6,353.5Z"/>
+<path class="mc" data-country="Libya" d="M362.4,51L364.3,50L366.9,48.9L368.3,48.1L368.9,47.4L370.9,44.6L371.9,43L373.3,40.9L373.9,39.4L374,38L373.8,36.3L372.6,32.3L371.7,28.4L372.5,26.9L373,26.2L374.3,24.3L374.7,23.9L377.4,23.4L378.5,22.2L379.3,20.6L379.5,19.8L380.7,18.9L382.1,18.1L382.9,17L385.7,15.3L388.3,13.7L391.2,12.1L393.6,10.8L394.1,9.7L394,8.8L392.8,6.6L392.8,4L392.9,1.8L393,0.5L393.6,-3L393.6,-3.5L396,-2.3L398.4,-1.9L405.8,2.5L408,3.1L413.2,3.6L419.2,1.8L421.5,1.5L425.5,3.1L427.3,3.6L430.2,3.8L435.2,5.3L436.5,5.8L439.4,8.3L440.8,9L451.2,11.2L452.7,12.7L454.1,15.5L454.2,19L455,21.6L456.3,24.8L457.9,27.1L459.6,29.1L461.5,30.3L466.1,32.1L471.3,32.7L476.5,33L485.4,35.4L492.9,38.2L494.8,39.6L498.6,41L506.1,47.6L510.3,49.9L513.3,50.3L515.9,49.9L520.6,47.6L522.5,46.3L527.2,40.6L528.8,37.6L529.4,35.5L529.2,33.3L528.7,31.4L527.4,29.4L526.4,26.7L525.9,21.9L526.6,18.5L527.5,16.5L528.9,14.4L532.8,10.5L536.8,7.7L543.7,4.1L547.7,4L549.4,3.6L552.7,1L554,0.9L555.9,1.6L561.4,1.4L563.8,2.1L566.6,3.7L570.3,4.7L572.8,5.7L575.5,7L576.1,10.2L575.9,11.1L575.8,12.3L578.6,14.5L586.7,15.6L588.2,16.1L590.5,17.8L591.9,18.3L597.4,18.6L600.6,18.2L603.6,18.8L604.8,19.4L605.9,20.6L607.4,23.8L607.9,24.9L607.3,25.4L606.5,26.5L605.9,27.5L604.4,29.1L603.2,30.8L603.3,33.3L603.6,35.8L604.4,38.3L605.2,41L604.9,42.8L604.3,45L603.6,46.8L601.3,50.6L600.9,51.5L601,52.8L602.4,57.2L602.6,58.6L603.5,62.9L604.3,66.4L605.1,69.2L605.2,69.9L605.2,74L605.2,78L605.2,82L605.2,86L605.2,90L605.2,94L605.2,98L605.2,102L605.2,105.9L605.2,109.9L605.2,113.8L605.2,117.8L605.2,121.7L605.2,125.7L605.2,129.6L605.2,133.5L605.2,137.4L605.2,141.3L605.2,145.2L605.2,149.1L605.2,153L605.2,156.8L605.2,160.7L605.2,164.6L605.2,168.4L605.2,172.3L605.2,176.1L605.2,179.9L605.2,183.8L605.2,187.6L605.2,191.4L605.2,195.2L605.2,203.6L605.2,212L605.2,220.4L605.2,228.7L605.2,228.7L605.1,228.8L605.1,228.8L605,228.8L601.1,228.8L597.3,228.8L593.4,228.8L589.5,228.8L589.5,230.9L589.5,233L589.5,235.1L589.5,237.2L582,233.2L574.5,229.3L566.9,225.3L559.4,221.4L551.9,217.4L544.4,213.4L536.9,209.4L529.3,205.4L521.8,201.4L514.3,197.5L506.8,193.5L499.2,189.4L491.7,185.4L484.2,181.4L476.6,177.3L469.1,173.3L463.9,170.5L458.3,173.2L454,175.4L448.1,178.2L441.5,181.8L436.4,184.6L436.1,184.6L435.9,184.5L430.6,179.8L426.5,176.1L424.6,175L416.8,173.1L409.1,171.2L400.9,169.3L399.4,166.2L397.7,162.8L395.4,158.6L394.1,156L393.6,155.6L387.3,153.5L380.7,151.5L376.8,152.7L376.2,152.6L375.1,151.9L373.9,150.8L373.4,149.3L371.8,147.4L370.4,142.8L370.3,139.3L369.9,138L366.5,132.9L363.4,128.3L361.3,125.2L360.9,123.8L361.1,122L362,120.5L365,118.7L367.7,116.6L368.1,115.3L368.3,111.5L367.4,110.3L366.7,108L366.1,104.9L366,102.9L367.2,99L368.6,94.9L367.7,90.3L367,81.1L367.5,73.8L367.1,71.1L366.9,70L366,66.6L364.8,63L364.3,61.7L362.8,58.9L360.4,55.3L359.1,53.1L360.8,51.9Z"/>
+<path class="mc" data-country="Liberia" d="M32.1,440.7L33,440L34.2,437.8L35.9,435.6L37.5,434.3L38.8,433L40.1,431.9L42,430.7L45,427.6L45.7,427.2L46.1,425.1L46.8,422.3L47.7,421.4L49.7,420.9L50.2,420.4L50.9,418.5L51.3,416.2L51.4,415.7L52.2,415.6L53.5,415.2L54.3,415.4L54.6,416L54.8,416.6L58.9,415.2L59.2,414.9L59.4,414.9L60,416.2L60.2,416.1L60.5,415.8L60.8,415.7L61.1,415.9L61.4,416.5L61.9,417L62.8,417.4L63.4,417.9L63.3,419.3L63.5,420.6L63.9,420.9L64.1,421.7L64.2,422.6L64.4,423.1L64.6,423.9L64.5,424.9L64.6,425.5L65.3,426.7L65.7,428.1L65.7,429.1L65.5,430.2L65,431.2L64.3,432.2L64.3,432.7L64.7,433L65.4,433L66,432.8L67.4,433.3L68.2,434L68.8,434.9L69.4,435.3L69.7,435.8L70.7,435.7L71.9,435.2L72.1,434.9L72.5,435.1L73.2,435.1L73.8,434.1L74.2,433L75.2,431.9L75.6,431.4L75.7,430.7L75.8,429.7L76.1,428.8L76.9,428.4L77.7,428.4L78.2,428.5L78.4,429.4L79,430L79.6,430.4L79.9,430.6L80.4,431.1L80.8,432.7L82.6,438.1L82.5,439.6L82.1,440.5L82.1,441.5L82,442.4L80.9,443.9L77.8,447.1L78,447.3L78.7,447.7L79.5,447.8L80.1,447.8L80.9,448.5L81.8,449.5L82.7,450L84,450.5L85.2,450.5L86.1,450.3L87.5,450.5L89,451.4L89.5,452.7L89.9,453.9L90.4,454.5L90.4,455.4L91.5,456.4L92.9,456.5L94.8,457.6L95.4,457.5L95.6,457.4L95.8,457.6L96.3,460.6L96.7,462.2L96.5,462.8L96.2,463.3L96.2,465.7L95.3,467.1L95.2,468.7L94.9,469.1L94,469.6L94,470.7L93.8,472.2L93.7,473.7L93.9,477.6L93.9,480.5L94.4,481.1L92.6,480.8L87.3,478.6L83.1,477.3L69.5,470L65.6,467L61.3,462.7L51.5,453.8L49.3,452.4L46.4,451.7L44.7,451L43.5,450.2L42.5,447.7L40.1,446.3L35.5,444.2Z"/>
+<path class="mc" data-country="Guinea-Bissau" d="M-49.6,353.9L-48.7,353.8L-46.6,354L-45,353.7L-43.8,353.2L-42.2,352.5L-40.7,352.2L-35.9,352.6L-31.8,351.7L-28.6,350.1L-25.8,348.7L-22.1,348.7L-18.1,348.7L-12.5,348.7L-8,348.8L-2.8,348.8L-2.8,350.1L-1.9,351.9L-2,353.3L-2.4,354.6L-2.8,355.1L-3.3,355.4L-4.7,355.4L-5.2,355.6L-6.2,356.2L-6.2,356.7L-5.5,357.3L-4.8,358.1L-4.1,358.7L-2.9,359.4L-2.8,360.3L-2.8,362.3L-2.8,363.8L-6.3,365L-8.9,365.2L-11.2,365.1L-12.1,365.5L-14.1,366.7L-16.5,367.4L-17.7,367.5L-18.3,367.9L-19.3,369.1L-21.9,374.5L-22.7,375.7L-23.4,376.6L-24.2,375.5L-23.6,373.4L-24.2,373.4L-25.5,375.1L-26.2,375.1L-26.1,373.1L-26.8,373.1L-27.7,373.2L-28.9,372.2L-29,371.4L-28.9,370.3L-28.2,369.6L-28.3,369.3L-29,369.2L-29.8,369.4L-30.2,369.1L-29.4,367.7L-26.7,366.5L-25.3,366.3L-23.8,366.1L-24.6,365L-26.3,364.6L-27.7,364.9L-28.4,365.7L-29.2,365.8L-30.6,364L-30.6,363.2L-30.1,362.1L-29.3,361.7L-26,361.7L-24.8,361.1L-24.3,361L-23.8,360.4L-24,360.1L-24.5,360.1L-25.7,360.8L-29.6,360.5L-30.8,360.9L-32.9,362.5L-35.6,363.4L-37.5,363L-36.9,360.9L-37.2,360.6L-37.8,360.3L-40.6,360.9L-42.7,360L-43.6,358.8L-43.4,357.3L-42.4,356.3L-42.3,355.8L-43.3,355.7L-45.3,356.3ZM-40.2,374.7L-41.5,374.9L-42,374.1L-42.2,373.8L-41.5,373.6L-41.2,373.6L-40.7,373L-40.1,372.6L-39.8,372.4L-39.5,372.5L-39.3,373.7L-39.6,374.3ZM-36.8,374.3L-37,374.7L-37.9,374.7L-37.6,374.2L-37.9,374.1L-37.6,372.7L-37.5,372.6L-37,373.1L-37,373.3ZM-34.1,372.2L-34.1,372.8L-34.8,372.7L-35,372.5L-34.6,371.3L-34,370.8L-33.3,370.9L-33.1,371.1L-33.2,371.5L-33.5,371.9ZM-31.4,367L-31.5,367.4L-32.4,367.1L-31.1,365.7L-30.3,365.5L-30.3,366.5L-31,366.8ZM-36.9,368.2L-37.6,368.7L-38.4,368.4L-38.8,368L-38.7,367.2L-37.9,366L-37.1,366.2ZM-38.2,361.5L-39.1,363.5L-40,363.3L-40.7,362.1L-40.8,361.6L-38.8,361.4Z"/>
+<path class="mc" data-country="Guinea" d="M51.4,415.7L50.2,415.6L49.6,415.8L48,417.7L47.1,418.4L46.3,418.3L45.5,418.2L45,418.3L44.6,418.1L44.8,417.6L45.2,417.1L45.9,415L47.9,412.9L48,412.5L47.1,411.3L46.3,409.6L46.3,407.9L46.2,406.6L44.4,406.2L44.1,406L44,405.6L44.5,404.4L45,403.4L45.1,402.9L45,402.5L43.9,401.4L42.3,399.3L40.7,397L39.4,395L38.3,394.1L37.3,392.8L36.9,392L35.8,391.7L32.7,391.7L29,391.7L25.8,391.7L25.6,392.9L22.2,393.6L20,392.7L17.7,393.2L16.5,393.8L16.2,395L15.6,396.3L15.1,396.8L14.9,397.4L14.6,398L14.2,398.6L13.6,399.8L12.5,401.6L11.3,402.7L9.3,403.3L8.7,405.2L8.3,405.9L7.5,406.4L6.6,406.8L5.9,406.6L5,406.4L4.1,406.8L3.9,406.3L4.5,404.8L4,404.1L2.5,402.5L2.3,401.8L1.8,400.9L-0.2,398.9L-2.2,399L-1.6,397.4L-1.7,395.2L-2.3,394L-2.1,392.8L-2.5,392.8L-3.1,393.7L-4.2,393.4L-6.3,392.1L-7.3,390.8L-7.5,389.8L-7.7,389.4L-8.3,389.6L-9.7,389.6L-13.7,387.6L-16.6,382.8L-16.7,381.7L-16.3,379.9L-16.3,379.4L-17.6,380.6L-17.9,379.8L-18.9,377.8L-19.2,376.7L-20.2,376.2L-21,376.1L-21.5,376.5L-22.3,378.8L-22.9,378.8L-23.5,378.3L-23.4,376.6L-22.7,375.7L-21.9,374.5L-19.3,369.1L-18.3,367.9L-17.7,367.5L-16.5,367.4L-14.1,366.7L-12.1,365.5L-11.2,365.1L-8.9,365.2L-6.3,365L-2.8,363.8L-2.8,362.3L-2.8,360.3L-2.9,359.4L-4.1,358.7L-4.8,358.1L-5.5,357.3L-6.2,356.7L-6.2,356.2L-5.2,355.6L-4.7,355.4L-3.3,355.4L-2.8,355.1L-2.4,354.6L-2,353.3L-1.9,351.9L-2.8,350.1L-2.8,348.8L2.3,348.9L2.8,349.1L5.1,349.3L6.5,349.3L7.4,349.4L7.8,349.7L7.7,350.3L7.4,351L7.7,351.7L8.5,351.9L8.9,351.7L9.3,351.4L9.8,351L10.4,351.2L11.9,352.4L13.2,352.6L14.7,353.2L16,353.6L17.2,353.5L18.1,354.1L19.8,354.3L22,353.6L23.7,353.2L26.1,353.1L27.4,353.4L31.1,352.7L32.9,352.9L34,353.1L33.6,353.5L33.1,354.5L32.6,355.6L32.2,356.4L32.4,356.9L33.6,357.9L35.3,359.4L36,359.6L36.8,359.2L38.1,358.1L39.1,356.9L40.1,356.3L41.2,356.3L42,357.2L43.2,359.1L44.1,360.8L44.3,360.9L44.7,361.2L45.2,361.2L45.7,360.8L46.1,360.6L46.6,359.8L48.5,357.4L49.9,356.7L50.5,356.5L51.5,356.2L53.2,356.8L55.7,357.7L58.7,358.9L59.7,359.1L60.3,358.9L61.2,357.3L62.3,356.7L63.9,355.9L65.2,355.6L65.9,355.5L66.2,355.1L66.3,354.4L66.2,353.7L65.3,352.5L65.3,352.1L65.8,351.9L66.8,351.7L68.2,351.9L69.6,352.4L70.9,353.1L71.5,354.1L72.3,356L72.8,357.9L74.4,360.9L74.4,362.7L74.3,364.8L75,365.3L75.7,365.4L76.1,365.7L76.8,367.4L77.5,367.9L78.3,368L79.9,369L80.8,369.4L81,369.8L80.9,370.2L80.5,370.7L80,371.1L79.1,371.9L78.3,372.8L76.8,375.1L76.8,375.5L77.1,375.8L77.7,375.8L78.4,375.7L79.7,374.9L80.9,375.2L82,375.8L82.3,376.4L82.4,377.3L82.2,378.4L82.1,379.6L82.5,381.7L83,383.9L83.6,384.6L87.1,386.5L87.4,387.2L87.6,388L87.4,389L87,389.6L86,390.5L85.1,391.3L84.8,392L84.9,393.5L84.9,396.8L85.1,399.6L85.9,400.7L86.8,401.2L87.8,401.1L88.9,400.9L88.8,402.6L88.5,404.5L89.8,405.1L90.4,405.7L90.7,406.2L88.7,407.3L88.2,407.9L87.9,409.4L88,410.9L90.6,412L91.6,413.2L92.1,414.5L92.2,416.9L92,417.5L91.3,417.5L90.5,416.7L90,416L89.3,416L87.9,415.8L86.5,415.6L84.6,415.6L83.9,415.8L83.5,416.2L83.4,416.9L83.2,419.4L83.8,419.9L85,420.6L85.8,420.8L86.5,420.7L87,421.1L87.1,422.2L86.7,422.9L86.1,423.7L85.2,425.5L85.4,426.2L85.4,427.2L84,429.9L83.6,430.4L81.7,429.9L80.5,429.7L79.6,430.4L79,430L78.4,429.4L78.2,428.5L77.7,428.4L76.9,428.4L76.1,428.8L75.8,429.7L75.7,430.7L75.6,431.4L75.2,431.9L74.2,433L73.8,434.1L73.2,435.1L72.5,435.1L72.1,434.9L71.9,435.2L70.7,435.7L69.7,435.8L69.4,435.3L68.8,434.9L68.2,434L67.4,433.3L66,432.8L65.4,433L64.7,433L64.3,432.7L64.3,432.2L65,431.2L65.5,430.2L65.7,429.1L65.7,428.1L65.3,426.7L64.6,425.5L64.5,424.9L64.6,423.9L64.4,423.1L64.2,422.6L64.1,421.7L63.9,420.9L63.5,420.6L63.3,419.3L63.4,417.9L62.8,417.4L61.9,417L61.4,416.5L61.1,415.9L60.8,415.7L60.5,415.8L60.2,416.1L60,416.2L59.4,414.9L59.2,414.9L58.9,415.2L54.8,416.6L54.6,416L54.3,415.4L53.5,415.2L52.2,415.6Z"/>
+<path class="mc" data-country="Ghana" d="M211.8,373.8L212.8,374.7L213,375.3L212.7,377.4L211.9,378.8L211.4,380.2L211.6,380.9L211.9,381.6L213.5,382.6L214.3,383.3L215.2,384.4L216.3,385.4L218.1,386.7L218.8,387L218.8,387.3L218.6,387.8L218.4,392.8L218.3,394.1L218.1,394.7L217.9,396.6L217.8,396.9L217.4,396.8L217.1,396.9L217,397.3L217.1,397.6L218.3,397.9L218,398.2L217.2,398.4L216.8,399L217,399.7L216.5,400.2L216.7,400.5L217,400.8L217.4,400.7L218.7,399.8L219.2,399.7L219.9,399.9L221.2,401.2L221.2,401.8L220.7,404L220.2,405.7L220.1,407.9L220.7,409.2L220.5,409.9L220,410.5L218.7,411.4L218.8,412L219.4,413.1L220.5,414.3L222.6,415.8L223.7,417.8L223.7,418.6L223,419.4L222.3,420.1L222.1,421.1L222.4,427.7L220.7,430.6L220.7,431.4L220.9,432.4L221.3,432.9L222.2,433.1L222.9,433.6L222.6,435.7L222.2,437.7L222.2,438.7L222,439.2L221.3,439.6L221.1,440.2L221.3,441L221.1,441.6L221.5,442.4L222.2,443.3L223.4,445.7L223.9,445.9L224.1,446.4L224,446.9L224.4,447.9L225.8,449L227.2,449.9L228.3,450L228.6,450.8L229.4,451.9L229.9,452.3L230.8,452.6L231.5,452.8L231.5,453.7L230.3,454.3L229.4,455.2L228.7,456.5L227.8,458.1L224.7,458.8L223.4,458.9L217,458.9L210.9,461.9L207.4,463L205.3,464.6L202.4,465.8L200.4,467.3L196.2,468L189.3,470.2L187.1,471.1L185,472.7L181.4,474.6L180.1,474.6L177.3,472.8L175.2,472L170.1,470.6L166.3,470.1L164.5,469.6L164,469.4L164.4,468.8L165.5,468.8L166.6,469L167.4,468.5L168.6,468.4L169,467.9L169.1,466.7L169.1,465.7L169.5,465.2L169.6,464L169,461.4L168.6,461.1L166.4,460.7L166.2,460.2L165.8,459.6L165.4,458.3L164.9,456.2L164.1,453.7L162.6,449.6L162.2,448.1L162,446.6L161.9,444.8L162.2,444.1L162.2,443.2L162.1,442.3L163.1,440.2L165.2,437.6L165.6,436.7L166,436L166,435.1L166.4,432.1L167.4,428.4L168,427L168.4,426.3L168.9,425.1L169.1,424.5L171,423.1L171.9,422.7L172,422.1L171.7,421.5L171.9,421.1L172.3,420.9L173,420.7L173.5,420.1L172.7,415.6L172.1,411.1L172,410.7L171.6,410.1L171.3,408.2L170.6,407.1L169.7,406.8L169.8,405.8L170.7,404.1L170.9,403L170.4,402.7L170.4,402L170.7,400.7L170.6,399.9L170.4,399L169.4,397.1L169.2,395.7L169.7,394.8L169.7,393.1L169.1,390.3L169.1,388.5L169.4,387.8L169.3,387.1L168.6,386.5L168.5,385.8L169.1,385.2L169,384.7L168.3,384.4L167.7,383.5L167.1,382.2L167.2,380L168.3,376L168.4,375.7L169.7,375.7L169.7,375.9L173.5,375.8L177.9,375.8L183.1,375.7L187.7,375.7L188,375.5L188.8,375.3L193.5,375.7L196.5,375.5L197.8,375.6L198.7,375.9L200.8,375.7L201.9,375.8L202.7,376.8L203,376.8L203.5,376.4L204.3,375.9L205.2,375.5L205.8,374.7L206.1,374.1L206.7,374.3L207.4,374.2L208,373.7L208.2,373Z"/>
+<path class="mc" data-country="Gambia" d="M-47.3,334.1L-43.3,333.9L-38.4,333.9L-33.2,334L-30.7,334.1L-29.4,331.8L-27,330.8L-24.4,330.4L-23.1,330.5L-21.7,330.9L-19,332.7L-17.4,333.2L-16,333.6L-15,334.5L-13.4,335.4L-12.1,335.6L-11.4,335.5L-10.2,335.1L-9.3,334.9L-6.7,334.8L-4.7,335.8L-4.3,336.9L-4.6,338.1L-7.2,338.7L-10.9,339.7L-13.9,339.2L-17.6,337.8L-19.7,336.9L-20.6,336.5L-21.9,335.9L-23.1,335.2L-24.2,334.8L-25.1,334.5L-25.7,334.9L-26,335.7L-26.6,336.6L-27.2,337.1L-30.3,337.4L-33.1,337.8L-34.5,338.1L-35.5,338.3L-35.8,341L-38.9,341L-42,340.9L-45.2,341L-48.6,341L-49.5,341.6L-50.4,342.5L-50.5,341.1L-51.4,338L-50.2,336.7L-48.9,335.8L-48.1,336.5L-47.8,337.8L-47.1,338.6L-44.9,339.2L-42.7,338.8L-41.3,339L-41.4,338.3L-40.9,337.3L-38.2,336.9L-35.4,336.7L-32.4,336.1L-30.1,336.1L-29.4,336L-29.6,335.7L-31.6,335.5L-36.1,336.1L-40.6,336.3L-44,338L-45.3,337.8L-46.7,336.1Z"/>
+<path class="mc" data-country="Eq. Guinea" d="M350.1,490.4L350.5,490.5L352.8,490.4L353.5,491.2L353.4,492.5L351,496.1L350.5,497.6L349.6,498.8L348.8,498.9L346,498.2L345.5,497.7L345.3,497.1L345.6,495.7L345.8,495.3L347.1,495L347.6,494.7L348.3,493.2L348.6,491.8L349.1,490.8ZM390.8,515.4L390.9,519.1L390.9,522.1L390.9,525.5L390.9,528.9L390.9,531.9L390.9,533.8L387.7,533.8L383.4,533.8L379.1,533.7L374.9,533.7L372.8,533.7L370.4,533.7L369.6,533.8L369.1,534.3L368.5,534.4L367.7,534L366.9,533.8L366.7,533.4L366.2,532.6L365.3,532.5L364.8,532.6L364.2,533L363.5,533.3L363.7,532.9L362.2,532L361.2,531.9L360.3,531.6L361.1,529.1L362,526.9L363.4,525.3L364.2,524.9L364.4,524.1L365.5,521.4L366.9,519.2L366.5,517L366.8,513.3L367.2,513.4L367.3,513.7L367.4,514.3L367.9,514.7L369.6,515.4L374.8,515.4L377.8,515.4L382.4,515.4L387.2,515.4Z"/>
+<path class="mc" data-country="Côte d'Ivoire" d="M164.4,468.8L164,469.4L161.9,469L162.4,468.5ZM87.4,389L87.8,389L89,388.6L90.2,387.8L91.2,386.2L92.5,384.8L94.1,384.9L94.6,384.6L95.1,384.6L95.7,385.5L96.4,386.2L96.9,386.2L97.2,387.5L100,388L101.3,388.4L102.3,389.3L102.6,389.3L103.1,389.1L103.4,388.8L103.5,388.5L103,387.6L103.3,386.8L103.7,386.2L104.5,386.1L105.5,385.9L106.8,385.9L107.7,386L108.1,385.3L107.8,383.4L107.8,382.4L108,381.5L108.4,381.1L109.8,382.2L111.1,382.7L112,382.7L112.3,382.5L111.9,381.2L112,380.9L112.3,380.7L112.9,380.6L114.5,380.1L114.7,380.1L115,382.1L114.9,382.7L115.2,384L115.7,385.2L115.6,385.7L115.3,386.5L114.9,387.2L114.9,387.4L115.5,387.9L116.8,388.4L118.1,388.5L118.8,387.8L119.6,387.2L120.1,386.7L120.3,386L121.1,385.4L123.5,384.7L125.6,384.6L126.1,384.8L127.1,385.9L128.3,386.6L130.2,386.5L131.6,386.9L132.8,387.8L133.6,389.6L134.4,390.9L134.8,392.7L136.2,393.7L137.3,394.2L138.7,395.5L140.2,396.2L141.8,396L142.5,396.7L143.7,397.2L144.8,397.3L145.8,395.7L147.2,395.1L150.7,393.9L152,393.3L153.4,392.9L156.6,392.8L159.7,393.2L161.2,393.5L162.2,393.3L163.3,394L164.3,395.6L165.1,396.1L165.9,396.6L166.6,397.8L167.3,399L167.7,399.6L168.6,400.8L169.4,400.8L170.2,400.3L170.6,399.9L170.7,400.7L170.4,402L170.4,402.7L170.9,403L170.7,404.1L169.8,405.8L169.7,406.8L170.6,407.1L171.3,408.2L171.6,410.1L172,410.7L172.1,411.1L172.7,415.6L173.5,420.1L173,420.7L172.3,420.9L171.9,421.1L171.7,421.5L172,422.1L171.9,422.7L171,423.1L169.1,424.5L168.9,425.1L168.4,426.3L168,427L167.4,428.4L166.4,432.1L166,435.1L166,436L165.6,436.7L165.2,437.6L163.1,440.2L162.1,442.3L162.2,443.2L162.2,444.1L161.9,444.8L162,446.6L162.2,448.1L162.6,449.6L164.1,453.7L164.9,456.2L165.4,458.3L165.8,459.6L166.2,460.2L166.4,460.7L168.6,461.1L169,461.4L169.6,464L169.5,465.2L169.1,465.7L169.1,466.7L169,467.9L168.6,468.4L167.4,468.5L166.6,469L165.5,468.8L165.4,468.5L164.7,468.4L163.1,467.6L163.4,465.4L162.6,465.3L162,465.6L160.9,468.3L160.3,468.8L152.1,467.4L150.3,466.2L148.2,466L144.4,466.1L141.4,466.4L140.5,467.1L148.2,466.7L149.1,466.8L149.5,467.2L139.7,468.1L135.9,468.7L134.8,468.5L134,467.6L129.9,467.5L129.1,467.8L128.6,468.5L130.2,468.3L132.7,468.3L133.4,468.8L125.5,469.4L120,470.7L117.7,471.6L110.1,474.6L105.4,476L104.1,476.6L102,478L99.3,478.9L96.3,480.7L94.4,481.1L93.9,480.5L93.9,477.6L93.7,473.7L93.8,472.2L94,470.7L94,469.6L94.9,469.1L95.2,468.7L95.3,467.1L96.2,465.7L96.2,463.3L96.5,462.8L96.7,462.2L96.3,460.6L95.8,457.6L95.6,457.4L95.4,457.5L94.8,457.6L92.9,456.5L91.5,456.4L90.4,455.4L90.4,454.5L89.9,453.9L89.5,452.7L89,451.4L87.5,450.5L86.1,450.3L85.2,450.5L84,450.5L82.7,450L81.8,449.5L80.9,448.5L80.1,447.8L79.5,447.8L78.7,447.7L78,447.3L77.8,447.1L80.9,443.9L82,442.4L82.1,441.5L82.1,440.5L82.5,439.6L82.6,438.1L80.8,432.7L80.4,431.1L79.9,430.6L79.6,430.4L80.5,429.7L81.7,429.9L83.6,430.4L84,429.9L85.4,427.2L85.4,426.2L85.2,425.5L86.1,423.7L86.7,422.9L87.1,422.2L87,421.1L86.5,420.7L85.8,420.8L85,420.6L83.8,419.9L83.2,419.4L83.4,416.9L83.5,416.2L83.9,415.8L84.6,415.6L86.5,415.6L87.9,415.8L89.3,416L90,416L90.5,416.7L91.3,417.5L92,417.5L92.2,416.9L92.1,414.5L91.6,413.2L90.6,412L88,410.9L87.9,409.4L88.2,407.9L88.7,407.3L90.7,406.2L90.4,405.7L89.8,405.1L88.5,404.5L88.8,402.6L88.9,400.9L87.8,401.1L86.8,401.2L85.9,400.7L85.1,399.6L84.9,396.8L84.9,393.5L84.8,392L85.1,391.3L86,390.5L87,389.6Z"/>
+<path class="mc" data-country="Chad" d="M589.5,237.2L589.5,244.6L589.5,252L589.5,259.4L589.5,266.7L589.5,274.1L589.5,281.4L589.5,288.7L589.5,296L589.5,298.4L589.4,299.4L589.3,299.5L589,299.7L585.3,299L583.6,299L581.4,299.5L578,299.8L575.8,299.7L574.3,300.9L573.1,302.5L573.7,306.1L573.5,307.3L573.1,308.5L572,309.6L571,310.4L570.4,311.2L569.6,312.8L569.1,313.5L569.1,314.6L569,315.7L568.3,316.2L566.8,316.6L565.7,317.1L565,317.9L564.4,318.5L564.7,319.2L565.1,320.2L565.3,321.8L565.5,322.8L566.3,323.5L566.7,324.1L566.9,324.8L566.4,325.3L564.5,326.5L563.8,326.9L562.9,327.5L562.5,327.7L561.2,328.8L560.4,329.8L560.1,330.6L560.1,331.7L560.8,333.4L561.6,334.8L561.9,335.9L562.1,337.1L562,338.2L561.6,339.2L560.9,340.1L558.3,341.7L557,343.5L556,345.7L555.7,346.9L556,347.7L556.5,348.4L557.3,348.7L558.5,348.8L560.3,348.4L562.1,348.2L563.9,349L565,350.8L564.6,352.2L565.2,354.6L565.9,357.5L565.9,358.5L566.1,358.9L567.3,359.1L567.6,359.8L567.2,364.9L567.7,366.4L568.5,367.4L569.4,367.9L570.3,368.6L570.7,369.1L571.7,369.2L572.9,370.1L573.2,371.4L573.2,372.6L572.5,375.2L571.9,376.9L571.3,376.8L569.9,376.4L568.2,376L566.2,375.7L564.2,376.4L562.1,377.3L561.4,378L560.9,378.4L560,378.4L559.1,378.5L558.6,379.1L557.9,379.9L554.8,381.4L554.2,381.9L553.8,382.4L553.8,383L554.1,384.2L554.1,385.8L553.4,387L552.7,387.8L551.8,388.1L551,388.3L550.5,388.8L549,391.6L548.3,392.1L546.9,392L542.8,396.2L542.4,397.4L541,399.1L539.2,401.1L537.5,402L537.4,402.4L536.9,402.7L535.9,403.2L532.4,405.5L528.1,405.4L526.3,406.3L524.5,406.8L521.8,407.2L521,407.1L517.6,407.3L513.6,407.3L512.1,407.6L510.6,408.5L509.5,409.3L509.4,409.5L509.5,409.9L509.5,410.1L512.3,412.1L513,413L512.3,413.9L512,414L511.9,414.1L511.5,414.8L509.8,417L507.3,419.6L506.1,420.3L505.5,420.7L504.9,422.5L504.5,422.7L502.8,422.9L499.4,423.1L494.7,423.6L491.8,423.8L490.1,423.7L487.7,424.8L486.8,425.1L486.2,425.3L483.8,426.4L481.7,428.1L481,428.5L478.2,429.2L477,430.4L476.5,430.5L474.7,428.9L473.4,427.5L472.8,426L472.7,425.6L472.4,425.6L471.4,426.3L470.5,427L470.1,428.4L467.2,429.4L464.6,430.2L463.5,431.2L461.8,431.7L459.5,431.5L457.7,431.1L456,431L456.8,429.7L457.2,428.7L457.2,427.6L457.1,426.8L456.1,426.4L455.4,425.8L454,422.1L452.4,418.3L450.3,414.6L448,412.2L446.3,410.7L445.8,410.5L444.9,410.1L444.3,409.7L441.2,407.1L438,404.3L437.2,403L435.6,401.1L433.8,399.1L432.9,398.2L432.4,396.5L433.7,395L435,393.2L436.6,391.9L438.7,391.9L442.1,392.4L445.9,392.6L449.6,392.2L450.6,391.9L451.5,391.9L453.5,392.3L457,392.2L458.8,391.5L456.8,390.2L454.7,388.1L452.8,385.9L451.6,383.9L450.6,381.2L449.5,378L448.9,373.8L449,371.4L449.4,369.7L450.4,367L449.7,365.3L449.8,364L449.8,362.1L449.4,361.1L448.1,357.9L447.8,357.5L446.6,355.3L446.1,351.5L444.7,349.1L442.5,347.9L441.3,346.4L440.9,343.9L440,343.2L436.6,342.3L433.8,342.3L431.7,339.4L429.1,335.6L426.6,332.1L425,325.2L424.1,321.2L425.1,320L427.2,317.2L429.8,311.7L435.6,303.3L438.6,298.9L444.5,292.4L451.8,284.5L455.9,280L456.6,271.7L457.3,263L457.9,256.4L458.5,248.6L459,242L459.4,237.2L460,230.4L460.5,229.1L463.4,223.7L463.6,223L463.1,222.1L459,217.5L457.7,216.5L457,214.1L458,212.8L453.1,205.1L451.9,204.1L451.4,203.2L451.3,201.8L451.2,196.4L449.9,188L448.1,178.2L454,175.4L458.3,173.2L463.9,170.5L469.1,173.3L476.6,177.3L484.2,181.4L491.7,185.4L499.2,189.4L506.8,193.5L514.3,197.5L521.8,201.4L529.3,205.4L536.9,209.4L544.4,213.4L551.9,217.4L559.4,221.4L566.9,225.3L574.5,229.3L582,233.2Z"/>
+<path class="mc" data-country="Central African Rep." d="M592.2,412.9L592.9,413.1L593.3,413.8L592.7,416.1L593.1,417.5L594.4,418.8L595.7,419.3L597,419.6L601.4,420.4L603.2,421.2L605.7,424L608.7,426.5L609.5,427.8L609.3,429L608.4,430.4L608.5,431L609.9,432.5L611.5,434L614.4,435.6L619.5,438.2L621.8,440L622.6,441.3L623.9,442.7L625.7,444L626.9,445L626.1,447.9L626.4,448.8L626.8,449.6L627.8,450.7L628.3,452.2L629.3,454L630.6,454.8L632.6,455.1L633.8,455.9L636,457.4L638.3,458.6L639.2,459.4L639.8,460.2L640.3,461.1L640.6,462L640.6,463.9L641,466.3L642.2,467.9L643.3,469.1L638.7,467.7L638.1,467.7L637.3,467.9L634.9,469.7L634.2,469.9L633.3,469.7L631.2,469.5L624,468.2L618.4,466.8L616.7,466.4L613.8,465.9L611.8,466.8L610,469.9L609.5,470.5L606.6,471.4L605.2,471.1L601.9,471.9L596.7,470.7L594.9,471L593.4,471.6L589.7,472.9L587.5,473.7L584.9,474.5L582.4,475.5L580.7,476.2L579,476.2L577.6,475.5L576,475L574,474.9L572,475.2L570.3,476.4L569.6,477.3L568.1,479.6L566.4,483.3L565.7,484.1L565.5,484.2L565.1,484.5L557,482.6L553.5,482.2L551.2,482.7L548.2,481.7L546.9,481.5L546.3,481.8L544.7,481.4L542,480.1L539.5,479.6L537.2,479.7L535.8,479.3L534.6,478.1L533.2,475.8L530.6,473.5L527.1,471.7L524.9,470.3L524,469.4L522.1,468.9L519.2,468.8L516.4,469.7L512.4,472.6L508.6,478.4L506.6,480.6L504.9,481.2L504.5,482.6L505.4,484.8L505.5,487.3L505,491.7L505.2,494.8L504.3,494.3L503.4,492.8L503,492.5L500.6,493.2L499.3,493.8L498.6,494.4L498.1,494.5L497.3,493.7L496.8,493.5L495.7,493.7L494.8,493.6L494.2,493.6L493.7,493.6L492.6,493.2L488.3,491.9L487.6,491.5L486.8,491.6L484.6,492.6L483.4,492.9L479.9,493.6L476.2,493.9L474.8,493.9L473.8,494.4L473.1,495.1L472.7,496.5L472,499.1L471.7,499.7L471.7,500.7L471.5,502.4L471.4,504L471.5,505L470.5,507L469.2,509.5L468.1,511.7L467.1,513.8L466.3,512.3L465.9,510.6L465.7,508.6L465.8,508.1L465.5,507.5L465.5,507.4L465.1,505.9L465.5,504.9L465.2,503.8L464.3,502.7L463.5,501.9L463.1,501.2L462.7,500.8L461.8,500.7L460.6,500.3L459.1,498.7L457.6,497.2L455.7,495.1L454.1,493.4L452.3,491.3L450.5,489.3L449.4,487.4L449,486.4L449.5,486.2L450.3,486.2L450.6,486L450.6,485.5L449.8,484L449.5,482.1L448.8,481L446.8,479.2L444.9,477.8L444.2,477.1L443.9,476.1L443.2,469.8L442.8,468L442.3,467.2L441.8,466.9L441.6,466.4L441.7,465.3L442,464.3L441.9,463.9L442.5,463L442.5,457.2L442.2,456.9L441.9,456.4L441.3,456.4L440.7,456.4L440,455.5L439.5,454.5L439.7,453.7L440.2,453.1L440.8,452.5L441.6,452L443.8,451.1L444.4,450.6L444.8,450.1L445,449.3L446.3,446.3L448.2,443.3L449,442.7L449.8,440.7L451,438.2L451.4,437.1L451.8,436L452.3,435.1L454.4,433.6L456,431L457.7,431.1L459.5,431.5L461.8,431.7L463.5,431.2L464.6,430.2L467.2,429.4L470.1,428.4L470.5,427L471.4,426.3L472.4,425.6L472.7,425.6L472.8,426L473.4,427.5L474.7,428.9L476.5,430.5L477,430.4L478.2,429.2L481,428.5L481.7,428.1L483.8,426.4L486.2,425.3L486.8,425.1L487.7,424.8L490.1,423.7L491.8,423.8L494.7,423.6L499.4,423.1L502.8,422.9L504.5,422.7L504.9,422.5L505.5,420.7L506.1,420.3L507.3,419.6L509.8,417L511.5,414.8L511.9,414.1L512,414L512.3,413.9L513,413L512.3,412.1L509.5,410.1L509.5,409.9L509.4,409.5L509.5,409.3L510.6,408.5L512.1,407.6L513.6,407.3L517.6,407.3L521,407.1L521.8,407.2L524.5,406.8L526.3,406.3L528.1,405.4L532.4,405.5L535.9,403.2L536.9,402.7L537.4,402.4L537.5,402L539.2,401.1L541,399.1L542.4,397.4L542.8,396.2L546.9,392L548.3,392.1L549,391.6L550.5,388.8L551,388.3L551.8,388.1L552.7,387.8L553.4,387L554.1,385.8L554.1,384.2L553.8,383L553.8,382.4L554.2,381.9L554.8,381.4L557.9,379.9L558.6,379.1L559.1,378.5L560,378.4L560.9,378.4L561.4,378L562.1,377.3L564.2,376.4L566.2,375.7L568.2,376L569.9,376.4L571.3,376.8L571.9,376.9L573,378.9L573.5,379.6L578.1,384.3L579,385.4L581.3,388.8L582.7,391.1L584.3,394.4L584.5,396.2L584.2,397.8L583.9,402.1L583.5,403.4L581.5,405.7L581.4,406.8L581.8,407.6L582.4,408L582.8,408.4L582.6,410.5L583.3,411.3L584.8,411.8L588.6,412.1L590.6,412.4Z"/>
+<path class="mc" data-country="Cameroon" d="M347.3,474.7L347.7,473.5L348.6,472L349.7,470.1L351.1,467.7L352,463.5L352.6,460.9L353.2,458.5L354.2,456.4L355.2,454.9L358,452.1L360.1,450L361.2,449.2L362,448.5L363.3,447.6L364.6,446.7L365.6,444.8L366.5,443L367.1,442.7L368,442.4L370.6,440.5L372.2,439.3L372.6,439.9L372.9,440.6L373.2,441L374.6,441.2L376.4,441.2L377.5,441L378.1,440.4L378.7,438.7L379,438.3L379.5,438.3L381.5,439.4L383.2,441.1L384.9,442.8L385.8,443.4L386.2,444L386.9,447.1L387.3,447.8L388.1,448.2L389.4,448L390.7,447.4L392,446.6L393.2,445.6L394,444.7L394.3,444L394.5,441.6L394.8,441L396,440L398,438.4L399.2,437.4L399.1,437.1L398.4,436.1L397.7,434.9L398.4,433.8L399.1,432.9L401.6,429.9L401.6,428.9L401.8,427.7L403.8,424.3L405,419.8L405,418.9L406.2,416.7L407.7,414L410.5,413.5L411.6,412.8L412.8,411.6L413.6,410.4L414,409.3L414.3,407.2L414.8,404.8L415.1,402.7L416,400.7L417.4,399.8L419.8,398.9L420.2,398.6L420.5,397.3L420.8,394.6L420.9,392.9L421,392.2L421.3,391L423.6,388.9L424.6,385.5L425.5,381.9L428.1,377.7L431.1,373.4L432.5,372.2L433.7,371.7L435,371.7L436,371.3L439.2,369.2L440.6,368.5L441.6,367.7L441.8,367.1L441.9,366.2L441.6,364L442.1,362.3L442.5,359.8L442.6,357.9L442.5,357.2L442,356.2L441.9,356L441,354.8L439.3,354.1L437,353.9L435.9,353.4L435.7,352.4L435.6,351.8L435.5,351.2L435.3,349.8L433.8,342.3L436.6,342.3L440,343.2L440.9,343.9L441.3,346.4L442.5,347.9L444.7,349.1L446.1,351.5L446.6,355.3L447.8,357.5L448.1,357.9L449.4,361.1L449.8,362.1L449.8,364L449.7,365.3L450.4,367L449.4,369.7L449,371.4L448.9,373.8L449.5,378L450.6,381.2L451.6,383.9L452.8,385.9L454.7,388.1L456.8,390.2L458.8,391.5L457,392.2L453.5,392.3L451.5,391.9L450.6,391.9L449.6,392.2L445.9,392.6L442.1,392.4L438.7,391.9L436.6,391.9L435,393.2L433.7,395L432.4,396.5L432.9,398.2L433.8,399.1L435.6,401.1L437.2,403L438,404.3L441.2,407.1L444.3,409.7L444.9,410.1L445.8,410.5L446.3,410.7L448,412.2L450.3,414.6L452.4,418.3L454,422.1L455.4,425.8L456.1,426.4L457.1,426.8L457.2,427.6L457.2,428.7L456.8,429.7L456,431L454.4,433.6L452.3,435.1L451.8,436L451.4,437.1L451,438.2L449.8,440.7L449,442.7L448.2,443.3L446.3,446.3L445,449.3L444.8,450.1L444.4,450.6L443.8,451.1L441.6,452L440.8,452.5L440.2,453.1L439.7,453.7L439.5,454.5L440,455.5L440.7,456.4L441.3,456.4L441.9,456.4L442.2,456.9L442.5,457.2L442.5,463L441.9,463.9L442,464.3L441.7,465.3L441.6,466.4L441.8,466.9L442.3,467.2L442.8,468L443.2,469.8L443.9,476.1L444.2,477.1L444.9,477.8L446.8,479.2L448.8,481L449.5,482.1L449.8,484L450.6,485.5L450.6,486L450.3,486.2L449.5,486.2L449,486.4L449.4,487.4L450.5,489.3L452.3,491.3L454.1,493.4L455.7,495.1L457.6,497.2L459.1,498.7L460.6,500.3L461.8,500.7L462.7,500.8L463.1,501.2L463.5,501.9L464.3,502.7L465.2,503.8L465.5,504.9L465.1,505.9L465.5,507.4L465.5,507.5L465.8,508.1L465.7,508.6L465.9,510.6L466.3,512.3L467.1,513.8L467.1,513.9L467,514.8L466,515.4L465.4,516.4L465.3,517.7L465.5,519.3L466.3,521.3L466.3,522.4L466.1,522.6L465.6,522.9L465.1,523.2L463.8,521.8L462.3,520.9L460.1,519.4L457.9,518.8L455,518.7L453.8,518.9L452.9,518.4L451.7,517.7L451,517.5L450.1,518L449.4,518.1L448.6,517.8L446.9,517.9L446.8,517L446.5,516.8L444.7,516.9L444.2,516.1L443.9,516.2L443.3,516L441.9,514.9L440.4,515.6L437.3,515.5L433.3,515.6L429.2,515.6L425.5,515.5L421.7,515.5L421.3,514.5L420.5,514L419.1,514L415,514.2L411.8,514L410.8,513.9L409.7,513.6L407,513.4L403.7,513.6L403,513.6L400.4,513.6L394.4,513.3L391.1,513.4L391.2,514L391,514.4L390.8,515.4L387.2,515.4L382.4,515.4L377.8,515.4L374.8,515.4L369.6,515.4L367.9,514.7L367.4,514.3L367.3,513.7L367.2,513.4L366.8,513.3L367.2,509.6L367.8,506.5L368.1,503.6L369.1,501.1L368.6,498.6L368,497.5L364.8,493.9L366.3,492.5L364.3,492.7L363.9,491.4L363,489.8L363.5,489.5L364.1,488.6L365.9,488.9L365.8,488.5L364.3,487.1L364.4,486.5L365.1,485.7L364.7,485.4L363.7,486.2L362.9,486.2L362.3,485.6L361.8,485.6L362.1,486.6L361.5,487.5L360.9,487.8L359.9,487.8L359.1,487.6L358.9,487L358.2,486.6L356,486L354.3,485.1L353.9,483L353.2,482L352.9,481L352.7,479.8L353,477.9L352.5,477.6L352,477.5L351.2,477.6L350.5,477.5L349.6,476.4L348.9,476L349.3,477.9L348.8,478.5L347.5,478.3L347,477.6L346.9,477.1L347.5,474.8Z"/>
+<path class="mc mc--active" data-country="Burkina Faso" d="M227,375.7L223,375.9L221.5,376.4L220.6,376.4L220.6,376L220.5,375.8L215.4,374.5L211.8,373.8L208.2,373L208,373.7L207.4,374.2L206.7,374.3L206.1,374.1L205.8,374.7L205.2,375.5L204.3,375.9L203.5,376.4L203,376.8L202.7,376.8L201.9,375.8L200.8,375.7L198.7,375.9L197.8,375.6L196.5,375.5L193.5,375.7L188.8,375.3L188,375.5L187.7,375.7L183.1,375.7L177.9,375.8L173.5,375.8L169.7,375.9L169.7,375.7L168.4,375.7L168.3,376L167.2,380L167.1,382.2L167.7,383.5L168.3,384.4L169,384.7L169.1,385.2L168.5,385.8L168.6,386.5L169.3,387.1L169.4,387.8L169.1,388.5L169.1,390.3L169.7,393.1L169.7,394.8L169.2,395.7L169.4,397.1L170.4,399L170.6,399.9L170.2,400.3L169.4,400.8L168.6,400.8L167.7,399.6L167.3,399L166.6,397.8L165.9,396.6L165.1,396.1L164.3,395.6L163.3,394L162.2,393.3L161.2,393.5L159.7,393.2L156.6,392.8L153.4,392.9L152,393.3L150.7,393.9L147.2,395.1L145.8,395.7L144.8,397.3L143.7,397.2L142.5,396.7L141.8,396L140.2,396.2L138.7,395.5L137.3,394.2L136.2,393.7L134.8,392.7L134.4,390.9L133.6,389.6L132.8,387.8L131.6,386.9L130.2,386.5L128.3,386.6L127.1,385.9L126.1,384.8L126.4,383.9L126.8,382.6L126.8,381.3L127.2,379.3L127,376.7L126.6,375L127.7,374.2L128.9,373.6L129.6,372.3L130.4,369.6L130.7,367.3L130.5,366.4L130.1,365.7L129.8,364.7L129.6,363.5L129.8,362.4L130.7,361.4L131.9,360.5L132.7,360.1L134.8,359.7L137.5,359.1L139.1,358.4L140.2,357.7L140.8,357.1L141.5,356L142.5,355.1L143.3,354.2L143.4,351.7L143.4,350.3L142.9,349.5L142.5,348.8L146.5,346.9L146.5,345.5L146,343.9L145.2,342.7L144.9,341.6L146,340.3L147,339.4L147.7,338.6L149.2,337.4L150.9,337L152.3,337.5L156.7,340.4L157.5,340.6L158.4,340.4L159.5,339.6L161,339L161.6,337.1L161.5,334.2L161.8,332.9L162.6,332.6L165.1,333.2L165.8,333.2L166.5,333L167.1,332.5L167.1,331.6L166.9,330.8L167.7,328.2L169.3,326.2L172.3,323.7L173.2,323.2L174.3,322.9L179.7,324.6L180.6,324.2L181.9,320L183.3,319.6L185.1,319.5L186.3,319.1L186.8,318.8L189.4,317.2L194,315L196.4,314.1L196.9,313.7L198.6,312.2L200.9,310.4L202.4,310L204.4,309.9L205.7,310.2L206.1,310.7L206.5,311L209.2,310.2L213,311.4L216.3,312.6L216.1,313.3L216.1,314.7L215.8,316.8L215.5,319.3L216.8,321L218.4,322.7L218.9,323.4L218.4,325.1L218.7,326.1L219.6,327.8L221.1,330L222.6,332.2L223.7,332.5L224.6,332.6L225.2,333L226.1,333.4L227,333.7L227.7,334.1L228.2,334.6L228.9,336L230.6,336.9L231.7,337.8L231.3,338.2L229.8,338L228.4,337.6L228.2,338.3L228.2,340.8L228.4,342.9L228.7,343.1L230.1,343.5L233.4,346.2L236.4,348.7L237.4,349.4L239.1,349.6L241,349.8L241.8,349.5L243.6,348.2L244.6,348.1L245.5,348.1L245.9,348.3L246.8,349.4L247.6,351L247.9,352.1L247.8,352.7L247.5,353L246,353.3L245.4,353.5L245.2,353.9L245.4,354.6L245.7,355.1L247.3,357.4L249.7,360.5L250.4,361.3L250,362.2L248.8,364.6L247.9,365.6L244,368.9L242,368.5L238,369.2L237.4,368.4L236.5,368.4L235.3,368.5L234.8,368.8L234.7,369.1L234.3,369.6L233.5,370.9L233,371.2L232.2,371.5L231.4,371.4L230.9,371.6L230.9,372.3L230.7,372.9L230.1,373.1L229.9,373.8L229.9,374.4L229.6,374.7L228.8,374.6L228.3,374.4L227.9,375.2L227.4,375.7Z"/>
+<path class="mc mc--active" data-country="Benin" d="M238.4,451.6L238.2,451.1L240.8,450.4L240.3,448.3L238.6,445.9L238,445.4L237.7,444.2L238.1,443.4L237.8,442.9L237.7,441.2L236.9,439.4L238.4,439.3L238.4,433.4L238.4,427.8L238.4,422.9L238.4,419.1L238.1,414.5L238.1,411.2L238,406.7L237.5,405.4L235.2,403L234.6,401.8L234.6,400.2L234.1,398.5L234,395.6L234,392.2L233.8,391.7L231.3,390L227.9,387.8L225.3,386L225.1,385.9L224.9,385.4L225.2,380.3L225.8,379.6L226.6,377.5L227,375.7L227.4,375.7L227.9,375.2L228.3,374.4L228.8,374.6L229.6,374.7L229.9,374.4L229.9,373.8L230.1,373.1L230.7,372.9L230.9,372.3L230.9,371.6L231.4,371.4L232.2,371.5L233,371.2L233.5,370.9L234.3,369.6L234.7,369.1L234.8,368.8L235.3,368.5L236.5,368.4L237.4,368.4L238,369.2L242,368.5L244,368.9L247.9,365.6L248.8,364.6L250,362.2L250.4,361.3L250.8,359.6L250,356.6L250.1,356L251.6,355.4L253.7,354.9L254.5,354.8L255,354.6L255.7,353.9L257,353.4L257.6,353.6L258.1,353.7L262.3,357.7L264.2,359.7L264.7,360.8L265.7,361.5L267.1,362L268.4,363L269.3,364.5L268.7,365.5L267.7,367.6L267.6,369.3L270,372.8L270.3,373.2L270.9,373.7L271.3,374.4L271.5,376.1L271.7,378L271.9,379.3L273,381.2L273.1,381.9L272.3,384.7L272.1,384.9L271.9,385L270.7,384.8L270.1,385.1L269.5,386L269.1,387L269.1,387.3L270.1,389.1L269.5,391.5L268.8,393.1L267.5,394L266.3,394.2L265.6,394.6L265.1,395.2L265.2,396.9L263.5,398.5L262.6,399.7L262.2,400.4L262.3,402.4L261.8,404.6L260.7,406.2L258.4,406.6L256.4,406.8L255.8,411L255.8,413.7L255.7,416.4L255.3,417.5L255.5,419.1L255.3,422.6L255.1,425.4L255.4,426.2L255.6,427.8L255.6,429.5L256.1,430.7L256.6,431.7L256.6,432.2L256.3,432.6L256.1,433L256.1,437L256.2,438.2L256.1,439L255.6,439.6L255.8,441.6L256.1,442.9L256.4,443.8L256.1,444.6L255.8,445.7L255.4,448.3L255.4,449.2L248.8,449.9L241.5,451Z"/>
+<path class="mc mc--active" data-country="Algeria" d="M347.6,-75.6L347.9,-74.6L348,-73.6L346.5,-72.7L345.5,-72.2L344.3,-69.6L342.2,-67.9L341.8,-67.4L341.8,-67L343.3,-66.2L343.8,-65.5L344,-64.5L343.4,-61L343,-58.3L342.4,-54.8L342.4,-53.5L343,-51.9L343.5,-50.6L343.7,-49.2L343.5,-45.8L344.2,-43.8L344.7,-41.9L343.4,-39.7L342.9,-37.6L342.5,-34.7L342.4,-32.9L341.5,-31.2L340.5,-29.7L339.2,-28.7L337.8,-27.9L336,-26.7L334.6,-23.8L331.5,-21.3L330.9,-20.5L330.6,-18.5L330.7,-15.8L331.2,-13.6L332.7,-10.4L334,-6.9L334.3,-5.1L334.8,-4.5L336.6,-3.4L339.7,-1.8L340.3,-1.2L341.8,1.2L343.3,5.5L343.8,8.4L346.6,10.7L349.2,12.7L351.8,14.6L354.6,16.6L354.9,17.2L355.9,21.3L356.8,25.5L357.8,30.1L358.7,34.6L359.9,40L360.6,43L361.5,46.7L362.4,51L360.8,51.9L359.1,53.1L360.4,55.3L362.8,58.9L364.3,61.7L364.8,63L366,66.6L366.9,70L367.1,71.1L367.5,73.8L367,81.1L367.7,90.3L368.6,94.9L367.2,99L366,102.9L366.1,104.9L366.7,108L367.4,110.3L368.3,111.5L368.1,115.3L367.7,116.6L365,118.7L362,120.5L361.1,122L360.9,123.8L361.3,125.2L363.4,128.3L366.5,132.9L369.9,138L370.3,139.3L370.4,142.8L371.8,147.4L373.4,149.3L373.9,150.8L375.1,151.9L376.2,152.6L376.8,152.7L380.7,151.5L387.3,153.5L393.6,155.6L394.1,156L395.4,158.6L397.7,162.8L399.4,166.2L400.9,169.3L392.7,174.5L384.6,179.7L376.4,184.9L368.3,190.1L360.2,195.3L352.1,200.4L343.9,205.6L335.8,210.7L330.4,214.1L327,217.1L322.7,220.9L318.6,224.6L315.4,227.6L311.2,231.3L309.1,233.2L304.6,237.5L303.2,238.2L297,239.5L291.4,240.6L286.2,241.6L282.7,242.4L279.3,243L274.3,244L270.8,244.7L266.9,245.5L266.3,245.6L265.6,245.6L265.1,245.6L264,245.2L262.7,244.2L261.9,243.7L261.6,242.9L262.2,241.9L262.8,241L263,240.2L263.5,239.7L264,239.2L264,238.6L263.6,237.6L263.2,236.1L263.2,233.5L263.2,232.6L263.2,232.3L262,231.3L259.9,230.2L257.9,229.5L257,229.3L254.8,228.9L251.8,228.2L250.7,227.7L248.7,225.3L247.7,224.6L243.2,224.2L241.7,223.8L240.4,223.2L239.4,222.4L238.7,221.1L238.6,220L238.2,219.5L233.2,216.8L231.9,215.9L231.2,215.1L231.2,213.8L231.3,212.3L231.1,211L230.9,210.3L228.6,208.7L223.4,205L218.3,201.4L213.1,197.8L208,194.2L202.8,190.6L197.7,186.9L192.6,183.3L187.4,179.6L182.3,176L177.1,172.3L172,168.7L166.9,165L161.7,161.3L156.6,157.6L151.4,153.9L146.3,150.2L141.9,147.1L137.1,143.8L133.6,141.4L130,139L126.2,136.4L123.7,134.8L120.8,132.8L117.9,130.9L114.9,129L111.9,127L109,125.1L106,123.2L103.1,121.2L100.1,119.3L97.2,117.4L94.2,115.4L91.3,113.5L88.3,111.5L85.3,109.6L82.4,107.6L79.5,105.7L76.5,103.7L76.5,100.1L76.5,97.2L76.5,92.8L76.5,89.1L76.5,85.3L76.5,82.7L76.5,80L76.6,78.8L76.9,78.2L78.4,77.4L80.9,75.3L81.9,74.5L83.1,73.6L87.3,70.8L88.1,70.1L92.2,66.9L93.1,66.4L95.3,66.1L96.2,65.6L97.4,64.3L99.3,62.8L100.4,62.1L100.7,62L101.5,61.9L105.2,62.4L106.8,62.7L108.6,63L109.3,62.8L109.8,62.3L110.5,61.3L110.6,60.1L110.7,59.1L110.8,58.6L111.1,58.4L111.9,58.5L113.1,58.6L115.3,58.6L116,58.4L118.6,58.2L122.2,57.5L125,56.6L127.3,55.9L129.7,54.1L131.5,52.1L133.4,49.2L134.8,46.7L137.8,45.1L140.3,44.1L141.7,43.8L145,42.4L147.7,40.4L150.3,38.5L152.2,38.2L154.7,37.9L155.3,37.6L155.9,36.9L156,35.7L155.2,34.9L154.3,34.4L153.7,34L153,33.9L152.7,33.3L152.9,32.2L153,31.2L153.4,30.3L153.3,28.9L152.6,27.5L152.4,26.5L152.5,25.5L152.8,24.7L153.7,24.2L154.8,24L156.3,24.3L158.9,23.9L165.5,21.6L165.9,20.8L166.4,19.2L166.8,17.7L167.6,17.2L167.9,17.1L170.1,16.7L173.3,16.2L174.4,16.1L177.9,16.2L180.3,16.4L184.4,16.6L187.2,16.7L189.7,16.8L192.8,16.9L193.6,16.5L193.6,15.4L193.1,13.5L193.4,12.2L194.6,11.1L196.2,9.8L195.4,8.2L194.2,7.2L192.5,5.9L191.6,5.4L190.1,3.9L189.2,2.2L188.5,-1.5L187.4,-3.5L186.5,-6.1L187.2,-10.8L186.1,-13.6L185.9,-14.8L185.9,-16.3L186.3,-18.8L186.1,-22.3L184.7,-26L185.4,-27.2L185.7,-27.8L185.5,-28.4L184.4,-29.6L183.8,-30.5L184.1,-31.4L184.7,-32.7L184.7,-33.3L182.7,-34.9L179.4,-37.5L178.5,-38.6L178,-40L181.2,-39.7L182.8,-39.8L186.6,-41.5L189.6,-43.8L191.9,-45L194,-47.5L195.8,-49.1L198.5,-50.9L206.2,-54.6L207.4,-54.7L209.9,-53.8L212.1,-54.1L213.6,-55.4L215.3,-58.5L217.8,-60.5L221,-62.4L225.3,-64.2L228.1,-66L232.6,-67.4L243.9,-68.4L249.7,-69.2L253.6,-69L257.6,-71.7L259.6,-72.6L268.2,-72.8L272.2,-74.8L287.6,-74.8L289.5,-74.2L291.3,-73.1L294.5,-70.5L296,-69.9L298.1,-70.5L302.8,-72.9L308.1,-74.2L311,-75.6L312.3,-77.7L314.7,-78.5L316.2,-76.9L321.7,-75.3L325.1,-75.7L326.6,-76.2L326.1,-78.7L329.6,-78L332.4,-76.9L335.3,-74.5L337.1,-74L340.5,-75.1Z"/>
+</g>
+<g class="map-zones">
+<path class="dz d-koranje" data-dialect="koranje" tabindex="0" role="button" aria-label="Korandje" d="M145.3,57.0L175.2,53.3L178.3,69.6L150.1,75.0Z"/>
+<path class="dz d-tadaksahak" data-dialect="tadaksahak" tabindex="0" role="button" aria-label="Tadaksahak" d="M231.7,283.4L269.4,280.1L285.1,304.6L272.6,324.1L247.4,314.4L228.6,304.6Z"/>
+<path class="dz d-taqdal" data-dialect="taqdal" tabindex="0" role="button" aria-label="Taqdal" d="M285.1,271.9L332.3,262.0L352.7,286.7L343.2,316.0L315.0,329.0L288.3,317.6Z"/>
+<path class="dz d-tasawaq" data-dialect="tasawaq" tabindex="0" role="button" aria-label="Tasawaq" d="M310.3,273.5L333.8,271.9L337.0,288.3L313.4,289.9Z"/>
+<path class="dz d-tunbutu" data-dialect="tunbutu" tabindex="0" role="button" aria-label="Tunbutu ciini" d="M135.9,278.5L176.8,273.5L183.0,286.7L154.8,294.8L135.9,289.9Z"/>
+<path class="dz d-gaawo" data-dialect="gaawo" tabindex="0" role="button" aria-label="Gaawo senni" d="M186.2,276.8L216.0,278.5L239.6,296.5L236.4,307.9L212.9,298.1L190.9,291.6Z"/>
+<path class="dz d-honbori" data-dialect="honbori" tabindex="0" role="button" aria-label="Honbori senni" d="M179.9,299.7L195.6,299.7L195.6,312.8L179.9,312.8Z"/>
+<path class="dz d-jenne" data-dialect="jenne" tabindex="0" role="button" aria-label="Jenne ciini" d="M132.8,322.5L148.5,322.5L148.5,335.5L132.8,335.5Z"/>
+<path class="dz d-maranse" data-dialect="maranse" tabindex="0" role="button" aria-label="Maranse" d="M200.3,319.3L216.0,319.3L216.0,332.2L200.3,332.2Z"/>
+<path class="dz d-kaado" data-dialect="kaado" tabindex="0" role="button" aria-label="Kaado senni" d="M220.7,325.7L241.2,325.7L241.2,350.0L220.7,350.0Z"/>
+<path class="dz d-zarma" data-dialect="zarma" tabindex="0" role="button" aria-label="Zarma senni" d="M242.7,316.0L271.0,320.9L283.6,345.1L272.6,361.2L247.4,359.6L242.7,340.3Z"/>
+<path class="dz d-dendi" data-dialect="dendi" tabindex="0" role="button" aria-label="Dendi" d="M252.1,354.8L272.6,353.2L275.7,370.8L256.9,377.2ZM247.4,394.8L260.0,394.8L260.0,407.5L247.4,407.5ZM233.3,393.2L244.3,393.2L244.3,402.8L233.3,402.8Z"/>
+</g>
+<g class="map-zlabels">
+<line class="zl-line" x1="162.2" y1="63.7" x2="162.6" y2="41.8"/><text class="zl" x="162.6" y="38.8" text-anchor="mid">Korandje</text>
+<text class="zl zl--in" x="255.8" y="304.4" text-anchor="middle">Tadaksahak</text>
+<text class="zl zl--in" x="319.4" y="299.8" text-anchor="middle">Taqdal</text>
+<line class="zl-line" x1="323.6" y1="280.9" x2="374.7" y2="256.2"/><text class="zl" x="376.7" y="258.7" text-anchor="start">Tasawaq</text>
+<line class="zl-line" x1="157.3" y1="284.7" x2="60.5" y2="254.5"/><text class="zl" x="60.5" y="257.0" text-anchor="start">Tunbutu ciini</text>
+<line class="zl-line" x1="213.7" y1="291.6" x2="197.2" y2="260.0"/><text class="zl" x="197.2" y="257.0" text-anchor="mid">Gaawo senni</text>
+<line class="zl-line" x1="187.7" y1="306.3" x2="60.5" y2="298.9"/><text class="zl" x="60.5" y="301.4" text-anchor="start">Honbori senni</text>
+<line class="zl-line" x1="140.6" y1="329.0" x2="60.5" y2="339.4"/><text class="zl" x="60.5" y="341.9" text-anchor="start">Jenne ciini</text>
+<line class="zl-line" x1="208.2" y1="325.7" x2="60.5" y2="365.1"/><text class="zl" x="60.5" y="367.6" text-anchor="start">Maranse</text>
+<line class="zl-line" x1="230.9" y1="337.9" x2="140.6" y2="395.5"/><text class="zl" x="142.6" y="398.0" text-anchor="start">Kaado senni</text>
+<line class="zl-line" x1="260.0" y1="340.6" x2="374.7" y2="337.8"/><text class="zl" x="376.7" y="340.3" text-anchor="start">Zarma senni</text>
+<line class="zl-line" x1="264.3" y1="364.0" x2="374.7" y2="379.5"/><text class="zl" x="376.7" y="382.0" text-anchor="start">Dendi</text>
+</g>
+<g class="map-labels">
+<text class="mc-lbl mc-lbl--active" x="244.3" y="117.6" text-anchor="middle">ALGERIA</text>
+<text class="mc-lbl mc-lbl--active" x="156.3" y="242.1" text-anchor="middle">MALI</text>
+<text class="mc-lbl mc-lbl--active" x="362.1" y="235.4" text-anchor="middle">NIGER</text>
+<text class="mc-lbl mc-lbl--active" x="176.8" y="354.8" text-anchor="middle">BURKINA FASO</text>
+<text class="mc-lbl mc-lbl--active" x="251.4" y="418.7" text-anchor="middle">BENIN</text>
+<text class="mc-lbl" x="346.4" y="399.6" text-anchor="middle">NIGERIA</text>
+<text class="mc-lbl" x="194.0" y="426.6" text-anchor="middle">GHANA</text>
+<text class="mc-lbl" x="442.2" y="311.1" text-anchor="middle">CHAD</text>
+<text class="mc-lbl" x="228.6" y="432.9" text-anchor="middle">TOGO</text>
+<text class="mc-lbl" x="79.4" y="228.8" text-anchor="middle">MAURITANIA</text>
+<circle class="map-city" cx="246.0" cy="335.3" r="2.2"/><text class="map-city-lbl" x="254.0" y="329.3" text-anchor="start">Niamey</text>
+<circle class="map-city" cx="212.1" cy="290.4" r="2.2"/><text class="map-city-lbl" x="206.1" y="284.4" text-anchor="end">Gao</text>
+<circle class="map-city" cx="165.8" cy="282.2" r="2.2"/><text class="map-city-lbl" x="165.8" y="276.2" text-anchor="middle">Tombouctou</text>
+<circle class="map-city" cx="141.4" cy="329.0" r="2.2"/><text class="map-city-lbl" x="135.4" y="341.0" text-anchor="end">Djenné</text>
+<circle class="map-city" cx="321.9" cy="281.9" r="2.2"/><text class="map-city-lbl" x="321.9" y="275.9" text-anchor="middle">In-Gall</text>
+<circle class="map-city" cx="161.8" cy="66.0" r="2.2"/><text class="map-city-lbl" x="161.8" y="60.0" text-anchor="middle">Tabelbala</text>
+</g>
+</g>
+</svg>
+
+              </div>
+              <figcaption class="dmap__legend">
+                <div class="dmap__group">
+                  <h3 class="dmap__group-title">Songhay du Nord</h3>
+                  <ul>
+                    <li><button type="button" class="dmap__item" data-dialect="koranje"><span class="dmap__dot d-koranje"></span>Korandje</button></li>
+                    <li><button type="button" class="dmap__item" data-dialect="tadaksahak"><span class="dmap__dot d-tadaksahak"></span>Tadaksahak</button></li>
+                    <li><button type="button" class="dmap__item" data-dialect="tasawaq"><span class="dmap__dot d-tasawaq"></span>Tasawaq</button></li>
+                    <li><button type="button" class="dmap__item" data-dialect="taqdal"><span class="dmap__dot d-taqdal"></span>Taqdal</button></li>
+                  </ul>
+                </div>
+                <div class="dmap__group">
+                  <h3 class="dmap__group-title">Songhay du Sud</h3>
+                  <ul>
+                    <li><button type="button" class="dmap__item" data-dialect="dendi"><span class="dmap__dot d-dendi"></span>Dendi</button></li>
+                    <li><button type="button" class="dmap__item" data-dialect="gaawo"><span class="dmap__dot d-gaawo"></span>Gaawo senni</button></li>
+                    <li><button type="button" class="dmap__item" data-dialect="honbori"><span class="dmap__dot d-honbori"></span>Honbori senni</button></li>
+                    <li><button type="button" class="dmap__item" data-dialect="jenne"><span class="dmap__dot d-jenne"></span>Jenne ciini</button></li>
+                    <li><button type="button" class="dmap__item" data-dialect="kaado"><span class="dmap__dot d-kaado"></span>Kaado senni</button></li>
+                    <li><button type="button" class="dmap__item" data-dialect="maranse"><span class="dmap__dot d-maranse"></span>Maranse</button></li>
+                    <li><button type="button" class="dmap__item" data-dialect="tunbutu"><span class="dmap__dot d-tunbutu"></span>Tunbutu ciini</button></li>
+                    <li><button type="button" class="dmap__item" data-dialect="zarma"><span class="dmap__dot d-zarma"></span>Zarma senni</button></li>
+                  </ul>
+                </div>
+                <div class="dmap__info" id="dmap-info" aria-live="polite"></div>
+                <p class="dmap__note">Fond : contours de pays Natural Earth. Les zones sont schématiques : elles indiquent où chaque variété est parlée, pas des frontières précises. Kaado senni et Maranse sont placés d'après la carte de référence et restent à confirmer. Survolez une zone ou un nom pour l'identifier ; cliquez pour garder la fiche affichée, Échap pour revenir.</p>
+              </figcaption>
+            </figure>
+
+            <div class="table-wrap">
+              <table class="paradigm-table">
+                <caption>Ce que disent les sources de chaque variété</caption>
+                <thead><tr><th scope="col">Variété</th><th scope="col">Où</th><th scope="col">Ce que l'on sait</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Korandje</strong></td><td>Algérie, oasis (Tabelbala)</td><td>Variété la plus au nord, isolée dans le Sahara. <span class="src">Wikipédia</span></td></tr>
+                  <tr><td><strong>Tasawaq</strong></td><td>Niger, région d'In-Gall</td><td>Nom lié aux Isawaghen. <span class="src">Wikipédia</span></td></tr>
+                  <tr><td><strong>Tunbutu ciini</strong></td><td>Tombouctou</td><td>Koyra Chiini : seule variété décrite comme non tonale, à ordre SVO. <span class="src">Wikipédia</span></td></tr>
+                  <tr><td><strong>Gaawo senni</strong></td><td>Gao</td><td>Koyraboro Senni, environ 400 000 locuteurs ; non intelligible avec le zarma selon Ethnologue. Retenu pour l'école primaire au Mali. <span class="src">Wikipédia</span></td></tr>
+                  <tr><td><strong>Honbori senni</strong></td><td>Hombori, Mali</td><td>Hombori marque la limite occidentale de l'habitat traditionnel. <span class="src">Hama 1967</span></td></tr>
+                  <tr><td><strong>Jenne ciini</strong></td><td>Djenné, Mali</td><td>Djenné marque l'autre limite occidentale. <span class="src">Hama 1967</span></td></tr>
+                  <tr><td><strong>Zarma senni</strong></td><td>Sud-ouest du Niger, Niamey</td><td>Deux à trois millions de locuteurs ; plus de la moitié des locuteurs songhay. <span class="src">Wikipédia</span></td></tr>
+                  <tr><td><strong>Dendi</strong></td><td>Bénin, nord du Nigeria</td><td>Mutuellement intelligible avec le zarma au Niger. <span class="src">Wikipédia</span></td></tr>
+                  <tr><td><strong>Tadaksahak, Taqdal</strong></td><td>Sahara malien et nigérien</td><td>Variétés sahariennes du groupe nord ; positions d'après la carte de référence. <span class="src">Carte du projet</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 class="lng-sub">Les noms de la langue</h3>
+            <p>Zarma, Zerma, Djerma, Dyerma, Dyarma, Dyabarma, Adzerma, Zabarma, Zarbarma, Zarmaci. <span class="src">Targumi 2026</span></p>
+          </section>
+
+          <!-- ── PHONOLOGIE ─────────────────────── -->
+          <section class="lng-section" id="phonologie">
+            <h2 class="lng-section__title">Sons et tons</h2>
+            <p class="lead">
+              Le nombre de voyelles varie d'une étude à l'autre. L'inventaire ci-dessous suit Hanafiou (2007) : sept voyelles orales, des voyelles nasales, et une opposition brève / longue.
+            </p>
+
+            <div class="phoneme-grid">
+              <div>
+                <h3 class="lng-sub">Consonnes</h3>
+                <table class="phoneme-table">
+                  <thead><tr><th>Transcription</th><th>Graphème</th><th>Exemple</th></tr></thead>
+                  <tbody>
+                    <tr><td class="phoneme-ipa">[p]</td><td>p</td><td class="phoneme-ex">pati « casser »</td></tr>
+                    <tr><td class="phoneme-ipa">[b]</td><td>b</td><td class="phoneme-ex">baaba « père »</td></tr>
+                    <tr><td class="phoneme-ipa">[t]</td><td>t</td><td class="phoneme-ex">taari « mensonge »</td></tr>
+                    <tr><td class="phoneme-ipa">[d]</td><td>d</td><td class="phoneme-ex">doonu « boule de mil »</td></tr>
+                    <tr><td class="phoneme-ipa">[k]</td><td>k</td><td class="phoneme-ex">kaanu « être bon »</td></tr>
+                    <tr><td class="phoneme-ipa">[g]</td><td>g</td><td class="phoneme-ex">ga « aider »</td></tr>
+                    <tr><td class="phoneme-ipa">[c]</td><td>c</td><td class="phoneme-ex">caaca « jeu de cartes »</td></tr>
+                    <tr><td class="phoneme-ipa">[ɟ]</td><td>j</td><td class="phoneme-ex">jase « épaule »</td></tr>
+                    <tr><td class="phoneme-ipa">[m]</td><td>m</td><td class="phoneme-ex">ma « nom »</td></tr>
+                    <tr><td class="phoneme-ipa">[n]</td><td>n</td><td class="phoneme-ex">naaru « voyager »</td></tr>
+                    <tr><td class="phoneme-ipa">[ŋ]</td><td>ŋ</td><td class="phoneme-ex">daŋ « mettre »</td></tr>
+                    <tr><td class="phoneme-ipa">[ɲ]</td><td>ɲ</td><td class="phoneme-ex">ɲa « mère »</td></tr>
+                    <tr><td class="phoneme-ipa">[s]</td><td>s</td><td class="phoneme-ex">sanni « parole »</td></tr>
+                    <tr><td class="phoneme-ipa">[z]</td><td>z</td><td class="phoneme-ex">zaari « jour »</td></tr>
+                    <tr><td class="phoneme-ipa">[f]</td><td>f</td><td class="phoneme-ex">falaŋ « se traîner à quatre pattes »</td></tr>
+                    <tr><td class="phoneme-ipa">[h]</td><td>h</td><td class="phoneme-ex">hamni « mouche »</td></tr>
+                    <tr><td class="phoneme-ipa">[l]</td><td>l</td><td class="phoneme-ex">lamti « sésame »</td></tr>
+                    <tr><td class="phoneme-ipa">[r]</td><td>r</td><td class="phoneme-ex">roogo « manioc »</td></tr>
+                    <tr><td class="phoneme-ipa">[w]</td><td>w</td><td class="phoneme-ex">waani « savoir »</td></tr>
+                    <tr><td class="phoneme-ipa">[j]</td><td>y</td><td class="phoneme-ex">yo « dromadaire »</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div>
+                <h3 class="lng-sub">Voyelles</h3>
+                <table class="phoneme-table">
+                  <thead><tr><th>Transcription</th><th>Graphème</th><th>Exemple</th></tr></thead>
+                  <tbody>
+                    <tr><td class="phoneme-ipa">[i]</td><td>i</td><td class="phoneme-ex">biri « os »</td></tr>
+                    <tr><td class="phoneme-ipa">[i:]</td><td>ii</td><td class="phoneme-ex">hiiri « perles »</td></tr>
+                    <tr><td class="phoneme-ipa">[e]</td><td>e</td><td class="phoneme-ex">beere « aîné(e) »</td></tr>
+                    <tr><td class="phoneme-ipa">[e:]</td><td>ee</td><td class="phoneme-ex">deene « langue »</td></tr>
+                    <tr><td class="phoneme-ipa">[ε]</td><td>e</td><td class="phoneme-ex">hege « avoir le dessus »</td></tr>
+                    <tr><td class="phoneme-ipa">[ε:]</td><td>ee</td><td class="phoneme-ex">teere « s'écarter »</td></tr>
+                    <tr><td class="phoneme-ipa">[a]</td><td>a</td><td class="phoneme-ex">dam « pondre »</td></tr>
+                    <tr><td class="phoneme-ipa">[a:]</td><td>aa</td><td class="phoneme-ex">haaru « rire »</td></tr>
+                    <tr><td class="phoneme-ipa">[o]</td><td>o</td><td class="phoneme-ex">hamo « sorgho »</td></tr>
+                    <tr><td class="phoneme-ipa">[o:]</td><td>oo</td><td class="phoneme-ex">boori « être bon »</td></tr>
+                    <tr><td class="phoneme-ipa">[ɔ]</td><td>o</td><td class="phoneme-ex">golo « botte moyenne de mil »</td></tr>
+                    <tr><td class="phoneme-ipa">[ɔ:]</td><td>oo</td><td class="phoneme-ex">kooro « hyène »</td></tr>
+                    <tr><td class="phoneme-ipa">[u]</td><td>u</td><td class="phoneme-ex">dugu « encens »</td></tr>
+                    <tr><td class="phoneme-ipa">[u:]</td><td>uu</td><td class="phoneme-ex">guusu « trou »</td></tr>
+                  </tbody>
+                </table>
+                <p class="note">La longueur s'écrit en doublant la voyelle ; la nasalité avec un tilde (<em>hḛ</em> « pleurer »).</p>
+              </div>
+            </div>
+
+            <div class="phoneme-special">
+              <div class="phoneme-special__title">Les quatre lettres propres à l'alphabet</div>
+              <div class="phoneme-special__grid">
+                <div class="phoneme-item"><div class="phoneme-item__char">ɲ</div><div class="phoneme-item__desc">nasale palatale, comme « gn »</div></div>
+                <div class="phoneme-item"><div class="phoneme-item__char">ŋ</div><div class="phoneme-item__desc">nasale vélaire, comme « ng » de <em>ring</em></div></div>
+                <div class="phoneme-item"><div class="phoneme-item__char">š</div><div class="phoneme-item__desc">lettre de l'alphabet officiel</div></div>
+                <div class="phoneme-item"><div class="phoneme-item__char">ž</div><div class="phoneme-item__desc">lettre de l'alphabet officiel</div></div>
+              </div>
+            </div>
+
+            <h3 class="lng-sub">Les tons</h3>
+            <p>Le zarma-songhay est reconnu comme une langue à tons : on compte trois à quatre tons phonétiques, deux ponctuels (haut et bas) et deux modulés (montant et descendant). L'analyse phonologique n'en retient que deux, car les tons modulés sont des suites de deux tons simples.</p>
+            <div class="table-wrap">
+              <table class="paradigm-table">
+                <thead><tr><th scope="col">Ton</th><th scope="col">Mot</th><th scope="col">Sens</th></tr></thead>
+                <tbody>
+                  <tr><td>haut</td><td><strong>bi</strong> [bí:]</td><td>filer</td></tr>
+                  <tr><td>bas</td><td><strong>bi</strong> [bì:]</td><td>plaie, ombre</td></tr>
+                  <tr><td>montant</td><td><strong>bi</strong> [bǐ:]</td><td>hier</td></tr>
+                  <tr><td>descendant</td><td><strong>bi</strong> [bî:]</td><td>être noir</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="note">Wikipédia signale une exception : le koyra chiini de Tombouctou serait non tonal. L'orthographe courante ne note pas les tons. Voir la <a href="apprendre.html#lecon-3">leçon 3</a>.</p>
+            <p class="src">Hanafiou 2007, §1.1 et §1.4 · OIF 2009, fiches 1 à 3</p>
+          </section>
+
+          <!-- ── GRAMMAIRE ───────────────────────── -->
+          <section class="lng-section" id="grammaire">
+            <h2 class="lng-section__title">Grammaire en bref</h2>
+            <p class="lead">Six traits à retenir. Le cours détaillé, avec exercices, est dans <a href="apprendre.html#cours">Apprendre</a>.</p>
+
+            <div class="grammar-blocks">
+
+              <div class="grammar-block">
+                <div class="grammar-block__header"><h3 class="grammar-block__title">Deux ordres des mots : SOV et SVO</h3></div>
+                <div class="grammar-block__body">
+                  <p class="grammar-block__desc">Le verbe transitif admet les deux ordres. Dans l'ordre sujet–objet–verbe, la particule <strong>na</strong> s'intercale entre le sujet et l'objet à l'accompli.</p>
+                  <div class="sentence-example">
+                    <div class="sentence-example__zarma">a day feeji</div>
+                    <div class="sentence-example__gloss">3SG acheter mouton</div>
+                    <div class="sentence-example__fr">Il a acheté un mouton.</div>
+                  </div>
+                  <div class="sentence-example">
+                    <div class="sentence-example__zarma">a na feeji day</div>
+                    <div class="sentence-example__gloss">3SG ACC mouton acheter</div>
+                    <div class="sentence-example__fr">Il a acheté un mouton.</div>
+                  </div>
+                  <p class="src">Hanafiou 2007, §4.4 · OIF 2009, fiche 27</p>
+                </div>
+              </div>
+
+              <div class="grammar-block">
+                <div class="grammar-block__header"><h3 class="grammar-block__title">Un verbe qui ne se conjugue pas</h3></div>
+                <div class="grammar-block__body">
+                  <p class="grammar-block__desc">La forme du verbe reste identique quels que soient le temps, la personne et le mode. Des particules placées entre le pronom et le verbe indiquent l'aspect.</p>
+                  <div class="table-wrap">
+                    <table class="paradigm-table">
+                      <thead><tr><th>Particule</th><th>Valeur</th><th>Exemple</th><th>Traduction</th></tr></thead>
+                      <tbody>
+                        <tr><td><span class="paradigm-marker">∅</span></td><td>Accompli</td><td>ay koy</td><td>je suis parti</td></tr>
+                        <tr><td><span class="paradigm-marker">ga</span></td><td>Inaccompli</td><td>ay ga koy</td><td>je partirai</td></tr>
+                        <tr><td><span class="paradigm-marker">go ga</span></td><td>En cours</td><td>ay go ga koy</td><td>je suis en train de partir</td></tr>
+                        <tr><td><span class="paradigm-marker">mana</span></td><td>Accompli négatif</td><td>ay mana koy</td><td>je ne suis pas parti</td></tr>
+                        <tr><td><span class="paradigm-marker">si</span></td><td>Inaccompli négatif</td><td>ay si koy</td><td>je ne pars pas</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p class="note">L'OIF présente <strong>ga</strong> (présent), <strong>na</strong> (passé) et <strong>ra</strong> (futur) ; Hanafiou parle d'accompli et d'inaccompli. Les auteurs ne s'accordent pas.</p>
+                  <p class="src">Hanafiou 2007, §4.4 · OIF 2009, fiches 18 et 19</p>
+                </div>
+              </div>
+
+              <div class="grammar-block">
+                <div class="grammar-block__header"><h3 class="grammar-block__title">Le déterminant se place après le nom</h3></div>
+                <div class="grammar-block__body">
+                  <p class="grammar-block__desc">Pas d'article devant le nom : le défini singulier est <strong>-o</strong> ou <strong>-a</strong>, le défini pluriel <strong>-ey</strong>, l'indéfini pluriel <strong>yaŋ</strong>. Il n'y a pas de genre grammatical.</p>
+                  <div class="sentence-example">
+                    <div class="sentence-example__zarma">zanka · zankey · zanka yaŋ</div>
+                    <div class="sentence-example__fr">un enfant · les enfants · des enfants</div>
+                  </div>
+                  <p class="src">Hanafiou 2007, §3.2 à §3.4</p>
+                </div>
+              </div>
+
+              <div class="grammar-block">
+                <div class="grammar-block__header"><h3 class="grammar-block__title">Pronoms : une forme pour le sujet et l'objet</h3></div>
+                <div class="grammar-block__body">
+                  <div class="table-wrap">
+                    <table class="paradigm-table">
+                      <thead><tr><th>Personne</th><th>Singulier</th><th>Pluriel</th></tr></thead>
+                      <tbody>
+                        <tr><td>1re</td><td><span class="paradigm-marker">ay</span> je, me</td><td><span class="paradigm-marker">ir</span> (<span class="paradigm-marker">iri</span>) nous</td></tr>
+                        <tr><td>2e</td><td><span class="paradigm-marker">ni</span> tu, te</td><td><span class="paradigm-marker">war</span> (<span class="paradigm-marker">wara</span>) vous</td></tr>
+                        <tr><td>3e</td><td><span class="paradigm-marker">a</span> il, elle</td><td><span class="paradigm-marker">i</span> ils, elles</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <p class="src">OIF 2009, fiche 21</p>
+                </div>
+              </div>
+
+              <div class="grammar-block">
+                <div class="grammar-block__header"><h3 class="grammar-block__title">Particules locatives après le nom</h3></div>
+                <div class="grammar-block__body">
+                  <p class="grammar-block__desc">Le complément de lieu suit le verbe. La particule locative vient après le nom et reste facultative.</p>
+                  <div class="sentence-example">
+                    <div class="sentence-example__zarma">Fanta ga koy yooboo ra.</div>
+                    <div class="sentence-example__fr">Fanta va au marché.</div>
+                  </div>
+                  <div class="sentence-example">
+                    <div class="sentence-example__zarma">A ga koy hugey do. / A ga koy hugey.</div>
+                    <div class="sentence-example__fr">Elle va à la maison.</div>
+                  </div>
+                  <p class="src">OIF 2009, fiche 23</p>
+                </div>
+              </div>
+
+              <div class="grammar-block">
+                <div class="grammar-block__header"><h3 class="grammar-block__title">Questions : le mot interrogatif d'abord</h3></div>
+                <div class="grammar-block__body">
+                  <p class="grammar-block__desc">Plan : mot interrogatif + <strong>no</strong> + sujet + <strong>ga</strong> + verbe.</p>
+                  <div class="sentence-example">
+                    <div class="sentence-example__zarma">Man no Amadu ga koy ?</div>
+                    <div class="sentence-example__fr">Où va Amadou ?</div>
+                  </div>
+                  <p class="src">OIF 2009, fiche 29</p>
+                </div>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- ── TRADITIONS ──────────────────────── -->
+          <section class="lng-section" id="traditions">
+            <h2 class="lng-section__title">Société et pensée traditionnelles</h2>
+            <p class="lead">
+              La langue porte une conception du monde. Boubou Hama la décrit à partir des récits des griots. Les termes sont donnés dans sa graphie, non normalisée.
+            </p>
+
+            <div class="trad-grid">
+              <article class="trad-card">
+                <h3 class="trad-card__title">Le monde</h3>
+                <p>Les Zarma voient la terre comme un van. Ils croient à <strong>sept cieux</strong> (<em>béné iyé</em>) et <strong>sept terres</strong> (<em>ganda iyé</em>), et à quatre directions : le soleil levant (<em>ouëna founeï</em>), le soleil couchant (<em>ouëna kanéï</em>), le nord (<em>azawa kambé</em>) et le sud (<em>dendi kambé</em>).</p>
+              </article>
+
+              <article class="trad-card">
+                <h3 class="trad-card__title">Le divin</h3>
+                <p>Au sommet : <em>N'Debi</em>, le démiurge, et <em>Ir-koï</em> (« Notre Maître »), dieu lointain auquel on ne donne pas de nom. L'être humain a un corps (<em>ga-ham</em>), un souffle de vie (<em>houndi</em>) et un double (<em>bia</em>). Ne pas réveiller brusquement un dormeur : son double pourrait s'envoler.</p>
+              </article>
+
+              <article class="trad-card">
+                <h3 class="trad-card__title">Les clans anciens</h3>
+                <p>Le <em>Tierko</em> transmet son pouvoir par le lait de la mère ; le <em>Sonianké</em>, par le sang du père. Le premier est lié à l'œuf, le second à la chaîne de fer ou de cuivre. Pour l'auteur, ils reflètent un très ancien matriarcat puis un patriarcat, hypothèse qui reste à discuter.</p>
+              </article>
+
+              <article class="trad-card">
+                <h3 class="trad-card__title">Les métiers</h3>
+                <p>Sept spécialités structurent la société : bûcheron, potier, chasseur, forgeron, <em>Sorko</em> et <em>Do</em> (maîtres de l'eau et pêcheurs), <em>Zîma</em> (médium des esprits <em>holé</em>) et marabout.</p>
+              </article>
+
+              <article class="trad-card">
+                <h3 class="trad-card__title">Les esprits et l'eau</h3>
+                <p>Les <em>holé</em> sont les esprits que le Zîma reçoit lors des cérémonies. <em>Harakoï</em> est la déesse de l'eau ; <em>Dongo</em>, le maître du tonnerre. Le <em>Gorou-Gondi</em> est un serpent mythique des rivières (Sirba, Dargol, Gourouol).</p>
+              </article>
+
+              <article class="trad-card">
+                <h3 class="trad-card__title">Les griots</h3>
+                <p>Les <em>diéséré</em> sont les gardiens de la généalogie et de l'histoire. Ils descendraient de Diésére-Dounka et seraient de la même race que les Askia, dont ils disent les louanges. Ils jouent du <em>molo</em> et du <em>godji</em>.</p>
+              </article>
+            </div>
+            <p class="src">Hama 1967, chap. 1 à 3 · instruments des griots : Targumi 2026</p>
+            <p class="note">Ce texte de 1967 est un témoignage d'historien-conteur, non une étude ethnologique. Pour une approche scientifique de la religion songhay, l'auteur renvoie à Jean Rouch, <em>Religion des Songhay</em> (PUF), et à Boulnois et Hama, <em>L’Empire de Gao. Histoire et magie des Sonraï</em>.</p>
+          </section>
+
+          <!-- ── STATUT ───────────────────────── -->
+          <section class="lng-section" id="statut">
+            <h2 class="lng-section__title">Écriture et statut</h2>
+            <p class="lead">Une langue de tradition orale, mise à l'écrit depuis moins de soixante ans et aujourd'hui enseignée dans des écoles bilingues.</p>
+
+            <div class="table-wrap">
+              <table class="paradigm-table">
+                <thead><tr><th scope="col">Sujet</th><th scope="col">Ce que disent les sources</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Alphabet</strong></td><td>27 lettres (22 consonnes, 5 voyelles), dont 4 propres : ɲ, ŋ, š, ž. Une lettre se prononce toujours de la même façon. <span class="src">OIF, fiche 1</span></td></tr>
+                  <tr><td><strong>Origine</strong></td><td>Conférence de Bamako, février 1966 (Unesco) ; arrêté n° 017/MEN du 27 avril 1967 au Niger. <span class="src">Hanafiou, §2</span></td></tr>
+                  <tr><td><strong>Règles en vigueur</strong></td><td>Arrêté n° 215/MEN/SPCNRE du 19 octobre 1999, après un atelier tenu à Niamey du 19 au 23 juillet 1999. <span class="src">Hanafiou, §2</span></td></tr>
+                  <tr><td><strong>École</strong></td><td>Le Mali et le Niger développent un enseignement bilingue langue nationale – français ; le français écrit est introduit à partir de la troisième année. <span class="src">OIF, avant-propos</span></td></tr>
+                  <tr><td><strong>Écrits anciens</strong></td><td>Quelques poèmes et lettres précoloniaux en écriture arabe subsistent à Tombouctou. <span class="src">Wikipédia</span></td></tr>
+                  <tr><td><strong>Numérique</strong></td><td>Le zarma-songhay a peu de ressources numériques : c'est l'objet de ce projet et de son <a href="corpus.html">corpus</a>.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- ── SOURCES ──────────────────────── -->
+          <section class="lng-section" id="sources">
+            <h2 class="lng-section__title">Sources</h2>
+            <ul class="sources__list">
+              <li><strong>Hama, B. (1967)</strong>. <em>L'histoire traditionnelle d'un peuple. Les Zarma-Songhay</em>. Paris, Présence Africaine. Chapitre premier et parties I à III (extrait de 32 pages ; les planches photographiques n'ont pas de texte).</li>
+              <li><strong>OIF (2009)</strong>. <em>Bi-grammaire songhay-zarma – français</em>. Programme d'apprentissage du français en contexte multilingue. Direction : A. Maïga. Chapitres 1, 3 et 4.</li>
+              <li><strong>Hanafiou, H. S. (2007)</strong>. <em>Grammaire comparée, français – soŋay-zarma</em>. IRSH, Université Abdou Moumouni de Niamey.</li>
+              <li><strong>Targumi (2026)</strong>. « Apprendre le zarma : guide complet pour débutants ». Source grand public : les points qui divergent des sources universitaires ne sont pas repris.</li>
+              <li><strong>Wikipédia (en)</strong>, <a href="https://en.wikipedia.org/wiki/Songhay_languages" rel="noopener">Songhay languages</a>. Source secondaire, consultée pour le classement et la localisation des variétés.</li>
+              <li><strong>Carte de référence du projet</strong> (« Map of Songhay dialects ») pour les noms des variétés ; contours de pays : Natural Earth.</li>
+            </ul>
+            <p class="note">Les noms des dialectes, leur classement et leur localisation précise doivent être confirmés par des travaux de dialectologie (Glottolog, Ethnologue, travaux de J. Heath, R. Nicolaï). Merci de signaler toute erreur via la page <a href="contact.html">Contact</a>.</p>
+          </section>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">
+            <div class="footer__brand-mark"><img src="assets/img/icons/glyph_zarma_bold.svg" alt="" width="28" height="28"/></div>
+            <span class="footer__brand-name">ay ne hã ciina Digital</span>
+          </div>
+          <p class="footer__brand-desc">Dictionnaire, cours de grammaire et références pour la langue songhay-zarma. Projet de documentation ouvert.</p>
+          <div class="footer__socials">
+            <a href="https://www.youtube.com/@aynehaciina" class="footer__social" aria-label="YouTube" target="_blank" rel="noopener">▶</a>
+            <a href="https://www.tiktok.com/@ayneha" class="footer__social" aria-label="TikTok" target="_blank" rel="noopener">♪</a>
+            <a href="https://www.facebook.com/profile.php?id=61551012583501" class="footer__social" aria-label="Facebook" target="_blank" rel="noopener">f</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">La langue</div>
+          <div class="footer__col-links">
+            <a href="langue.html" class="footer__col-link">Histoire &amp; géographie</a>
+            <a href="langue.html#dialectes" class="footer__col-link">Dialectes</a>
+            <a href="langue.html#phonologie" class="footer__col-link">Sons et tons</a>
+            <a href="ressources.html#dictionnaire" class="footer__col-link">Dictionnaire</a>
+            <a href="ressources.html#bibliotheque" class="footer__col-link">Bibliothèque</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Données</div>
+          <div class="footer__col-links">
+            <a href="corpus.html" class="footer__col-link">Corpus et données</a>
+            <a href="recherche.html" class="footer__col-link">Références</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__col-title">Communauté</div>
+          <div class="footer__col-links">
+            <a href="apprendre.html" class="footer__col-link">Apprendre</a>
+            <a href="communaute.html" class="footer__col-link">Communauté</a>
+            <a href="contribuer-audio.html" class="footer__col-link">Enregistrer sa voix</a>
+            <a href="contact.html" class="footer__col-link">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copy">© 2026 ay ne hã ciina Digital</span>
+        <div class="footer__bottom-links">
+          <a href="mentions-legales.html" class="footer__bottom-link">Mentions légales</a>
+          <a href="licence.html" class="footer__bottom-link">Licence</a>
+        </div>
+      </div></div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/analytics.js"></script>
+  <script src="assets/js/pages/langue.js"></script>
+
+</body>
+</html>
