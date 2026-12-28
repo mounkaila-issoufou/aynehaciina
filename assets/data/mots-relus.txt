@@ -1,0 +1,3 @@
+# Mots relus par un locuteur, publiés avec une fiche propre (et indexables par Google).
+# Un mot par ligne, écrit exactement comme dans le dictionnaire. Les lignes qui commencent par # sont ignorées.
+# Après modification : python3 build/build_dictionnaire.py   (ou simplement pousser sur GitHub : c'est automatique)

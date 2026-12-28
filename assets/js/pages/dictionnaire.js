@@ -68,7 +68,9 @@
         (s[3] ? '<div class="sense__ex"><div class="sense__exz">' + mark(s[3], toks) + '</div>' + (s[4] ? '<div class="sense__exf">' + mark(s[4], toks) + '</div>' : '') + '</div>' : '') +
         '</div></li>';
     }).join('');
-    return '<article class="entry"><header class="entry__head"><h3 class="entry__word">' + mark(e.w, toks) + '</h3>' + vars + '</header><ol class="senses">' + senses + '</ol></article>';
+    var fiche = (window.ZARMA_FICHES || {})[e.w];
+    var link = fiche ? '<a class="entry__fiche" href="' + fiche + '">Fiche complète →</a>' : '';
+    return '<article class="entry"><header class="entry__head"><h3 class="entry__word">' + mark(e.w, toks) + '</h3>' + vars + link + '</header><ol class="senses">' + senses + '</ol></article>';
   }
 
   function more() {

@@ -33,3 +33,30 @@ Site de documentation et d'apprentissage du songhay-zarma : dictionnaire, cours 
 
 ## Commits
 En anglais : `feat:`, `fix:`, `style:`, `content:`, `refactor:`.
+
+## Maintenance du dictionnaire
+
+Une seule source de données : `assets/data/dictionnaire.json`. Tout le reste en est dérivé : `dictionnaire.js`, `dictionnaire.csv`, `phrases_zarma_fr.csv`, les fiches `mots/*.html`, `mots.html` et `sitemap.xml`. Ne modifiez jamais ces fichiers à la main.
+
+| Je veux… | Je fais… |
+|---|---|
+| Corriger un mot | Modifier son entrée dans `dictionnaire.json` |
+| Ajouter un mot | Ajouter une entrée à la fin de `dictionnaire.json` : `["mot", ["variante"], [["classe", "définition fr", "définition zarma", "exemple zarma", "exemple fr"]]]` |
+| Publier une fiche | Ajouter le mot dans `assets/data/mots-relus.txt` (une ligne), après relecture par un locuteur |
+| Retirer une fiche | Supprimer la ligne dans `mots-relus.txt` |
+| Choisir quoi relire | `python3 build/candidats.py` écrit `build/a_relire.csv` |
+| Régénérer | `python3 build/build_dictionnaire.py`, ou pousser sur `main` : GitHub le fait seul (`.github/workflows/dictionnaire.yml`) |
+
+Format d'une entrée : `[mot, [variantes], [[classe, définition_fr, définition_zarma, exemple_zarma, exemple_fr], …]]`. Les champs inconnus restent des chaînes vides `""`.
+
+### Chaîne complète, de bout en bout
+
+```
+zarma.db ──► build/import_zarma_db.py ──► dictionnaire.json ──► build/build_dictionnaire.py ──► js, csv, fiches, sitemap
+ (archive)     (une seule fois, déjà fait)   (VOTRE SOURCE)         (à chaque modification)
+```
+
+- `build/import_zarma_db.py` : transforme `zarma.db` en `dictionnaire.json`. À ne lancer qu'une fois : il refuse d'écraser un JSON existant sans `--ecraser` (sauvegarde `.bak` automatique).
+- `build/build_dictionnaire.py` : fabrique tout le reste à partir du JSON.
+- `dictionnaire.json` contient une entrée par ligne : ouvrez-le dans n'importe quel éditeur de texte et cherchez le mot (Ctrl+F).
+- `zarma.db` est l'archive de l'import d'origine : elle n'est plus mise à jour.

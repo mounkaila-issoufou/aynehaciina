@@ -265,12 +265,12 @@
       gap: var(--space-3); flex-shrink: 0;
     }
 /* ── RESPONSIVE ────────────────────────────── */
-    @media (max-width: 1024px){.res-layout{ grid-template-columns: 1fr; }.res-sidebar{ display: none; }
-    }
-@media (max-width: 768px){.res-grid{ grid-template-columns: 1fr; }.res-cta__inner{ grid-template-columns: 1fr; }
-    }
-@media (max-width: 1024px){
-    }
+    @media (max-width: 1024px){.res-layout{ grid-template-columns: 1fr; }.res-sidebar{ display: none; }{
+    }}
+@media (max-width: 768px){.res-grid{ grid-template-columns: 1fr; }.res-cta__inner{ grid-template-columns: 1fr; }{
+    }}
+@media (max-width: 1024px){{
+    }}
 
 /* ═════════ Page ressources : refonte (recherche d'abord) ═════════ */
 .res-header__inner{padding-bottom:var(--space-8)}
@@ -363,3 +363,6 @@
   .doc__vols{justify-content:flex-start}
   .lib-find{flex:1 1 100%}
 }
+
+.entry__fiche{margin-left:auto;font-size:var(--text-sm);font-weight:600;color:var(--ocre-dark);text-decoration:none}
+.entry__fiche:hover{text-decoration:underline}

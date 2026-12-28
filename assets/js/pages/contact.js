@@ -6,6 +6,8 @@
   var SUJETS = { dictionnaire: 'Correction du dictionnaire', voix: 'Enregistrements audio', ressource: 'Proposition de document', recherche: 'Collaboration', presse: 'Presse et médias', autre: 'Contact' };
   var p = new URLSearchParams(location.search).get('sujet');
   if (p && SUJETS[p]) form.sujet.value = p;
+  var mot = new URLSearchParams(location.search).get('mot');
+  if (mot) form.message.value = 'Mot concerné : ' + mot + '\n\nCorrection proposée : ';
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
