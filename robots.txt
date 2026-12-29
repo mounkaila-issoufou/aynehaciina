@@ -4,4 +4,4 @@ Allow: /
 # Les feuilles de style et scripts doivent rester accessibles aux robots
 # (Google en a besoin pour afficher les pages correctement).
 
-Sitemap: https://zarma-songhay.org/sitemap.xml
+Sitemap: https://aynehaciina.org/sitemap.xml

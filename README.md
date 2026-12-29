@@ -34,7 +34,7 @@ Site de documentation et d'apprentissage du songhay-zarma : dictionnaire, cours 
 - Aucun chiffre sans origine (les compteurs des réseaux viennent des comptes eux-mêmes)
 - Pas d'emoji ; menu et pied de page identiques sur toutes les pages
 - Pas de style ni de script en ligne (`style="…"`, `onclick="…"`) : tout va dans `assets/css` et `assets/js`
-- Le domaine `https://zarma-songhay.org` apparaît dans `build/build_dictionnaire.py`, `robots.txt`, `recherche.html`, `licence.html` et les balises `canonical` des pages ; à changer partout (`grep -rn zarma-songhay.org .`) si le domaine diffère
+- Le domaine `https://aynehaciina.org` apparaît dans `build/build_dictionnaire.py`, `robots.txt`, `recherche.html`, `licence.html` et les balises `canonical` des pages ; à changer partout (`grep -rn aynehaciina.org .`) si le domaine diffère
 
 ## Commits
 En anglais : `feat:`, `fix:`, `style:`, `content:`, `refactor:`, `chore:`, `docs:`.

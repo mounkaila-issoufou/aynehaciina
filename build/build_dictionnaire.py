@@ -20,7 +20,7 @@ import csv, html, json, os, re, sys, unicodedata
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DOMAIN = 'https://zarma-songhay.org'
+DOMAIN = 'https://aynehaciina.org'
 P = lambda *a: os.path.join(ROOT, *a)
 
 # Pages statiques du sitemap : (fichier, fréquence, priorité)
