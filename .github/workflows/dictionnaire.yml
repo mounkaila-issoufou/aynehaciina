@@ -8,6 +8,7 @@ on:
       - 'assets/data/dictionnaire.json'
       - 'assets/data/mots-relus.txt'
       - 'build/build_dictionnaire.py'
+      - 'corpus.html'   # source du menu et du pied de page des fiches
   workflow_dispatch:
 
 permissions:

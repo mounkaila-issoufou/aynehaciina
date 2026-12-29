@@ -4,7 +4,8 @@ Site de documentation et d'apprentissage du songhay-zarma : dictionnaire, cours 
 
 ## Stack
 - HTML5 / CSS3 / JavaScript vanilla, sans build
-- Déploiement : GitHub Pages ou Vercel (`main` = production, `dev` = travail)
+- Hébergement : GitHub Pages (`main` = production, `dev` = travail)
+- Polices hébergées dans `assets/fonts/` (aucune requête vers Google)
 
 ## Pages
 | Fichier | Contenu |
@@ -18,6 +19,8 @@ Site de documentation et d'apprentissage du songhay-zarma : dictionnaire, cours 
 | `contribuer-audio.html` | Enregistrement local de phrases (aucun envoi automatique) |
 | `corpus.html` | Données : état, format, limites, téléchargements |
 | `contact.html` | Formulaire qui prépare un email |
+| `licence.html`, `mentions-legales.html` | Mentions obligatoires |
+| `mots.html`, `mots/*.html`, `404.html` | Générés (ne pas modifier à la main) |
 
 ## Organisation
 - `assets/css/global.css`, `components.css` : variables, composants partagés (menu, pied de page, boutons)
@@ -30,9 +33,11 @@ Site de documentation et d'apprentissage du songhay-zarma : dictionnaire, cours 
 - Uniquement du contenu sourcé ; les désaccords entre sources sont signalés
 - Aucun chiffre sans origine (les compteurs des réseaux viennent des comptes eux-mêmes)
 - Pas d'emoji ; menu et pied de page identiques sur toutes les pages
+- Pas de style ni de script en ligne (`style="…"`, `onclick="…"`) : tout va dans `assets/css` et `assets/js`
+- Le domaine `https://zarma-songhay.org` apparaît dans `build/build_dictionnaire.py`, `robots.txt`, `recherche.html`, `licence.html` et les balises `canonical` des pages ; à changer partout (`grep -rn zarma-songhay.org .`) si le domaine diffère
 
 ## Commits
-En anglais : `feat:`, `fix:`, `style:`, `content:`, `refactor:`.
+En anglais : `feat:`, `fix:`, `style:`, `content:`, `refactor:`, `chore:`, `docs:`.
 
 ## Maintenance du dictionnaire
 
@@ -45,6 +50,7 @@ Une seule source de données : `assets/data/dictionnaire.json`. Tout le reste en
 | Publier une fiche | Ajouter le mot dans `assets/data/mots-relus.txt` (une ligne), après relecture par un locuteur |
 | Retirer une fiche | Supprimer la ligne dans `mots-relus.txt` |
 | Choisir quoi relire | `python3 build/candidats.py` écrit `build/a_relire.csv` |
+| Repérer les erreurs de données | `python3 build/controle_donnees.py` écrit `build/anomalies.csv` (lecture seule) |
 | Régénérer | `python3 build/build_dictionnaire.py`, ou pousser sur `main` : GitHub le fait seul (`.github/workflows/dictionnaire.yml`) |
 
 Format d'une entrée : `[mot, [variantes], [[classe, définition_fr, définition_zarma, exemple_zarma, exemple_fr], …]]`. Les champs inconnus restent des chaînes vides `""`.

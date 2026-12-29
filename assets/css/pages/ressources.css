@@ -366,3 +366,6 @@
 
 .entry__fiche{margin-left:auto;font-size:var(--text-sm);font-weight:600;color:var(--ocre-dark);text-decoration:none}
 .entry__fiche:hover{text-decoration:underline}
+
+/* ── Remplace un style en ligne ── */
+.res-cta .section-label{color:var(--ocre-light)}

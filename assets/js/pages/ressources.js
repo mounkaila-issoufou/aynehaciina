@@ -5,6 +5,10 @@
   var chips = document.querySelectorAll('.lib-chip'), find = document.getElementById('lib-find');
   var colls = document.querySelectorAll('.coll'), none = document.getElementById('lib-none');
   var cur = 'all';
+  chips.forEach(function (b) {
+    var n = b.dataset.f === 'all' ? document.querySelectorAll('.doc').length : document.querySelectorAll('.coll[data-coll="' + b.dataset.f + '"] .doc').length;
+    var s = b.querySelector('span'); if (s) s.textContent = n;
+  });
 
   function apply() {
     var q = norm(find.value.trim()), any = false;

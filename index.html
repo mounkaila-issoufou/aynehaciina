@@ -6,13 +6,15 @@
   <title>ay ne hã ciina Digital — Dictionnaire, grammaire et ressources zarma-songhay</title>
   <meta name="description" content="Dictionnaire zarma-français, cours de grammaire, carte des dialectes et bibliothèque de références pour apprendre et documenter la langue songhay-zarma." />
   <meta name="theme-color" content="#2C1A0E" />
+  <link rel="canonical" href="https://zarma-songhay.org/" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/icons/glyph_zarma_bold.svg" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ay ne hã ciina Digital" />
+  <meta property="og:locale" content="fr_FR" />
   <meta property="og:title" content="ay ne hã ciina Digital — Dictionnaire, grammaire et ressources zarma-songhay" />
-  <meta property="og:description" content="Cherchez un mot, apprenez la grammaire, explorez les dialectes songhay-zarma." />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <meta property="og:description" content="Dictionnaire zarma-français, cours de grammaire, carte des dialectes et bibliothèque de références pour apprendre et documenter la langue songhay-zarma." />
+  <meta property="og:url" content="https://zarma-songhay.org/" />
+  <link rel="stylesheet" href="assets/css/fonts.css" />
 
   <link rel="stylesheet" href="assets/css/global.css" />
   <link rel="stylesheet" href="assets/css/components.css" />
@@ -20,6 +22,7 @@
   <!-- Mesure d'audience : à ajouter une fois l'identifiant GA4 (ou Plausible/Umami) créé -->
 </head>
 <body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
 
   <!-- ══ NAVIGATION ════════════════════════════ -->
   <nav class="nav" role="navigation" aria-label="Navigation principale">
@@ -45,6 +48,7 @@
 
   <div class="nav__mobile"><a href="langue.html" class="nav__link">La langue</a><a href="apprendre.html" class="nav__link">Apprendre</a><a href="ressources.html" class="nav__link">Ressources</a><a href="recherche.html" class="nav__link">Références</a><a href="communaute.html" class="nav__link">Communauté</a><a href="corpus.html" class="nav__link">Corpus NLP</a><a href="contact.html" class="nav__link">Contribuer</a></div>
 
+  <main id="contenu">
   <!-- ══ HERO ══════════════════════════════════ -->
   <section class="hero" aria-label="Présentation">
     <div class="hero__bg-orb hero__bg-orb--1"></div>
@@ -96,7 +100,7 @@
         <div class="stats-band__item"><div class="stats-band__num">2 334</div><div class="stats-band__label">mots au dictionnaire</div></div>
         <div class="stats-band__item"><div class="stats-band__num">8</div><div class="stats-band__label">leçons de grammaire</div></div>
         <div class="stats-band__item"><div class="stats-band__num">12</div><div class="stats-band__label">variétés cartographiées</div></div>
-        <div class="stats-band__item"><div class="stats-band__num">15</div><div class="stats-band__label">références en bibliothèque</div></div>
+        <div class="stats-band__item"><div class="stats-band__num">12</div><div class="stats-band__label">documents en bibliothèque</div></div>
       </div>
     </div>
   </section>
@@ -147,7 +151,7 @@
           <div class="divider"></div>
           <blockquote class="mission__quote">« Construire le pont entre la tradition orale du ay ne hã ciina et les technologies de demain. »</blockquote>
           <p class="mission__note">Les langues songhay sont parlées dans le bassin du Niger, du Mali au Bénin, et jusque dans le Sahara. Selon les sources, le zarma compte de 2 à 5 millions de locuteurs. Elles restent pourtant peu présentes dans les ressources numériques : ce projet rassemble, organise et rend accessible ce qui existe.</p>
-          <p class="mission__note"><a href="langue.html" style="color:var(--ocre-dark);font-weight:600">Lire la présentation de la langue →</a></p>
+          <p class="mission__note"><a href="langue.html" class="lnk">Lire la présentation de la langue →</a></p>
         </div>
         <div class="mission__right">
           <div class="mission__pillars">
@@ -207,7 +211,7 @@
         <div>
           <span class="section-label">Dialectes</span>
           <h2 class="section-title" id="dial-title">Une langue, douze variétés</h2>
-          <p style="color:var(--txt-secondary);line-height:1.8">Du Sahara à la côte béninoise, les variétés songhay-zarma diffèrent par leurs sons, leur vocabulaire et leur statut. La carte interactive les situe et résume ce que l’on en sait.</p>
+          <p class="dial__txt">Du Sahara à la côte béninoise, les variétés songhay-zarma diffèrent par leurs sons, leur vocabulaire et leur statut. La carte interactive les situe et résume ce que l’on en sait.</p>
           <div class="dial__list" aria-label="Variétés">
             <span>Zarma</span><span>Dendi</span><span>Kaado senni</span><span>Gaawo senni</span><span>Koyra chiini</span><span>Korandje</span><span>Tadaksahak</span><span>Tasawaq</span><span>Taqdal</span><span>et d’autres</span>
           </div>
@@ -225,9 +229,9 @@
   <!-- ══ CHAÎNES ════════════════════════════════ -->
   <section class="chan" id="media" aria-labelledby="chan-title">
     <div class="container">
-      <span class="section-label" style="color:var(--ocre-light)">Vidéos</span>
-      <h2 class="section-title" id="chan-title" style="color:var(--blanc)">Apprendre par l’image</h2>
-      <p style="color:rgba(245,239,228,.6);max-width:560px;margin-top:var(--space-3)">Leçons, mots du jour et séries sur nos trois chaînes.</p>
+      <span class="section-label">Vidéos</span>
+      <h2 class="section-title" id="chan-title">Apprendre par l’image</h2>
+      <p class="chan__lead">Leçons, mots du jour et séries sur nos trois chaînes.</p>
       <div class="chan__grid">
         <a class="chan-card" href="https://www.youtube.com/@aynehaciina" target="_blank" rel="noopener"><span class="chan-card__name">YouTube</span><span class="chan-card__num">584</span><span class="chan-card__lbl">abonnés · leçons et séries</span><span class="chan-card__go">Voir les cours →</span></a>
         <a class="chan-card" href="https://www.tiktok.com/@ayneha" target="_blank" rel="noopener"><span class="chan-card__name">TikTok</span><span class="chan-card__num">138 000</span><span class="chan-card__lbl">abonnés · mots du jour</span><span class="chan-card__go">Voir les vidéos →</span></a>
@@ -254,6 +258,7 @@
   </section>
 
   <!-- ══ CHERCHEURS (discret) ═══════════════════ -->
+  </main>
   <div class="pro">
     <div class="container pro__in">
       <span>Chercheur ou ingénieur ? Le projet constitue aussi un corpus pour le traitement automatique de la langue.</span>

@@ -726,3 +726,10 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ── Accessibilité : lien d'évitement + lien discret ── */
+.skip-link{position:absolute;left:-9999px;top:0;z-index:10000;background:var(--terre);color:#fff;padding:var(--space-3) var(--space-5);border-radius:0 0 var(--radius-md,8px) 0;font-weight:600}
+.skip-link:focus{left:0}
+.lnk{color:var(--ocre-dark);font-weight:600}
+.lnk:hover{text-decoration:underline}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

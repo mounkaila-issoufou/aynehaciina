@@ -97,17 +97,20 @@ HEAD = '''<!DOCTYPE html>
   <meta name="theme-color" content="#2C1A0E" />
   <link rel="canonical" href="{canon}" />
   <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="ay ne hã ciina Digital" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="{canon}" />
   <meta property="og:title" content="{title}" />
   <meta property="og:description" content="{desc}" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{pre}assets/css/fonts.css" />
+  <link rel="icon" type="image/svg+xml" href="{pre}assets/img/icons/glyph_zarma_bold.svg" />
   <link rel="stylesheet" href="{pre}assets/css/global.css" />
   <link rel="stylesheet" href="{pre}assets/css/components.css" />
   <link rel="stylesheet" href="{pre}assets/css/pages/sous-pages.css" />
   <link rel="stylesheet" href="{pre}assets/css/pages/mot.css" />
 {extra}</head>
 <body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
 
   '''
 TAIL = '''
@@ -157,7 +160,7 @@ def fiche(e, sl):
     </div>
   </header>
 
-  <main>
+  <main id="contenu">
     <section class="pg-section">
       <div class="container">
         <div class="mot-layout">
@@ -211,10 +214,24 @@ page = HEAD.format(title='Mots du dictionnaire zarma — fiches relues — ay ne
       <p class="pg-header__desc">{len(fiches)} mot{"s" if len(fiches) > 1 else ""} dont la fiche a été relue. Le reste du lexique est consultable par la recherche.</p>
     </div></div>
   </header>
-  <main><section class="pg-section"><div class="container"><div class="mots-liste">{lst}</div></div></section></main>
+  <main id="contenu"><section class="pg-section"><div class="container"><div class="mots-liste">{lst}</div></div></section></main>
 
   ''' + foot0 + TAIL.format(pre='')
 wr('mots.html', page)
+
+# ---------- 404.html (GitHub Pages l'affiche pour toute adresse inconnue) ----------
+page404 = HEAD.format(title='Page introuvable — ay ne hã ciina Digital', desc='Cette page n’existe pas ou a été déplacée.',
+                      canon=f'{DOMAIN}/404.html', pre='', extra='  <meta name="robots" content="noindex" />\n').replace('<meta charset="UTF-8" />', '<meta charset="UTF-8" />\n  <base href="/" />', 1) + nav0 + '''
+
+  <main id="contenu"><section class="pg-section"><div class="container"><div class="pg-head">
+    <span class="section-label">Erreur 404</span>
+    <h1 class="section-title">Page introuvable</h1>
+    <p class="pg-lead">Cette adresse n’existe pas ou a été déplacée. Essayez la recherche du dictionnaire ou revenez à l’accueil.</p>
+    <div class="btnrow"><a class="btn btn--primary" href="index.html">Accueil</a><a class="btn btn--outline" href="ressources.html#dictionnaire">Dictionnaire</a></div>
+  </div></div></section></main>
+
+  ''' + foot0 + TAIL.format(pre='')
+wr('404.html', page404)
 
 # ---------- sitemap ----------
 today = date.today().isoformat()

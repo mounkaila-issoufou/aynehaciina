@@ -13,7 +13,7 @@
   function setState(txt, cls) { var el = $('stage-state'); el.textContent = txt; el.className = 'stage-state ' + (cls || ''); }
 
   window.setMode = function (m) {
-    ['record', 'write'].forEach(function (x) { $('panel-' + x).style.display = x === m ? 'block' : 'none'; $('tab-' + x).classList.toggle('active', x === m); });
+    ['record', 'write'].forEach(function (x) { $('panel-' + x).style.display = x === m ? 'block' : 'none'; $('tab-' + x).classList.toggle('active', x === m); $('tab-' + x).setAttribute('aria-selected', x === m); });
   };
 
   function load(i) {
@@ -118,4 +118,7 @@
 
   $('phrase-total').textContent = PHRASES.length;
   load(0);
+  document.querySelectorAll('[data-act]').forEach(function (b) {
+    b.addEventListener('click', function () { var f = window[b.dataset.act]; if (f) f(b.dataset.arg); });
+  });
 })();
