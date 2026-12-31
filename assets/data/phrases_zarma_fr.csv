@@ -16,7 +16,7 @@ Adani,l'idiot,Zanka adani si faham hari kaŋ cawandika ga ci a se.,Un enfant idi
 Adda,la machette,Adda me kaanokoy zafayaŋ ga kaanu.,Une machette bien aiguisée est efficace pour trancher.
 Addiini,religion,alsilaamatray addiina(diina),la réligion islamique
 Adduha,le matin,"Bi adduha, ay koy habu.","Hier matin, j'étais parti au marché."
-"Afo, Fo",un/une,Ay du tira fo.,J'ai eu un livre.
+Afo,un/une,Ay du tira fo.,J'ai eu un livre.
 "Ahakku, Hakku",huit,Ali gonda ize haku.,Ali a huit enfants.
 Aku,le perroquet,Nizeer sinda aku boobo.,Au Niger il n'y a pas beaucoup de perroquets.
 Alaada,"tradition, coutume",Nizeer laabu alaadey ga ba.,Les traditions du Niger sont nombreuses.
@@ -29,7 +29,7 @@ Alarba,mercredi,"Alarba ka? bisa, iri koy Boubon.",Le mercredi passé nous somme
 "Alatuumi, Alatumi",un orphelin,Boube ya alaatumi no.,Boube est un orphelin.
 "Albahaaru, Laabaari","nouvelles, informations",I go ga albahaarey ha?gan radio ra.,Ils écoutent les nouvelles à la radio.
 Albarad,la théière,Ay ga te attaayi albarado ra.,Je vais préparer du thé dans la théière.
-Albarka Da?,la bénédiction,Irikoy ma albarka da? ay izo ga,Que Dieu bénisse mon enfant.
+Albarka Daŋ,la bénédiction,Irikoy ma albarka daŋ ay izo ga,Que Dieu bénisse mon enfant.
 Albay,le porte-monnaie,ay gonda nooru bobo ay albayo ra,J'ai beaucoup d'argent dans mon porte-monnais
 Albeeri,vieillard; ancien,Kwaara albeerey kulu ka marga do,Tous les vieillards du village sont venus à la réunion
 Albeeri,un adulte,Ni ya albeeri no.,Tu es une personne adulte.
@@ -64,15 +64,15 @@ Alzanna Aljanna,le paradis,Alsilama kulu ga ba a ma furo alzanna ra.,Tout musulm
 ɲama-ɲama,petits objets hétéroclytes,?ama- ?ama nereko no.,C'est un vendeut de petits objets hétéroclytes.
 Amaana,la confiance,Seyni ya amaana boro no.,Seyni est un homme de confiance.
 Amma,mais,Ay ga ba pizza amma ay si ba mo.,"J’aime la pizza, mais je n’aime pas le riz."
-Andu?a,"monde, univers",Andunya gorey kala suuru.,Il faut avoir de la patience dans la vie.
+Anduŋa,"monde, univers",Andunya gorey kala suuru.,Il faut avoir de la patience dans la vie.
 Ankuwa /Ankwa,"rival, concurrent",Ay ankwa (ankuwa)ya cawandiko no.,Mon rival est un enseignant.
 Anniya,intention,To soho?; ifo ga ti ni anniya?,Alors; maintenant quelle est ton intention?
 Anniya,détermination; ardeur,A ga goy nda anniya,Il travaille avec détermination
 Annoori,la fourmi,Annoori go windo me fo.,La maison est pleine de fourmis.
 "Antama, Antampa",pagne tissé,Ni antampa ga boori.,Ton pagne est joli.
 Antanda (Ntanda),la fourmi rouge,Antanda ga ba sukar.,Les fourmis rouges aiment le sucre
-Ara?,votre,Ara? baaba koy Makka.,Votre père est allé à la Meque.
-Ara?,vos,Ay di ara? zankey saajo ra.,J'ai vu vos enfants dans la brousse
+Araɲ,votre,Ara? baaba koy Makka.,Votre père est allé à la Meque.
+Araɲ,vos,Ay di ara? zankey saajo ra.,J'ai vu vos enfants dans la brousse
 Arace/ Arce,canne à sucre,Seyni kalo gonda arace(arce) boobo.,Il ya beaucoup de canne à sucre dans le jardin de Seyni.
 Arhiiji,nouveau marié(jeunne marié),Moussa ya arhiiji no.,Moussa est un jeune marié.
 Arkusu,personne àgée,Arkusu man hima ga taari.,Une vieille personne ne doit pas mentir
@@ -103,6 +103,7 @@ Baani,la santé,Ni go baani?,Comment va la santé?
 Baanu,"doux, mou",Mantala ga baanu.,Le matelas est mou.
 Baara-baara,partialité/préférence,si te baara-baara a si boori,Ne commet pas d'injustice; cela n'est pas bien
 Baase,"cousin, cousine",Ay baase ma Ali,mon cousin s'appelle Ali
+Baayaɲ,abondance de quelque chose,Beene hari bayaɲ ga hasaraw te.,L'abondance des pluies provoque des dégats.
 Badile(bidile),le plomb,Badile no i ga kusu te nda.,C’est avec du plomb qu’on fabrique la marmite.
 Bafo,ne pas se soucier de...,A bafo nda nga goyo,Il ne se soucie pas de son travail
 Baggu,bac pour traverser le fleuve,Baggu follo? no go Nizeer kulu ra.,Il y’a un seul bac dans tout le Niger.
@@ -155,7 +156,6 @@ Batu,assemblée,Iri ma koy bato do.,Allons à l'assemblée.
 Batu,attendre,"Ni ma ay batu, suba ay ga ka.",Attends-moi demain; je viendrai
 Bay,connaître,ni ga a wande bay?,connais-tu sa femme?
 Bay,reconnaître,ay man ni bay!,je ne t'ai pas reconnu!
-Baya?,abondance de qqch,Beene hari baya? ga hasaraw te.,L'abondance des pluies provoque des dégats.
 Beefe/beefa,concours/foire,"Suba, iri ga koy ga di di gaani beefe.","Demain, nous irons voir un concours de danse."
 Beeje,"désirer, envier",Ay go ga beeje beene hi ra furoyan se.,Je désire rentrer dans un avion.
 Beela,flamme,Danji beela ga hin ga fu ton,Les flammes peuveut brûler une maison.
@@ -185,7 +185,7 @@ Bimbilko,se rouler à terre,Farka go ga bimbilko laabo ra.,L'âne se roule à te
 Binde,et,suba ay ga koy Dosso ni binde?,"Demain, j'irai à Dosso et toi?"
 Bindi,milieu,Isa bindo ra.,Au milieu du fleuve.
 Binni,maudire,Ma si ay izo binni!,Ne maudis pas mon enfant!
-"Bir?a, Bil?a","le cochon, le sanglier",Jeremiah ga ba bir?a.,Jeremiah aime la viande de porc.
+Birŋa,"le cochon, le sanglier",Jeremiah ga ba bir?a.,Jeremiah aime la viande de porc.
 Birji,le fumier,A na birji dan nga kalo ra.,Il a mis du fumier dans son jardin.
 Bisa,passer,Feejey bisa ne.,Les moutons sont passés ici.
 Bisine,semer à sec,Kawye borey no ga bisine,Ce sont les villageois qui sement à sec
@@ -193,8 +193,8 @@ Biskit,le biscuit,Zankey ga ba biskit.,Les enfants aiment les biscuits.
 Bita,bouillie,Ni si han bita.,Tu ne bois pas la bouillie.
 Biya,voyager trés tôt quitter; de bonne heure,A biya ga dira no,Il a quitté trés tôt le matin.
 Biyan,tissage,Caakay ga waani silli biyan.,Le tisserand sait comment tisser le fil.
-Bo?,sur,Fuwobon - fubon,Sur la maison
-Bo?,soi même,A na inga bon wi,Il s'est suicidé
+Boɲ,sur,Fuwobon - fubon,Sur la maison
+Boɲ,soi même,A na inga bon wi,Il s'est suicidé
 Bo? Duure,l'indépendance,Niger labu bon duura.,L'indépendance du Niger
 Bo? Futo,un malchanceux,Kociyo bon futu no.,Ce garçon est un malchanceux.
 Bo? Haway,confusion/problème,Ni sanno te ay se bon haway.,Ta parole m'a confus.
@@ -268,7 +268,7 @@ Cuusu,faire la moue/signe de dégoût,Nda ni na ay cuusu; iri ga yange,Si tu me 
 Cuway,vraiment,"Cuway, ni ci yadin?",Est-ce vraiment ce que tu as dis?
 Da,la conduite/caractère,Ni sinda da hanno.,Tu n'as pas une bonne conduite.
 Da,"comportement, caractére",Ni da si bori,Tu as un mauvais caractére.
-Da?,mettre,Dan hari gulla ra.,Mets de l'eau dans le canari.
+Daŋ,mettre,Dan hari gulla ra.,Mets de l'eau dans le canari.
 Daabu,fermer,Ni ma fuo dabu hala ni ga fatta.,Il faut fermer la maison avant de sortir.
 Daabu,couvrir,Sambu dara ga daabu.,Prends le drap pour te couvrir.
 Daama,"mieux, meilleur",Ni te daama sohon?,Est que tu vas mieux maintenant?
@@ -446,7 +446,7 @@ Fooru,l'hernie,Fooru no Ali ga.,Ali a une hernie.
 Fooru,dépécer,A go ga fejo fooru.,Il dépécer le mouton.
 Forba,gratuit/gratuitement,I na a no moto forba.,On lui a offert une voiture gratuitement.
 Fu,"maison, bâtiment",Fu kan sinda bundu.,Une maison sans bois.
-Fu,péter,Alberi si fu zankey gamera.,Un adulte ne pête pas au milieu des enfants.
+Fu,péter,Alberi si fu zankey gamera.,Un adulte ne pête pasau milieu des enfants.
 Fu,la maison,Mate fu borey kulu?,Comment vont toutes les personnes dans ta maison?
 Fu Bene,le toit,Ay fuo bena kan.,Le toit de ma maison est tombée.
 Fu-ize,la chambre,Ay si ba fu-ize kayna.,Je ne veux pas une petite chambre.
@@ -559,9 +559,9 @@ Gooru,faire une injection,"Nda ni sinda bani, loktora ga ni gooru.","si tu es ma
 Gooru,poignarder,Zayo na a gooru nda zaama.,Le voleur l’a poignardé.
 Gooru,piquer,"Nda ni ga dira ce koonu,karji ga ni gooru","Si tu marches les pieds nus, tu sera piqué par une épine."
 Gooye,ruminer,Haw ga gooye,La vache rumine
-Gor?o,le poulet,Gorno ham ga kaanu.,La viande de poulet est délicieuse.
-Gor?o Way,la poule,Ay sinda gorno way.,Je n’ai pas de poule.
+Gorŋo,le poulet,Gorno ham ga kaanu.,La viande de poulet est délicieuse.
 Goro,"rester, habiter",Ay goro Dosso.,Je suis resté à Dosso.
+Gorŋo Way,la poule,Ay sinda gorno way.,Je n’ai pas de poule.
 Gorokasin,"le voisin, le mari, l'épouse",Ay gorkasino naaru bi.,Mon voisin a voyagé hier.
 Gorzo,costaud,Mahamadou ya gorzo no.,Mahamadou est costaud.
 Goy,le travail,Ni goyo ga fala.,Ton travail est facile.
@@ -1297,8 +1297,8 @@ Suuru,la patience,Hin suuru.,Sois patient.
 Suusu,bercer,A go ga kociya suusu.,Elle est en train de bercer l'enfant.
 Ta,être d’accord,"Ay ta, ay ga koy ga di a.","Je suis d'accord, j'irai le voir."
 Ta,coudre,Miki no na James muduno ta.,C'est Miki qui a cousu le pantalon de James
-Ta?,libérer,I na zeyo ta? susubo.,On a libéré le voleur ce matin.
-Ta?,lâcher relâcher,Ay ta?.,Lâche-moi.
+Taŋ,libérer,I na zeyo taŋ susubo.,On a libéré le voleur ce matin.
+Taŋ,lâcher relâcher,Ay taŋ,Lâche-moi.
 Taabandi,faire souffrir,Goyo go ga iri taabandi.,Le travail nous fait souffrir.
 Taabi,souffrir,Sani go ga taabi Niamey,Sani est en train de souffrir à Niamey.
 Taabi,souffrance,Taabi ga hin ga boro wi.,La souffrance peut tuer.
@@ -1384,8 +1384,8 @@ Tita,tabouret,Wa yawo no tita.,Donnez un tabouret à l'hôte.
 To,"bien, accord","To, ay ma.","D'accord, j'ai entendu."
 To,"être plein, rempli",Butalo to nda wa.,La bouteille est remplie de lait.
 To,atteindre;arriver,"Kan iri to Konni, iri dey ?waari.","Quand nous sommes arrivés à Konni, nous avons acheté de la nourriture."
-To?e,"agresser, provoquer",I na a to?e.,Ils l'ont agressé.
 Tobey,le lièvre,Tobey gonda hanga kuku.,Le lièvre a de longues oreilles.
+Toɲe,"agresser, provoquer",I na a to?e.,Ils l'ont agressé.
 Tolli,tomber goutte à goutte,Haro goga tolli fuo ra.,L'eau tombe en gouttedans la maison.
 Tolotolo,dindon,Amerik borey ga ba tolotolo ham.,Les Americains aiment la viande de dindon.
 Ton,rôtir,Iri na cura ton.,On a rôti la pintade.
@@ -1423,7 +1423,7 @@ Tuuzi,un gourmand,Tondi ya tuzi no.,Tondi est un gourmand.
 ɲum,laver,Ni kambey ?um hala ni ga nwa.,Lave tes mains avant de manger.
 ɲuma,faire la lessive,Boubacar go ga ?uma.,Boubacar est en train de faire la lessive.
 ɲumay,se laver,?afi,aboyer
-Ura,l'or,Hadiza gonda ura bobo.,Hadiza a beaucoup d'or.
+Ura,Or,Hadiza gonda ura bobo.,Hadiza a beaucoup d'or.
 ɲwa,manger,Zankey na hawro kulu ?wa.,Les enfants ont mangé tout le repas.
 ɲwa,consumer/détruire,Danjo na kwara kulu ?wa.,L'incendie a consumé tout le village
 ɲwa,gagner,Omar ?wa tombola.,Omar a gagné à la tombola.

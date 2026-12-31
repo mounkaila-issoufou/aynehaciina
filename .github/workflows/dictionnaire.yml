@@ -5,6 +5,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'assets/data/zarma.db'
       - 'assets/data/dictionnaire.json'
       - 'assets/data/mots-relus.txt'
       - 'build/build_dictionnaire.py'
@@ -22,6 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
+      - run: python3 build/import_zarma_db.py
       - run: python3 build/build_dictionnaire.py
       - name: Commit generated files
         run: |
