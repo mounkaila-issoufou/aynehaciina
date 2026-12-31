@@ -41,28 +41,28 @@ En anglais : `feat:`, `fix:`, `style:`, `content:`, `refactor:`, `chore:`, `docs
 
 ## Maintenance du dictionnaire
 
-Une seule source de données : `assets/data/dictionnaire.json`. Tout le reste en est dérivé : `dictionnaire.js`, `dictionnaire.csv`, `phrases_zarma_fr.csv`, les fiches `mots/*.html`, `mots.html` et `sitemap.xml`. Ne modifiez jamais ces fichiers à la main.
+Une seule source de données : **`assets/data/zarma.db`**, que vous modifiez avec `python build/zarma_gui.py`. Tout le reste en est dérivé : `dictionnaire.json`, `dictionnaire.js`, `dictionnaire.csv`, `phrases_zarma_fr.csv`, les fiches `mots/*.html`, `mots.html`, `404.html` et `sitemap.xml`. Ne modifiez jamais ces fichiers à la main.
 
 | Je veux… | Je fais… |
 |---|---|
-| Corriger un mot | Modifier son entrée dans `dictionnaire.json` |
-| Ajouter un mot | Ajouter une entrée à la fin de `dictionnaire.json` : `["mot", ["variante"], [["classe", "définition fr", "définition zarma", "exemple zarma", "exemple fr"]]]` |
+| Corriger ou ajouter un mot | Dans `zarma_gui.py` (rechercher, modifier un sens, + Nouveau mot) |
+| Voir ce qui manque | `zarma_gui.py` → bouton **Statistiques** (classe, exemples, traductions, « ? »), puis « Voir les mots » filtre la liste |
 | Publier une fiche | Ajouter le mot dans `assets/data/mots-relus.txt` (une ligne), après relecture par un locuteur |
 | Retirer une fiche | Supprimer la ligne dans `mots-relus.txt` |
 | Choisir quoi relire | `python3 build/candidats.py` écrit `build/a_relire.csv` |
 | Repérer les erreurs de données | `python3 build/controle_donnees.py` écrit `build/anomalies.csv` (lecture seule) |
-| Régénérer | `python3 build/build_dictionnaire.py`, ou pousser sur `main` : GitHub le fait seul (`.github/workflows/dictionnaire.yml`) |
+| Mettre le site à jour | `python3 build/import_zarma_db.py` puis `python3 build/build_dictionnaire.py`, puis `git add`, `commit`, `push` |
 
-Format d'une entrée : `[mot, [variantes], [[classe, définition_fr, définition_zarma, exemple_zarma, exemple_fr], …]]`. Les champs inconnus restent des chaînes vides `""`.
+Format d'une entrée du JSON : `[mot, [variantes], [[classe, définition_fr, définition_zarma, exemple_zarma, exemple_fr], …]]`. Les champs inconnus restent des chaînes vides `""`.
 
 ### Chaîne complète, de bout en bout
 
 ```
-zarma.db ──► build/import_zarma_db.py ──► dictionnaire.json ──► build/build_dictionnaire.py ──► js, csv, fiches, sitemap
- (archive)     (une seule fois, déjà fait)   (VOTRE SOURCE)         (à chaque modification)
+zarma_gui.py ──► zarma.db ──► import_zarma_db.py ──► dictionnaire.json ──► build_dictionnaire.py ──► js, csv, fiches, sitemap
+ (vous éditez)  (VOTRE SOURCE)    (convertit)           (généré)              (génère le site)
 ```
 
-- `build/import_zarma_db.py` : transforme `zarma.db` en `dictionnaire.json`. À ne lancer qu'une fois : il refuse d'écraser un JSON existant sans `--ecraser` (sauvegarde `.bak` automatique).
+- `build/zarma_gui.py` : l'outil de travail (tkinter, rien à installer). Pensez à copier `zarma.db` avant un gros import ou un nettoyage.
+- `build/import_zarma_db.py` : transforme `zarma.db` en `dictionnaire.json` (l'ancienne version est gardée en `.bak`, ignoré par Git).
 - `build/build_dictionnaire.py` : fabrique tout le reste à partir du JSON.
-- `dictionnaire.json` contient une entrée par ligne : ouvrez-le dans n'importe quel éditeur de texte et cherchez le mot (Ctrl+F).
-- `zarma.db` est l'archive de l'import d'origine : elle n'est plus mise à jour.
+- `dictionnaire.json` contient une entrée par ligne : lisible dans n'importe quel éditeur, et chaque commit montre précisément ce qui a changé.

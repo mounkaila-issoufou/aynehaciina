@@ -111,7 +111,7 @@
     }
   ]
 }</pre></div>
-        <p class="pg-lead pg-lead--sm">Le lexique a été importé d’une base SQLite à trois tables : <code>mots</code>, <code>formes</code> et <code>sens</code>.</p>
+        <p class="pg-lead pg-lead--sm">Le lexique est tenu dans une base SQLite à trois tables : <code>mots</code>, <code>formes</code> et <code>sens</code>.</p>
       </div>
     </section>
 
@@ -121,7 +121,7 @@
           <p class="pg-lead">À lire avant toute utilisation scientifique ou pour l’entraînement d’un modèle.</p></div>
         <ul class="bullets bullets--wide">
           <li>Les données n’ont pas été validées par des locuteurs. Des erreurs de traduction ou d’orthographe subsistent (par exemple dans les exemples).</li>
-          <li>Environ 83 entrées contiennent un « ? » à la place d’un ɲ ou d’un ŋ : un défaut de l’import, à corriger.</li>
+          <li>Environ 65 entrées contiennent un « ? » à la place d’un ɲ ou d’un ŋ : un défaut de l’import, à corriger.</li>
           <li>L’orthographe n’est pas normalisée : une même variante peut apparaître sous plusieurs formes.</li>
           <li>Les variétés (zarma, dendi, songhay de Gao…) ne sont pas distinguées dans les entrées.</li>
           <li>Les exemples en double ou de qualité inégale n’ont pas été filtrés ; des modèles de la source, de type « Exemple (Zarma) : », ont déjà été retirés.</li>
@@ -137,7 +137,7 @@
           <a class="tile" href="assets/data/dictionnaire.json" download><span class="tile__tag">JSON</span><h3 class="tile__title">Lexique complet</h3><p class="tile__desc">Mots, variantes, sens et exemples. Le format le plus simple pour un script.</p><span class="tile__go">Télécharger ↓</span></a>
           <a class="tile" href="assets/data/dictionnaire.csv" download><span class="tile__tag">CSV</span><h3 class="tile__title">Lexique en tableau</h3><p class="tile__desc">Une ligne par sens : mot, classe, définitions, exemple zarma et français.</p><span class="tile__go">Télécharger ↓</span></a>
           <a class="tile" href="assets/data/phrases_zarma_fr.csv" download><span class="tile__tag">CSV</span><h3 class="tile__title">Phrases zarma – français</h3><p class="tile__desc">1 586 paires de phrases extraites des exemples du lexique.</p><span class="tile__go">Télécharger ↓</span></a>
-          <a class="tile" href="assets/data/zarma.db" download><span class="tile__tag">SQLite</span><h3 class="tile__title">Base d’origine</h3><p class="tile__desc">Archive figée de l’import (tables <code>mots</code>, <code>formes</code>, <code>sens</code>). Le JSON fait foi.</p><span class="tile__go">Télécharger ↓</span></a>
+          <a class="tile" href="assets/data/zarma.db" download><span class="tile__tag">SQLite</span><h3 class="tile__title">Base de travail</h3><p class="tile__desc">La base SQLite dans laquelle le lexique est corrigé (tables <code>mots</code>, <code>formes</code>, <code>sens</code>). Le JSON en est tiré.</p><span class="tile__go">Télécharger ↓</span></a>
         </div>
       </div>
     </section>
