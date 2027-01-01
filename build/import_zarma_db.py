@@ -12,6 +12,8 @@ Ce que fait le script :
   - regroupe les sens par mot (tables `mots`, `formes`, `sens`) ;
   - sépare « A / B » en mot + variante, ajoute les formes qui diffèrent ;
   - vide les faux exemples « Exemple (Zarma) : » / « Exemple (Français) : » ;
+  - laisse de côté les sens dont la source contient « à vérifier » (ils restent dans la base,
+    mais ne sont pas publiés tant que vous n'avez pas retiré cette mention) ;
   - trie les mots par ordre alphabétique (sans tenir compte des accents).
 
 Usage, depuis la racine du dépôt :
@@ -35,7 +37,7 @@ formes = {}
 for f, mid in c.execute('select forme, mot_id from formes'):
     formes.setdefault(mid, []).append(f)
 sens = {}
-for mid, cl, df, dz, ez, ef in c.execute('select mot_id, classe, definition, definition_zarma, exemple_zarma, exemple_fr from sens order by id'):
+for mid, cl, df, dz, ez, ef in c.execute("select mot_id, classe, definition, definition_zarma, exemple_zarma, exemple_fr from sens where lower(coalesce(source,'')) not like '%à vérifier%' order by id"):
     sens.setdefault(mid, []).append([(cl or '').strip(), (df or '').strip(), (dz or '').strip(), clean(ez), clean(ef)])
 
 out = []
@@ -47,7 +49,8 @@ for mid, m in mots.items():
         for p in re.split(r'\s+/\s+', f):
             p = p.strip()
             if p and norm(p) != norm(titre) and p not in var: var.append(p)
-    out.append([titre, var, sens.get(mid, [])])
+    if mid not in sens: continue  # mot sans sens publiable (ex. tous « à vérifier »)
+    out.append([titre, var, sens[mid]])
 out.sort(key=lambda e: norm(e[0]))
 
 if os.path.exists(OUT): shutil.copy(OUT, OUT + '.bak')
