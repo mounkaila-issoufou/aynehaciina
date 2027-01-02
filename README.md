@@ -14,13 +14,14 @@ Site de documentation et d'apprentissage du songhay-zarma : dictionnaire, cours 
 | `langue.html` | Histoire, géographie, carte des dialectes, sons et tons |
 | `apprendre.html` | Cours de grammaire en huit leçons |
 | `ressources.html` | Dictionnaire (2 334 mots) et bibliothèque de références |
-| `recherche.html` | Références : sources, apports, désaccords, citation |
-| `communaute.html` | Chaînes, façons de participer, nouveautés |
+| `recherche.html` | Sources et méthode : sources, désaccords, citation |
+| `actualites.html` | Actualités et agenda (généré depuis `assets/data/actualites.csv`) |
+| `communaute.html` | Chaînes, façons de participer |
 | `contribuer-audio.html` | Enregistrement local de phrases (aucun envoi automatique) |
 | `corpus.html` | Données : état, format, limites, téléchargements |
 | `contact.html` | Formulaire qui prépare un email |
 | `licence.html`, `mentions-legales.html` | Mentions obligatoires |
-| `mots.html`, `mots/*.html`, `404.html` | Générés (ne pas modifier à la main) |
+| `mots.html`, `mots/*.html`, `404.html`, `actualites.html` | Générés (ne pas modifier à la main) |
 
 ## Organisation
 - `assets/css/global.css`, `components.css` : variables, composants partagés (menu, pied de page, boutons)
@@ -66,3 +67,17 @@ zarma_gui.py ──► zarma.db ──► import_zarma_db.py ──► dictionna
 - `build/import_zarma_db.py` : transforme `zarma.db` en `dictionnaire.json` (l'ancienne version est gardée en `.bak`, ignoré par Git).
 - `build/build_dictionnaire.py` : fabrique tout le reste à partir du JSON.
 - `dictionnaire.json` contient une entrée par ligne : lisible dans n'importe quel éditeur, et chaque commit montre précisément ce qui a changé.
+
+## Actualités et agenda
+
+Une seule source : **`assets/data/actualites.csv`** (s'ouvre dans Excel ; UTF-8, séparateur virgule ou point-virgule). Une ligne par actualité :
+
+| Colonne | Contenu |
+|---|---|
+| `date` | `AAAA-MM-JJ` (jour précis, classé « À venir » tant qu'il n'est pas passé) ou `AAAA-MM` (mois) |
+| `type` | Culture, Langue, Vidéo, Site… |
+| `titre`, `texte` | Une phrase de titre, une ou deux de texte |
+| `source` | **Obligatoire pour une ligne de type Culture** (rien sans source) |
+| `lien` | Facultatif : `ressources.html#…` ou une adresse `https://` |
+
+Pour publier : ajouter la ligne, `git add`, `commit`, `push`. Le workflow régénère `actualites.html` et la bande « À l'agenda » de l'accueil (fenêtre : 14 jours avant à 30 jours après la date du jour, 3 cartes au plus ; si rien, la bande disparaît). Le workflow tourne aussi chaque nuit. En local : `python3 build/build_actualites.py`. Ne modifiez pas `actualites.html` à la main, ni ce qui se trouve entre `<!-- actu:start -->` et `<!-- actu:end -->` dans `index.html`.
